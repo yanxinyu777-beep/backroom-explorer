@@ -1,0 +1,31 @@
+✔ 只认免费生图的精确 HTTP400/1301；认证、429、传输超时、复核和近似字符串都不是该拒绝 (23.3772ms)
+[cogview] slot 1 failed: IMAGE_GENERATION_UNAVAILABLE
+[cogview] slot 0 failed: IMAGE_GENERATION_UNAVAILABLE
+✔ 生图429的Retry-After作用于排队镜头，等待不占用或重置原账本 (1013.2921ms)
+✔ 200内1305保留过载类别并让下个排队镜头冷却，不伪称缺图片或发内层无限重试 (1.2171ms)
+✔ 两实例同一操作：已出图、断开、重连只做原件GET；旧时限不延长 (60.913ms)
+✔ 传输回执缺损、错提示或未确认派发均留置，不重发POST (42.3186ms)
+✔ 同一原图最多取三次；回执不能指向非供应商地址 (112.9533ms)
+✔ 供应商签名过期后跨实例不再用失效链接下载，也不另生图 (34.9925ms)
+✔ free review floor blocks new POST, never the original GET on an existing issue (48.5411ms)
+✔ batch forecast excludes an already issued sibling and does not charge it as a new photograph (0.8226ms)
+[cogview] slot 0 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 1 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 2 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 0 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 1 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 2 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 2 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 1 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+[cogview] slot 0 failed: IMAGE_GENERATION_CONTENT_BLOCKED
+✔ 1301 在真实单通道排队内封存：三镜头都已排队，仅一次 POST 与一次扣账；新实例、改词和修订均不重发 (44.9742ms)
+✔ 1301 后兄弟镜头已签发的原件仍可取回；损坏或调换的负回执不能变成新请求 (125.9184ms)
+✔ 内容审核拒绝只让本次操作进入只读找回，不影响其他行动的原额度 (0.6516ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1624.6187

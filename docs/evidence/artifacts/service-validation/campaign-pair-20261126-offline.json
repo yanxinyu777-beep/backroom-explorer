@@ -1,0 +1,36 @@
+{
+  "id": "campaign-images-only-20261126-local-frame-v3",
+  "han": 721,
+  "elapsedMs": 47084,
+  "newNativeOriginals": 1,
+  "unchangedNearOriginals": 1,
+  "providerRejectedSlot": 1,
+  "providerCode": "1301",
+  "used": {
+    "textCalls": 0,
+    "textHttp": 0,
+    "imageHttp": 2,
+    "visionHttp": 0
+  },
+  "protectedFilesUnchanged": true,
+  "approvedSets": 0,
+  "samplesFromTheseExactPicturesOnly": {
+    "wideForegroundStone": {
+      "medianRGB": [
+        186,
+        132,
+        119
+      ],
+      "warmRedFraction": 0.9451
+    },
+    "reusedNearStone": {
+      "medianRGB": [
+        159,
+        160,
+        145
+      ],
+      "warmRedFraction": 0
+    }
+  },
+  "replayRequests": 0
+}

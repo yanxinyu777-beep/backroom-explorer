@@ -1,0 +1,44 @@
+{
+  "at": "2026-10-14T01:49:52.969Z",
+  "base": "http://localhost:3001",
+  "generationActions": 0,
+  "levels": [
+    {
+      "key": "level-c-770",
+      "survivalDifficulty": "Class 0",
+      "introVersion": 17,
+      "sourceContractVersion": "2026-10-13.source.v17-physical-occurrence-evidence",
+      "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+      "resources": 2,
+      "exits": 5,
+      "receiptsMatched": 7,
+      "pathObjects": [
+        "房间"
+      ],
+      "archiveUnchanged": true
+    },
+    {
+      "key": "level-c-1235",
+      "survivalDifficulty": "宜居",
+      "introVersion": 17,
+      "sourceContractVersion": "2026-10-13.source.v17-physical-occurrence-evidence",
+      "archiveHash": "b62f7815688dc193d74c3dc307409c188adcec679e4cc7c2a8bd5254b96d7aa0",
+      "resources": 1,
+      "exits": 4,
+      "receiptsMatched": 5,
+      "pathObjects": [
+        "河流",
+        "建筑",
+        "门",
+        "楼梯",
+        "石桥",
+        "街道",
+        "木制廊桥",
+        "房屋"
+      ],
+      "cacheState": "stale-while-revalidate",
+      "archiveUnchanged": true
+    }
+  ],
+  "originalArchiveWrites": 0
+}

@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "actualRemoteCalls": 0,
+  "retainedLevel922FailureVisible": true,
+  "oldSavePreservedOnFailure": true,
+  "reloadRepeatsNoGeneration": true,
+  "bestDraftVisible": true,
+  "missingProseShowsReferences": true,
+  "approvedProseVisibleBeforeImages": true,
+  "explicitRestartPublished": "level-0",
+  "syntheticImages": 3,
+  "productionRecordsUnchanged": true,
+  "distinctOpeningRequests": 3
+}

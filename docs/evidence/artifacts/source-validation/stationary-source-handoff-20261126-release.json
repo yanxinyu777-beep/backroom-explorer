@@ -1,0 +1,73 @@
+{
+  "passed": true,
+  "scope": "actual-source-planning-stage-only",
+  "sourceHttp": 0,
+  "modelHttp": 0,
+  "touchedSave": false,
+  "approvedTurns": 0,
+  "rows": [
+    {
+      "slug": "level-37",
+      "selector": "我站在瓷砖走廊里，水面上方沿着墙壁伸过来一排金属扶手。",
+      "rawFiles": 4,
+      "sourceRows": [
+        {
+          "slot": 0,
+          "hash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "width": 1731,
+          "height": 2289
+        },
+        {
+          "slot": 0,
+          "hash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "width": 1748,
+          "height": 2185
+        },
+        {
+          "slot": 0,
+          "hash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "width": 1748,
+          "height": 2480
+        },
+        {
+          "slot": 0,
+          "hash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "width": 1748,
+          "height": 1996
+        }
+      ],
+      "missingObservedSlots": [
+        1,
+        2
+      ]
+    },
+    {
+      "slug": "level-c-1870",
+      "selector": "一扇白门正对桥面。我从门框里看过去，几条白色长桥彼此交错。",
+      "rawFiles": 3,
+      "sourceRows": [
+        {
+          "slot": 0,
+          "hash": "d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "slot": 2,
+          "hash": "3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "slot": 0,
+          "hash": "ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "missingObservedSlots": [
+        1
+      ]
+    }
+  ]
+}

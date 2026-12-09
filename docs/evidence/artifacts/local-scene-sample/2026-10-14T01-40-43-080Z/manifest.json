@@ -1,0 +1,472 @@
+{
+  "version": "offline-room-photography-v2-source-family",
+  "createdAt": "2026-10-14T01:40:43.125Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "source": {
+    "key": "level-c-770",
+    "canon": "wikidot-cn",
+    "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+    "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+    "entryIndices": [
+      9,
+      11
+    ],
+    "facts": [
+      "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+      "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+      "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+    ],
+    "evidence": [
+      {
+        "feature": "room",
+        "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "bath",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "basin",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "white-tile",
+        "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "white-light",
+        "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "wash-supplies",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "closed-cupboard",
+        "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "evidence": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "role": "source-before-bathing-support",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 11,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "condensation-law",
+        "text": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-conditional-law",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      }
+    ],
+    "phase": "before-bathing"
+  },
+  "interpretation": {
+    "room": [
+      3.2,
+      2.7,
+      3.4375
+    ],
+    "disclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "unsupportedExcluded": [
+      "windows",
+      "mirrors",
+      "shower",
+      "plants",
+      "people",
+      "decorations",
+      "printed-labels"
+    ]
+  },
+  "worldHash": "7b133999772b5788e3fcefbf81591f29dbccae69d8633db085888b5688e60769",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "croppedFromAnotherImage": false,
+  "generatedModelRequests": 0,
+  "paidRequests": 0,
+  "externalRequests": 0,
+  "saveWrites": 0,
+  "objects": 83,
+  "sourceExcerpt": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+  "samplesPerPixel": 1024,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "camera": {
+        "id": "01-wide",
+        "label": "同场景全景",
+        "position": [
+          1.37,
+          1.88,
+          1.61
+        ],
+        "target": [
+          -0.08,
+          0.62,
+          -0.37
+        ],
+        "fov": 73
+      },
+      "worldHash": "7b133999772b5788e3fcefbf81591f29dbccae69d8633db085888b5688e60769",
+      "sha256": "a651b6ce644ce0f0bc41a7d8a732415d0df84bf24c8ca582c290c4436eb9229f",
+      "bytes": 1251259,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.676684948426555,
+      "elapsedMs": 70520,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "02-tile-detail.png",
+      "camera": {
+        "id": "02-tile-detail",
+        "label": "同场景瓷砖凝露特写",
+        "position": [
+          -0.13,
+          1.12,
+          -0.91
+        ],
+        "target": [
+          0.02,
+          1.09,
+          -1.718
+        ],
+        "fov": 39
+      },
+      "worldHash": "7b133999772b5788e3fcefbf81591f29dbccae69d8633db085888b5688e60769",
+      "sha256": "e66d0ebc2e68c66ec3804f5022c7c689ada9180e30825084c9417e04b5fec129",
+      "bytes": 978126,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 3.9893384425813565,
+      "elapsedMs": 88723,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "03-basin.png",
+      "camera": {
+        "id": "03-basin",
+        "label": "同场景洗手台近景",
+        "position": [
+          0.94,
+          1.61,
+          0
+        ],
+        "target": [
+          0.73,
+          0.88,
+          -1.1
+        ],
+        "fov": 49
+      },
+      "worldHash": "7b133999772b5788e3fcefbf81591f29dbccae69d8633db085888b5688e60769",
+      "sha256": "b73be4770d212ce5020234e92abd7436656b1330df84fa27605b30d2a1396e8c",
+      "bytes": 1206496,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.872010442071769,
+      "elapsedMs": 83511,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    }
+  ],
+  "errors": [],
+  "blueprint": {
+    "version": "source-bound-room-blueprint-v1",
+    "family": "white-ceramic-bathroom",
+    "phase": "before-bathing",
+    "source": {
+      "key": "level-c-770",
+      "canon": "wikidot-cn",
+      "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+      "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+      "entryIndices": [
+        9,
+        11
+      ],
+      "facts": [
+        "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+        "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+      ],
+      "evidence": [
+        {
+          "feature": "room",
+          "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "bath",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "basin",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "white-tile",
+          "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "white-light",
+          "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "wash-supplies",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "closed-cupboard",
+          "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+          "evidence": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+          "role": "source-before-bathing-support",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 11,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "condensation-law",
+          "text": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-conditional-law",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    "scope": {
+      "version": 1,
+      "levelSlug": "level-c-770",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "873c2d688743a67cf5ed7a736c0a65321ead9182138a6bfa76b2157c146495bb",
+      "region": "",
+      "location": "房间",
+      "selectionReason": "session-choice",
+      "sourceRefs": [
+        {
+          "entryIndex": 9,
+          "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。"
+        }
+      ]
+    },
+    "sourceScopeHash": "d62f7b3aefcbbd8652b77e63ae0a6aca44dea31cd4a650d5d080bbaee1c53410",
+    "binding": {
+      "caption": "封闭卫生间里的白色瓷砖覆着凝露，白光照亮洗手台和空浴缸。洗护用品摆在器具边缘。",
+      "captionRole": "source-sample-caption",
+      "captionSHA256": "04e91958e8075aaf715f348cce6c65950e8b58dc17735ab5ca48def421bf08ba",
+      "approvedGameText": false,
+      "displayBody": false,
+      "productionEligible": false
+    },
+    "dimensions": {
+      "sourceArea": 11,
+      "role": "source-area-when-explicit-otherwise-art-layout"
+    },
+    "artDisclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "artState": {
+      "condensation": "source-permitted-high-humidity-sample-not-player-state",
+      "cupboard": "closed",
+      "bathing": "not-started",
+      "grantsPlayerConditionActivation": false
+    },
+    "grantsImageApproval": false
+  },
+  "geometryHash": "81531607cc63d1c5d90847c8c9d3b46dc1ccf6235c75ae19eb6422350758ecdb",
+  "renderCode": {
+    "render.html": "d16b6788e805dea706eaa2a6febea21755303ddfc4467ab1cb8c0fa7076262ad",
+    "scene.js": "c527ad8df03a96e26b1581ae206dd707b6fa01aec0074e32e47e2e1a75c8d7b9",
+    "renderer.js": "df25fa1d6b4b97bbc8472a52a223472fa41543f891019be349e035ef08ff1ace",
+    "glaze-profile.js": "d10ea4d9ef96ecffea098b50b999e108898b91586384115c6f8074ad60708fd6",
+    "world.json": "7b133999772b5788e3fcefbf81591f29dbccae69d8633db085888b5688e60769"
+  },
+  "postprocessing": {
+    "nativeResolution": true,
+    "geometryGuidedRadianceDenoising": true,
+    "resize": false,
+    "generativeRepaint": false
+  },
+  "device": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+    "maxFragmentUniformVectors": 1024
+  },
+  "transport": {
+    "version": "matched-emitter-vndf-mixture-brdf-mis-v3",
+    "emitter": {
+      "object": "light-bezel",
+      "centre": [
+        0,
+        2.693,
+        -0.1
+      ],
+      "halfSize": [
+        0.54,
+        0.45
+      ],
+      "lowerFace": true
+    },
+    "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+    "normalSampling": "vndf",
+    "materialParameterVersion": "linear-chromium-f0-filtered-clean-glaze-v4",
+    "chromeF0": [
+      0.55,
+      0.556,
+      0.554
+    ],
+    "accelerator": "bvh",
+    "glazeProfileVersion": "continuous-clean-glaze-micron-filtered-v1",
+    "glazeDetail": true,
+    "glazeProfileIsArtInterpretation": true,
+    "bvh": {
+      "objects": 83,
+      "nodes": 63,
+      "maxDepth": 5
+    },
+    "emissionAndNextEventSamplingShareSurface": true,
+    "geometryAndCamerasUnchanged": true,
+    "completeMixtureBRDFAndPDF": true,
+    "multipleImportanceSampling": true,
+    "radianceClipping": false
+  }
+}

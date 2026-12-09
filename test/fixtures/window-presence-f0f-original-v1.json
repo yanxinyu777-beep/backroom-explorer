@@ -1,0 +1,15 @@
+{
+  "version": "pixel-presence-amendment-v1",
+  "assetHash": "8337ba65510f36361cc0f4f658de39e48c0ca4e3236541af38a8aa7de9104d92",
+  "kind": "object-present",
+  "object": "window",
+  "observed": "原图后墙中央明确有横向矩形窗户：四边窗框和内侧边缘独立于周围白瓷砖接缝，上方有横向卷帘盒，玻璃区域强亮。不是天花板方形灯或仅有砖格的亮墙区域。",
+  "inspector": "image-evidence-repair-original-pixel-inspection",
+  "evidenceRef": "artifacts/image-validation/2026-10-13-f0f-window-independent-inspection.json",
+  "id": "41a4a03a5121249ea34f435b65dee2ec3232708171c354f9064ba9481cadf60e",
+  "originalJobId": "f0f817cf00d23a7428b44e95d0be155084c8be08799ccad598d84ae4b57872be",
+  "originalIndex": 0,
+  "imageUnmodified": true,
+  "grantsQualityApproval": false,
+  "grantsUniversalRejection": false
+}

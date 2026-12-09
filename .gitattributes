@@ -1,0 +1,3 @@
+# Preserve source, third-party archives, and validation evidence byte-for-byte.
+# In particular, public evidence hashes must survive checkout on Windows.
+* -text

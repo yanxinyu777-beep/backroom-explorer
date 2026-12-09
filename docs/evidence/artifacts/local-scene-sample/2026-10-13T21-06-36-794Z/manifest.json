@@ -1,0 +1,345 @@
+{
+  "version": "offline-room-photography-v2-source-family",
+  "createdAt": "2026-10-13T21:06:36.804Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "source": {
+    "key": "level-0",
+    "canon": "wikidot-cn",
+    "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+    "archiveHash": "5e951a3b1c521cecf899e0607e4b5dc729fd67e03c5499eebf9430cabce5566c",
+    "entryIndices": [
+      9
+    ],
+    "facts": [
+      "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+      "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+      "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+      "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。"
+    ],
+    "evidence": [
+      {
+        "feature": "room",
+        "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "yellow-paper",
+        "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "damp-carpet",
+        "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "fluorescent",
+        "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      }
+    ],
+    "phase": "ordinary-room"
+  },
+  "interpretation": {
+    "room": [
+      10.8,
+      2.74,
+      8.4
+    ],
+    "disclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "unsupportedExcluded": [
+      "windows",
+      "mirrors",
+      "furniture",
+      "people",
+      "entities",
+      "printed-labels"
+    ]
+  },
+  "worldHash": "f06fd61db13550df962fd3989522ef5ef86b249026c487666dae47f9c345446a",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "croppedFromAnotherImage": false,
+  "generatedModelRequests": 0,
+  "paidRequests": 0,
+  "externalRequests": 0,
+  "saveWrites": 0,
+  "objects": 5,
+  "sourceExcerpt": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+  "samplesPerPixel": 512,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "camera": {
+        "id": "01-wide",
+        "label": "同一组房间全景",
+        "position": [
+          0.45,
+          1.67,
+          3.5
+        ],
+        "target": [
+          -0.45,
+          1.18,
+          -1.4
+        ],
+        "fov": 76
+      },
+      "worldHash": "f06fd61db13550df962fd3989522ef5ef86b249026c487666dae47f9c345446a",
+      "sha256": "fd992b539d652493cb01120c68f2433e70cde141319ea8c9f590e7d3cf73e733",
+      "bytes": 1220487,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 7.496029459754936,
+      "elapsedMs": 11763,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "02-surface-detail.png",
+      "camera": {
+        "id": "02-surface-detail",
+        "label": "同场景墙纸特写",
+        "position": [
+          -0.28,
+          1.44,
+          -2.72
+        ],
+        "target": [
+          -1.044,
+          1.41,
+          -2.75
+        ],
+        "fov": 39
+      },
+      "worldHash": "f06fd61db13550df962fd3989522ef5ef86b249026c487666dae47f9c345446a",
+      "sha256": "8ef27a3e60ed4b44ee6944fff12b1a628ac5c78bc3144b718beed51f6583c3cb",
+      "bytes": 1024044,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 4.880349798993848,
+      "elapsedMs": 13077,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "03-room-corner.png",
+      "camera": {
+        "id": "03-room-corner",
+        "label": "同场景拐角近景",
+        "position": [
+          1.45,
+          1.52,
+          1.9
+        ],
+        "target": [
+          -1.1,
+          1.08,
+          -0.4
+        ],
+        "fov": 62
+      },
+      "worldHash": "f06fd61db13550df962fd3989522ef5ef86b249026c487666dae47f9c345446a",
+      "sha256": "e951e1e6b086a18121958391f6747fe0a240f4c78b3201d7690b946152e904ab",
+      "bytes": 1126266,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 7.348154564773722,
+      "elapsedMs": 11059,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    }
+  ],
+  "errors": [],
+  "blueprint": {
+    "version": "source-bound-room-blueprint-v1",
+    "family": "partitioned-paper-rooms",
+    "phase": "ordinary-room",
+    "source": {
+      "key": "level-0",
+      "canon": "wikidot-cn",
+      "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+      "archiveHash": "5e951a3b1c521cecf899e0607e4b5dc729fd67e03c5499eebf9430cabce5566c",
+      "entryIndices": [
+        9
+      ],
+      "facts": [
+        "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+        "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。"
+      ],
+      "evidence": [
+        {
+          "feature": "room",
+          "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "yellow-paper",
+          "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "damp-carpet",
+          "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "fluorescent",
+          "text": "与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "evidence": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-0",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    "scope": {
+      "version": 1,
+      "levelSlug": "level-0",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-0",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "21554e61b3eb81ac60c0717f29f455a91adfda17e324b07ffbd5e62ebd8459dd",
+      "region": "",
+      "location": "房间",
+      "selectionReason": "session-choice",
+      "sourceRefs": [
+        {
+          "entryIndex": 9,
+          "text": "Level 0 是一处非线性空间，外观类似于一家零售店的储藏后室。与它此前被确认的形式相似，Level 0 中的所有房间都在外观上呈现出具有共同表面特征的统一制式模样，例如泛黄的墙纸、潮湿的地毯和以不一致方式安装的荧光灯具。然而，本层中不存在两个完全相同的房间。"
+        }
+      ]
+    },
+    "sourceScopeHash": "19e858223622307be74268beda7bcb46bdfb3361846881818403569ee36eb62d",
+    "binding": {
+      "caption": "泛黄墙纸与潮湿地毯延伸到空荡房间的拐角。荧光灯照着不规则分隔的空间，没有摆入家具。",
+      "captionRole": "source-sample-caption",
+      "captionSHA256": "e0d4fc15c7698fb78a44aad1d90d4b8fdaafde5f0492b9392246ee9cbf452f0d",
+      "approvedGameText": false,
+      "displayBody": false,
+      "productionEligible": false
+    },
+    "dimensions": {
+      "sourceArea": null,
+      "role": "source-area-when-explicit-otherwise-art-layout"
+    },
+    "artDisclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "grantsImageApproval": false
+  },
+  "geometryHash": "60e2ee49949f18cfd9802d7460686f51cc464bcc6c54fe192e191a9311dfa669",
+  "renderCode": {
+    "render.html": "d16b6788e805dea706eaa2a6febea21755303ddfc4467ab1cb8c0fa7076262ad",
+    "scene.js": "c527ad8df03a96e26b1581ae206dd707b6fa01aec0074e32e47e2e1a75c8d7b9",
+    "renderer.js": "3b7febb747cda3b9059cacda8e99acab6325f4808c1cdaa3b4d5540fc3fa185a",
+    "world.json": "f06fd61db13550df962fd3989522ef5ef86b249026c487666dae47f9c345446a"
+  },
+  "postprocessing": {
+    "nativeResolution": true,
+    "geometryGuidedRadianceDenoising": true,
+    "resize": false,
+    "generativeRepaint": false
+  },
+  "device": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+    "maxFragmentUniformVectors": 1024
+  },
+  "transport": {
+    "version": "matched-emitter-mixture-brdf-mis-v2",
+    "emitter": {
+      "object": "light-bezel",
+      "centre": [
+        0,
+        2.733,
+        -0.4
+      ],
+      "halfSize": [
+        0.74,
+        0.12
+      ],
+      "lowerFace": true
+    },
+    "materialParameterVersion": "linear-chromium-f0-source-patterns-v3",
+    "chromeF0": [
+      0.55,
+      0.556,
+      0.554
+    ],
+    "accelerator": "bvh",
+    "bvh": {
+      "objects": 5,
+      "nodes": 3,
+      "maxDepth": 1
+    },
+    "emissionAndNextEventSamplingShareSurface": true,
+    "geometryAndCamerasUnchanged": true,
+    "completeMixtureBRDFAndPDF": true,
+    "multipleImportanceSampling": true,
+    "radianceClipping": false
+  }
+}

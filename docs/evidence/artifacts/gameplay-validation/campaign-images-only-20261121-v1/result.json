@@ -1,0 +1,162 @@
+{
+  "id": "campaign-images-only-20261121-v1",
+  "startedAt": "2026-11-21T02:37:49.178Z",
+  "fullTextSha": "9330d65587d1fa19838be526daa1f0ea7cc6c264464547729b2e67a73aa41b5b",
+  "playerTurn": false,
+  "originalTextReapproved": false,
+  "automaticImageGate": false,
+  "manualReview": "not_performed",
+  "eligibleSourceOriginals": 0,
+  "attempts": [
+    {
+      "attempt": 0,
+      "code": "SCENE_IMAGES_INCOMPLETE",
+      "publicError": "scene_images_incomplete",
+      "retryable": true,
+      "verifiedCount": 2,
+      "detectorPhase": null,
+      "reason": null,
+      "providerCode": null,
+      "issues": []
+    },
+    {
+      "attempt": 1,
+      "code": "SCENE_IMAGES_INCOMPLETE",
+      "publicError": "scene_images_incomplete",
+      "retryable": true,
+      "verifiedCount": 2,
+      "detectorPhase": null,
+      "reason": null,
+      "providerCode": null,
+      "issues": []
+    },
+    {
+      "attempt": 2,
+      "code": "IMAGE_REVIEW_HOLD_STAGE_BUDGET",
+      "publicError": "image_review_stage_budget",
+      "retryable": false,
+      "verifiedCount": null,
+      "detectorPhase": null,
+      "reason": null,
+      "providerCode": null,
+      "issues": []
+    }
+  ],
+  "originals": [
+    {
+      "slot": 0,
+      "id": "c12ab930b514d26062bf2f7bab7fdcd4030ca2ce",
+      "sha256": "e2504c1c9fccc841f68d85dbddc61ffeace38c83afe4422189bc8ad771441bf1",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-1-e2504c1c9fcc.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 1,
+      "id": "8b04e24d166e21be706ad953ca6059bdecdc615a",
+      "sha256": "a13d27338d569e16dd2dd02e4ba600450628c884e913de589cee9dcb1d7ac5b9",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-2-a13d27338d56.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 2,
+      "id": "3197eff854469065572af4088b674fc76b617aa8",
+      "sha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-821e9f74c4cd.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 2,
+      "id": "90652410758d538523b0b387465d89e3f6a330a0",
+      "sha256": "05ab2df2af4ff39a11463c6a8d384b12eaa2881bbcb00cf69ddad039ab39b3bb",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-05ab2df2af4f.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 2,
+      "id": "d134f2635cd56aff2382d2b5bae684f491bbdbb1",
+      "sha256": "5e0578ba68304ca392e754faed4ccdb187f65235d4e6b37e1bb7d25cf458d571",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-5e0578ba6830.jpeg",
+      "jointlyQualified": false
+    }
+  ],
+  "endError": {
+    "code": "IMAGE_REVIEW_HOLD_STAGE_BUDGET",
+    "kind": null,
+    "phase": "stage_budget"
+  },
+  "completedAt": "2026-11-21T02:40:00.849Z",
+  "budget": {
+    "used": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 5,
+      "visionHttp": 2
+    },
+    "limits": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 12,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "profile": "legacy-v1",
+    "requests": [
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 9220
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8310
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8295
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 4383
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 5791
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8708
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 11827
+      }
+    ],
+    "elapsedMs": 131671
+  },
+  "transport": {
+    "textPosts": 0,
+    "imagePosts": 5,
+    "visionPosts": 2,
+    "generatedGets": 5,
+    "deniedSourceOrDependencyRequests": 0,
+    "sourceHttp": 0
+  },
+  "protectedFilesUnchanged": true
+}

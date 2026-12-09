@@ -1,0 +1,30 @@
+{
+  "comparisonSha256": "b5bfbb559809052ab6d690776a2e8a453ea1e675abc11ae1d4fd14f6ae8ce15f",
+  "scope": "照片出处和游戏选材，不是三图验收。2026-11-23 逐张查看取回的 8 个完整文件；未读取玩家存档。",
+  "rows": [
+    {
+      "slug": "level-c-1888", "ordinal": 1, "refId": "b1800dc44a00d478403b657ee025edad5a14316f660c67de053c12fe278f4abe",
+      "decision": "hold", "code": "publisher-rate-limited", "nativeHash": null, "articleHash": "81ccfaf9e7bbd08a508ed405c9161dd709ae30a420e37c2a2a5247ba8c1a514d",
+      "fullOriginalViewed": false, "articleFrameViewed": true,
+      "reason": "作者原件返回 429；文章图能看见帐篷，但仅有 1024×768，不能冒充摄影者原件。不重试本账。"
+    },
+    {
+      "slug": "level-c-1888", "ordinal": 3, "refId": "bbf25353a762fe3a29397379f2ac75c29aab88ec91c7a63debb9c535939603b6",
+      "decision": "hold", "code": "readable-scene-text", "nativeHash": "16dd60e79b1c01c1bb70598f797f1357715d2d8581a04f0501538c53c2b9e83d", "articleHash": "5e866d8269ea0c078a128651d310f7eec3d611e97cf5c17d015c784af061cd5a",
+      "fullOriginalViewed": true, "articleFrameViewed": true,
+      "reason": "树冠、纪念碑、行道与墓碑逐一对应，确为同一幅作品；原片前景有多处清晰可读的碑文。保留出处，不裁字、不擦字、不送入游戏审图。"
+    },
+    {
+      "slug": "level-414", "ordinal": 2, "refId": "179407686c5e33b7e6f04a9ef61274ac128729c880d2d49c44025c0bb5716aec",
+      "decision": "hold", "code": "different-article-photographs", "nativeHash": "bff8c8c84a210fb285b92b1c92edad6ead56d8c732824ad2fa55d1e3f2915cb0", "articleHash": null,
+      "fullOriginalViewed": true, "articleFrameViewed": true,
+      "reason": "原片是竖幅红花与绿叶。逐张对照三份当前文章配图：蓝紫绣球花坡、穹顶瀑布、庭院门前，均非同一全幅；温室、花园这些共同词不能证明是同一原图。"
+    },
+    {
+      "slug": "level-414", "ordinal": 4, "refId": "0a08b90346934515ebe2691f030afe06d6ccd36e6b87094c27ac715cfad46ef5",
+      "decision": "hold", "code": "article-crop-different-visible-subject", "nativeHash": "b78dbbc749c64ffc8afceb181bc72f14e5165d1395be1afc532670c1ea88c12a", "articleHash": "685ea8c6427806819a074d70b8fa833018c288ce36238bf28fe9e07671264a12",
+      "fullOriginalViewed": true, "articleFrameViewed": true,
+      "reason": "门锁、花盆及树枝能辨认出原作品；但文章图裁掉原片的桌面和猫，并非同一全幅。不能为凑图向正文引入猫，也不以文章裁图冒充原件。"
+    }
+  ]
+}

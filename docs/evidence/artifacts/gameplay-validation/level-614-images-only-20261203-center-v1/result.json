@@ -1,0 +1,126 @@
+{
+  "id": "level-614-images-only-20261203-center-v1",
+  "playerTurn": false,
+  "textClaim": false,
+  "automaticImageGate": false,
+  "manualReview": "not_performed",
+  "privateStage": ".cache\\campaign-image-workspaces\\level-614-Ods6lZ",
+  "fullFinalTextHash": "af9dc300760b7f3bc180e817b443562e26d7a3c1d65e59756cb3a9bcafae6598",
+  "attempts": [
+    {
+      "generationAttempt": 0,
+      "code": "SCENE_IMAGES_INCOMPLETE",
+      "stage": null,
+      "reason": null,
+      "verifiedCount": 2,
+      "requiredRequests": null,
+      "remainingRequests": null,
+      "localImageReasons": [
+        "三张图片与正文或相互之间不一致",
+        "镜头主体错误"
+      ]
+    }
+  ],
+  "originals": [
+    {
+      "id": "07ab4c4553159fc44244745cf179e5603bc19fac",
+      "slot": 1,
+      "sha256": "44faf24f35e2783bbf9d9fe81d0c09f260196c295a967c5cc798826f8e92be04",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-2-44faf24f35e2.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "id": "a93474f19f25ebc292102de67d0ea36921a963b0",
+      "slot": 0,
+      "sha256": "7dd072ea8528de1f0ff327e8d2ea3a0becc41173bc74d85d29e96836c16db7d4",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-1-7dd072ea8528.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "id": "1629764cd5814212cde2e9cb6bdbfce4d943ec33",
+      "slot": 2,
+      "sha256": "9e5da73a0f584c90a10c685cc441863914af07828165714d1d28647618cdb2fd",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-9e5da73a0f58.jpeg",
+      "jointlyQualified": false
+    }
+  ],
+  "storedDiagnostics": [
+    ".cache/image-review-jobs/05797d93a9ca1f9e5bc1ec1d012ee8eb864ecb54778c4dbfe327753037e4062a.job.json",
+    ".cache/pixel-observations-v1/2ebb22d40b3e598c8af75ba3f010ee96a86ba1452f6ecb0b2cd2f1ce9403651a.json",
+    ".cache/pixel-observations-v1/a8954dfea65ced01bcb8f318b1830b44b0bbd1c0157f412507988735500d474e.json"
+  ],
+  "endError": {
+    "code": "SCENE_IMAGES_INCOMPLETE",
+    "stage": null,
+    "reason": null,
+    "verifiedCount": 2,
+    "requiredRequests": null,
+    "remainingRequests": null,
+    "localImageReasons": [
+      "三张图片与正文或相互之间不一致",
+      "镜头主体错误"
+    ]
+  },
+  "completedAt": "2026-12-03T00:29:34.273Z",
+  "fourthSlot": null,
+  "budget": {
+    "used": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 3,
+      "visionHttp": 2
+    },
+    "limits": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 4,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "profile": "legacy-v1",
+    "requests": [
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8171
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8085
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 11098
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 3179
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 8438
+      }
+    ],
+    "elapsedMs": 83673
+  },
+  "transport": {
+    "textPosts": 0,
+    "imagePosts": 3,
+    "visionPosts": 2,
+    "generatedGets": 3,
+    "deniedSourceOrDependencyRequests": 0,
+    "sourceHttp": 0
+  },
+  "protectedFilesUnchanged": true
+}

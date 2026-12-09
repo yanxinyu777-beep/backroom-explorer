@@ -1,0 +1,8 @@
+{
+  "scope": "retained-actual-free-provider-final-not-quality-approval",
+  "model": "glm-4.1v-thinking-flash",
+  "assetHash": "a344bc4d71a21578dcc98662f5de353329712902522b2191c81738c9c636b525",
+  "evidenceRef": "artifacts/image-validation/2026-10-13T01-51-44-923Z-glm-4.1v-thinking-flash-real-presence-calibration.json",
+  "finalContent": "{\"observed\":\"实际所见\",\"windows\":[{\"位置\":\"左墙上方\",\"存在\":true}],\"mirrors\":[],\"uncertain\":false}",
+  "grantsQualityApproval": false
+}

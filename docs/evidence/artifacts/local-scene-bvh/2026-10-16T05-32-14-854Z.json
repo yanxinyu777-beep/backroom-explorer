@@ -1,0 +1,51 @@
+{
+  "scope": "actual-native-1024-gpu-intersection-ab-not-photorealism-acceptance",
+  "providerRequests": 0,
+  "externalRequests": 0,
+  "playerStateWrites": 0,
+  "images": [
+    {
+      "camera": "01-wide",
+      "nativePixels": 1048576,
+      "changed": 0,
+      "nonFinite": 0,
+      "maxNormalDifference": 0,
+      "maxDistanceDifference": 0,
+      "device": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+      "accelerator": {
+        "objects": 100,
+        "nodes": 63,
+        "maxDepth": 5
+      }
+    },
+    {
+      "camera": "02-tile-detail",
+      "nativePixels": 1048576,
+      "changed": 0,
+      "nonFinite": 0,
+      "maxNormalDifference": 0,
+      "maxDistanceDifference": 0,
+      "device": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+      "accelerator": {
+        "objects": 100,
+        "nodes": 63,
+        "maxDepth": 5
+      }
+    },
+    {
+      "camera": "03-basin",
+      "nativePixels": 1048576,
+      "changed": 0,
+      "nonFinite": 0,
+      "maxNormalDifference": 0,
+      "maxDistanceDifference": 0,
+      "device": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+      "accelerator": {
+        "objects": 100,
+        "nodes": 63,
+        "maxDepth": 5
+      }
+    }
+  ],
+  "passed": true
+}

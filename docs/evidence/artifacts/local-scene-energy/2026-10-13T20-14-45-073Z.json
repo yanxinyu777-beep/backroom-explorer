@@ -1,0 +1,121 @@
+{
+  "transportVersion": "matched-emitter-mixture-brdf-mis-v2",
+  "exactHelperSHA256": "af0057ffe0b37b966a71031b1fa7babd39622edffe230feb34c7060e00698394",
+  "scope": "isolated-actual-gpu-white-furnace-and-mis-math-not-picture-acceptance",
+  "samplesPerMaterial": 16384,
+  "providerRequests": 0,
+  "externalRequests": 0,
+  "playerStateWrites": 0,
+  "rows": [
+    {
+      "name": "porcelain-normal",
+      "values": [
+        0.7245937585830688,
+        0.8971593379974365,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.2",
+      "values": [
+        0.8140218257904053,
+        1.7757567167282104,
+        0.99871826171875,
+        1
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.05",
+      "values": [
+        0.8691501021385193,
+        6.154452800750732,
+        0.987548828125,
+        1
+      ]
+    },
+    {
+      "name": "porcelain-alternative-selection-0.5",
+      "values": [
+        0.7205697298049927,
+        1.4304089546203613,
+        0.99993896484375,
+        1
+      ]
+    },
+    {
+      "name": "metal-normal",
+      "values": [
+        0.924696683883667,
+        0.9635359048843384,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "metal-grazing-0.05",
+      "values": [
+        0.972817063331604,
+        3.3933796882629395,
+        0.98687744140625,
+        1
+      ]
+    },
+    {
+      "name": "white-polymer-normal",
+      "values": [
+        0.7251380681991577,
+        0.8488457798957825,
+        0.999755859375,
+        1
+      ]
+    },
+    {
+      "name": "rough-porcelain-grazing-0.2",
+      "values": [
+        0.5819711685180664,
+        1.0948669910430908,
+        0.93438720703125,
+        1
+      ]
+    },
+    {
+      "name": "mis-rare-bsdf",
+      "values": [
+        1,
+        9.99999993922529e-9,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "mis-equal",
+      "values": [
+        1,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "mis-rare-light",
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "water-air-water-eta-cancellation",
+      "values": [
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "passed": true,
+  "device": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)"
+}

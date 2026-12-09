@@ -1,0 +1,730 @@
+{
+  "scope": "real-current-source-production-candidate-adapter-and-native-loader",
+  "sourceHttpCalls": 0,
+  "modelHttpCalls": 0,
+  "playerStateWrites": 0,
+  "sceneApprovalGranted": false,
+  "sameSceneThreeViewsProved": false,
+  "checks": [
+    {
+      "key": "level-37",
+      "sourceUnchanged": true,
+      "candidateCount": 4,
+      "heldIdentities": [],
+      "candidates": [
+        {
+          "url": "/api/images/source/1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "width": 1748,
+          "height": 2185,
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive",
+            "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+          },
+          "creator": "u/AnarkyMusic",
+          "license": "CC-BY-SA-4.0",
+          "adapterAndNormalLoaderSameRawBytes": true,
+          "finalTextApprovalGranted": false
+        },
+        {
+          "url": "/api/images/source/6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "assetHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "width": 1748,
+          "height": 2480,
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive",
+            "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+          },
+          "creator": "u/AnarkyMusic",
+          "license": "CC-BY-SA-4.0",
+          "adapterAndNormalLoaderSameRawBytes": true,
+          "finalTextApprovalGranted": false
+        },
+        {
+          "url": "/api/images/source/a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "assetHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "width": 1731,
+          "height": 2289,
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive",
+            "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+          },
+          "creator": "u/AnarkyMusic",
+          "license": "CC-BY-SA-4.0",
+          "adapterAndNormalLoaderSameRawBytes": true,
+          "finalTextApprovalGranted": false
+        },
+        {
+          "url": "/api/images/source/905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "assetHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "width": 1748,
+          "height": 1996,
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive",
+            "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+          },
+          "creator": "u/AnarkyMusic",
+          "license": "CC-BY-SA-4.0",
+          "adapterAndNormalLoaderSameRawBytes": true,
+          "finalTextApprovalGranted": false
+        }
+      ],
+      "report": {
+        "version": "offline-source-scene-candidate-v1",
+        "mode": "offline-current-source",
+        "sourceHttpCalls": 0,
+        "modelHttpCalls": 0,
+        "approvalGranted": false,
+        "randomPoolChanged": false,
+        "playerSaveReadOrChanged": false,
+        "finalTextReviewed": false,
+        "sameSceneThreeViewsProved": false,
+        "results": [
+          {
+            "candidateId": "cb4b188da579a477294acae79442e9747ea917b29df734474ad86b0eb142bc7f",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-37",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+            },
+            "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+            "sourceUrlDigest": "0fb462b718354dcb70f47c4986182ceadbbac2b3edfd76629e10c2d6eb45cac6",
+            "appearances": [
+              {
+                "origin": "gallery",
+                "index": 0,
+                "caption": "一张Level 37的照片。",
+                "sourceEntryDigest": "0dbc12a2e0694f3909c2d8d311f210117ffc04b9146ea6437d78aacebd0bda46"
+              },
+              {
+                "origin": "lore-images",
+                "index": 0,
+                "caption": "一张Level 37的照片。",
+                "sourceEntryDigest": "3965bc696eaec996e597e9c88d4dde53ff03a6019e2acc3f75db8c2d17f73931"
+              }
+            ],
+            "credit": {
+              "status": "image-specific-retained-source-statement",
+              "imageLicenseEvidenceRetained": true,
+              "imageLicenseVerified": true,
+              "permissionScope": "this-image",
+              "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "creator": "u/AnarkyMusic",
+              "creatorLink": "https://www.instagram.com/anarky.3d/",
+              "license": "CC-BY-SA-4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+              "sourceStatementRef": {
+                "entryIndex": 38,
+                "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                "section": [
+                  "入口与出口",
+                  "出口"
+                ]
+              },
+              "modifications": "未修改原始像素",
+              "reuseRequirements": [
+                "Credit the image creator",
+                "Link the original source and license",
+                "Indicate modifications",
+                "Share adapted images under the same license"
+              ],
+              "retainedParagraphRefs": [
+                {
+                  "entryIndex": 38,
+                  "section": [
+                    "入口与出口",
+                    "出口"
+                  ],
+                  "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                  "authority": "retained-source-credit-paragraph"
+                }
+              ],
+              "legalOrSceneApproval": false
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+            "bytes": 493369,
+            "originalBytesUnchanged": true,
+            "actualRasterDecoded": true,
+            "width": 1748,
+            "height": 2185,
+            "format": "jpeg",
+            "valid": true,
+            "contentType": "image/jpeg",
+            "resolutionRequirementMet": true,
+            "immutable": {
+              "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+              "url": "/api/images/source/1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+              "originalPixelsVerified": true,
+              "bytes": 493369,
+              "contentType": "image/jpeg",
+              "width": 1748,
+              "height": 2185
+            },
+            "storage": "verified-local-source-snapshot",
+            "snapshotFetchedAt": 1791924099816,
+            "status": "acquired-licensed-candidate",
+            "approvalGranted": false
+          },
+          {
+            "candidateId": "396570b81209d638d084ab869750e321570925fe1420f31da356800ed35027db",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-37",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+            },
+            "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+            "sourceUrlDigest": "402ff420db8df6bc036614b4ea5b9e673d8d77bb1c3b9e93840c21c67acc5f7b",
+            "appearances": [
+              {
+                "origin": "gallery",
+                "index": 1,
+                "caption": "Level 37的另一张照片。",
+                "sourceEntryDigest": "53b7f0f4056cee5a92bff6825e15d39d9ef16c11bbddec937461769663385ca0"
+              },
+              {
+                "origin": "lore-images",
+                "index": 1,
+                "caption": "Level 37的另一张照片。",
+                "sourceEntryDigest": "ff3617fabc7a330e2334cde562f4ce350519019a1d286933fb87546b58aeed00"
+              }
+            ],
+            "credit": {
+              "status": "image-specific-retained-source-statement",
+              "imageLicenseEvidenceRetained": true,
+              "imageLicenseVerified": true,
+              "permissionScope": "this-image",
+              "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "creator": "u/AnarkyMusic",
+              "creatorLink": "https://www.instagram.com/anarky.3d/",
+              "license": "CC-BY-SA-4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+              "sourceStatementRef": {
+                "entryIndex": 38,
+                "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                "section": [
+                  "入口与出口",
+                  "出口"
+                ]
+              },
+              "modifications": "未修改原始像素",
+              "reuseRequirements": [
+                "Credit the image creator",
+                "Link the original source and license",
+                "Indicate modifications",
+                "Share adapted images under the same license"
+              ],
+              "retainedParagraphRefs": [
+                {
+                  "entryIndex": 38,
+                  "section": [
+                    "入口与出口",
+                    "出口"
+                  ],
+                  "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                  "authority": "retained-source-credit-paragraph"
+                }
+              ],
+              "legalOrSceneApproval": false
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "assetHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+            "bytes": 508351,
+            "originalBytesUnchanged": true,
+            "actualRasterDecoded": true,
+            "width": 1748,
+            "height": 2480,
+            "format": "jpeg",
+            "valid": true,
+            "contentType": "image/jpeg",
+            "resolutionRequirementMet": true,
+            "immutable": {
+              "assetHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+              "url": "/api/images/source/6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+              "originalPixelsVerified": true,
+              "bytes": 508351,
+              "contentType": "image/jpeg",
+              "width": 1748,
+              "height": 2480
+            },
+            "storage": "verified-local-source-snapshot",
+            "snapshotFetchedAt": 1791350268884,
+            "status": "acquired-licensed-candidate",
+            "approvalGranted": false
+          },
+          {
+            "candidateId": "228315ffbcb390f28d646b57402157016cec2f42e40532d030c6fda5f8861262",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-37",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+            },
+            "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+            "sourceUrlDigest": "0d45f885a22cd9d367e2f05eded0ea8216b2f4026796fbe96741d8412ae4346d",
+            "appearances": [
+              {
+                "origin": "gallery",
+                "index": 2,
+                "caption": "水波在走廊中荡漾。",
+                "sourceEntryDigest": "0b459ab75d3b3239cdd2fae1e6c94d256d68f48e3ec55a648d9b10b2c27296d0"
+              },
+              {
+                "origin": "lore-images",
+                "index": 2,
+                "caption": "水波在走廊中荡漾。",
+                "sourceEntryDigest": "ea3a2d27c889158f50cf7d70a4fd732f050307c496bac93fd05fcb5589bb68c3"
+              }
+            ],
+            "credit": {
+              "status": "image-specific-retained-source-statement",
+              "imageLicenseEvidenceRetained": true,
+              "imageLicenseVerified": true,
+              "permissionScope": "this-image",
+              "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "creator": "u/AnarkyMusic",
+              "creatorLink": "https://www.instagram.com/anarky.3d/",
+              "license": "CC-BY-SA-4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+              "sourceStatementRef": {
+                "entryIndex": 38,
+                "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                "section": [
+                  "入口与出口",
+                  "出口"
+                ]
+              },
+              "modifications": "未修改原始像素",
+              "reuseRequirements": [
+                "Credit the image creator",
+                "Link the original source and license",
+                "Indicate modifications",
+                "Share adapted images under the same license"
+              ],
+              "retainedParagraphRefs": [
+                {
+                  "entryIndex": 38,
+                  "section": [
+                    "入口与出口",
+                    "出口"
+                  ],
+                  "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                  "authority": "retained-source-credit-paragraph"
+                }
+              ],
+              "legalOrSceneApproval": false
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "assetHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+            "bytes": 366041,
+            "originalBytesUnchanged": true,
+            "actualRasterDecoded": true,
+            "width": 1731,
+            "height": 2289,
+            "format": "jpeg",
+            "valid": true,
+            "contentType": "image/jpeg",
+            "resolutionRequirementMet": true,
+            "immutable": {
+              "assetHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+              "url": "/api/images/source/a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+              "originalPixelsVerified": true,
+              "bytes": 366041,
+              "contentType": "image/jpeg",
+              "width": 1731,
+              "height": 2289
+            },
+            "storage": "verified-local-source-snapshot",
+            "snapshotFetchedAt": 1791350268053,
+            "status": "acquired-licensed-candidate",
+            "approvalGranted": false
+          },
+          {
+            "candidateId": "567c5eca2f0624bd4ea7b7c423040b6e02b7d653732fba6458ef9ae85632ce11",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-37",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+            },
+            "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+            "sourceUrlDigest": "6070605141cb9a23d22f9d041b0ac8004b0564e1c4004b4b6113a6ce5e4234d4",
+            "appearances": [
+              {
+                "origin": "gallery",
+                "index": 3,
+                "caption": "光线渗入了黑暗的角落。",
+                "sourceEntryDigest": "6bb37f9e053e410de3eae9b7e23bfcdb79ea23cd1ad3eab1c32c1b81f0d6a6e5"
+              },
+              {
+                "origin": "lore-images",
+                "index": 3,
+                "caption": "光线渗入了黑暗的角落。",
+                "sourceEntryDigest": "4e7d6d083adb6b39f008ae98bf35277dc57f43e6853f888c0834e55943d93a20"
+              }
+            ],
+            "credit": {
+              "status": "image-specific-retained-source-statement",
+              "imageLicenseEvidenceRetained": true,
+              "imageLicenseVerified": true,
+              "permissionScope": "this-image",
+              "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "creator": "u/AnarkyMusic",
+              "creatorLink": "https://www.instagram.com/anarky.3d/",
+              "license": "CC-BY-SA-4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+              "sourceStatementRef": {
+                "entryIndex": 38,
+                "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                "section": [
+                  "入口与出口",
+                  "出口"
+                ]
+              },
+              "modifications": "未修改原始像素",
+              "reuseRequirements": [
+                "Credit the image creator",
+                "Link the original source and license",
+                "Indicate modifications",
+                "Share adapted images under the same license"
+              ],
+              "retainedParagraphRefs": [
+                {
+                  "entryIndex": 38,
+                  "section": [
+                    "入口与出口",
+                    "出口"
+                  ],
+                  "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                  "authority": "retained-source-credit-paragraph"
+                }
+              ],
+              "legalOrSceneApproval": false
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "assetHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+            "bytes": 375251,
+            "originalBytesUnchanged": true,
+            "actualRasterDecoded": true,
+            "width": 1748,
+            "height": 1996,
+            "format": "jpeg",
+            "valid": true,
+            "contentType": "image/jpeg",
+            "resolutionRequirementMet": true,
+            "immutable": {
+              "assetHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+              "url": "/api/images/source/905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+              "originalPixelsVerified": true,
+              "bytes": 375251,
+              "contentType": "image/jpeg",
+              "width": 1748,
+              "height": 1996
+            },
+            "storage": "verified-local-source-snapshot",
+            "snapshotFetchedAt": 1791350269723,
+            "status": "acquired-licensed-candidate",
+            "approvalGranted": false
+          }
+        ],
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-37",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "8e6c0261bc4c0c1b149f6a5a29882960e413c439adf2c7971bbc0166b78b36c0"
+        },
+        "originalReferenceCount": 0,
+        "resolvedOriginalReferenceCount": 0,
+        "originalMetadataResults": [],
+        "listedCandidateCount": 4,
+        "attemptedCandidateCount": 4,
+        "retainedLicensedCandidateCount": 4,
+        "heldMissingImagePermissionCount": 0
+      }
+    },
+    {
+      "key": "level-68",
+      "sourceUnchanged": true,
+      "candidateCount": 0,
+      "heldIdentities": [
+        "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+      ],
+      "candidates": [],
+      "report": {
+        "version": "offline-source-scene-candidate-v1",
+        "mode": "offline-current-source",
+        "sourceHttpCalls": 0,
+        "modelHttpCalls": 0,
+        "approvalGranted": false,
+        "randomPoolChanged": false,
+        "playerSaveReadOrChanged": false,
+        "finalTextReviewed": false,
+        "sameSceneThreeViewsProved": false,
+        "results": [
+          {
+            "candidateId": "18ad535d7025b752811f9480c79ad01bc6f0ca111ec4e5c1d69b5a02970c4608",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-68",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+            },
+            "sourceUrl": "https://backrooms-wiki.wikidot.com/local--files/level-68/theater",
+            "sourceUrlDigest": "d7132c8ef179a4656213c393e1a4894a65d65e6c0eb3fde5ad9d9f4cda5b77d3",
+            "appearances": [
+              {
+                "origin": "gallery",
+                "index": 0,
+                "caption": "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。",
+                "sourceEntryDigest": "3f7ba7096ce519641e6c49e5e2a73b11d2b18f6a78b58932d3a3e95be9e52f92"
+              }
+            ],
+            "credit": {
+              "status": "unverified",
+              "imageLicenseEvidenceRetained": false,
+              "imageLicenseVerified": false,
+              "retainedParagraphRefs": [],
+              "reason": "image-specific-credit-not-retained",
+              "legalOrSceneApproval": false
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "status": "missing",
+            "reason": "offline-original-not-cached"
+          },
+          {
+            "candidateId": "4a2daf8709e68f522e7e1bcaf20a164b9f10f3f673214c24fd5fdc23bcdb6570",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-68",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+            },
+            "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "sourceUrlDigest": "83df5347bd02393143c62dfa11bab20e7d41e395facdc83a5349601e558b3834",
+            "appearances": [
+              {
+                "origin": "retained-credit-page-original",
+                "index": 8,
+                "caption": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+                "sourceEntryDigest": "375818b1580ee6608dca4149926a6b8ebaa7f01d933faf74e1b1d61785d420a8",
+                "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+                "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+                "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+              }
+            ],
+            "credit": {
+              "status": "unverified",
+              "imageLicenseEvidenceRetained": false,
+              "imageLicenseVerified": false,
+              "retainedParagraphRefs": [],
+              "reason": "image-specific-credit-not-retained",
+              "legalOrSceneApproval": false
+            },
+            "originalSourceAttribution": {
+              "version": "commons-original-resolution-v1",
+              "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+              "sourceIdentity": {
+                "sourceId": "wikidot-cn",
+                "canon": "wikidot",
+                "levelSlug": "level-68",
+                "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+                "archiveVersion": "lore-v3-complete-dom-archive",
+                "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+              },
+              "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+              "canonicalFilePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg",
+              "fileTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+              "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "width": 3000,
+              "height": 2415,
+              "bytes": 1702346,
+              "contentType": "image/jpeg",
+              "apiTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+              "apiPageId": 17046135,
+              "apiResponseHash": "9a4a17db2e8d596973b2a7672c3b28a4f647e79c028b4386ef1369e905e6e0c3",
+              "originalFileReturnedBySite": true,
+              "creator": "Russell Lee",
+              "creatorLink": "https://en.wikipedia.org/wiki/en:Russell_Lee_(photographer)",
+              "credit": "U.S. National Archives and Records Administration",
+              "license": "Public domain",
+              "licenseUrl": "",
+              "attributionRequired": false,
+              "copyrighted": false,
+              "usageTerms": "Public domain",
+              "qualityApproved": false,
+              "permissionApprovalGranted": false,
+              "sceneApprovalGranted": false,
+              "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+            },
+            "approvedForDisplay": false,
+            "semanticReviewComplete": false,
+            "assetHash": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+            "bytes": 1702346,
+            "originalBytesUnchanged": true,
+            "actualRasterDecoded": true,
+            "width": 3000,
+            "height": 2415,
+            "format": "jpeg",
+            "valid": true,
+            "contentType": "image/jpeg",
+            "resolutionRequirementMet": true,
+            "immutable": {
+              "assetHash": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+              "url": "/api/images/source/d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+              "originalPixelsVerified": true,
+              "bytes": 1702346,
+              "contentType": "image/jpeg",
+              "width": 3000,
+              "height": 2415
+            },
+            "storage": "verified-local-source-snapshot",
+            "snapshotFetchedAt": 1791924097496,
+            "status": "acquired-unlicensed-candidate",
+            "approvalGranted": false
+          }
+        ],
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-68",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+        },
+        "originalReferenceCount": 1,
+        "resolvedOriginalReferenceCount": 1,
+        "originalMetadataResults": [
+          {
+            "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-68",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+            },
+            "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+            "approvalGranted": false,
+            "status": "resolved",
+            "storage": "source-bound-metadata-cache",
+            "resolution": {
+              "version": "commons-original-resolution-v1",
+              "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+              "sourceIdentity": {
+                "sourceId": "wikidot-cn",
+                "canon": "wikidot",
+                "levelSlug": "level-68",
+                "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+                "archiveVersion": "lore-v3-complete-dom-archive",
+                "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+              },
+              "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+              "canonicalFilePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg",
+              "fileTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+              "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "width": 3000,
+              "height": 2415,
+              "bytes": 1702346,
+              "contentType": "image/jpeg",
+              "apiTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+              "apiPageId": 17046135,
+              "apiResponseHash": "9a4a17db2e8d596973b2a7672c3b28a4f647e79c028b4386ef1369e905e6e0c3",
+              "originalFileReturnedBySite": true,
+              "creator": "Russell Lee",
+              "creatorLink": "https://en.wikipedia.org/wiki/en:Russell_Lee_(photographer)",
+              "credit": "U.S. National Archives and Records Administration",
+              "license": "Public domain",
+              "licenseUrl": "",
+              "attributionRequired": false,
+              "copyrighted": false,
+              "usageTerms": "Public domain",
+              "qualityApproved": false,
+              "permissionApprovalGranted": false,
+              "sceneApprovalGranted": false,
+              "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+            }
+          }
+        ],
+        "listedCandidateCount": 2,
+        "attemptedCandidateCount": 2,
+        "retainedLicensedCandidateCount": 0,
+        "heldMissingImagePermissionCount": 1
+      }
+    },
+    {
+      "key": "level-c-770",
+      "sourceUnchanged": true,
+      "candidateCount": 0,
+      "heldIdentities": [],
+      "candidates": [],
+      "report": {
+        "version": "offline-source-scene-candidate-v1",
+        "mode": "offline-current-source",
+        "sourceHttpCalls": 0,
+        "modelHttpCalls": 0,
+        "approvalGranted": false,
+        "randomPoolChanged": false,
+        "playerSaveReadOrChanged": false,
+        "finalTextReviewed": false,
+        "sameSceneThreeViewsProved": false,
+        "results": [],
+        "sourceIdentity": null,
+        "originalReferenceCount": 0,
+        "resolvedOriginalReferenceCount": 0,
+        "originalMetadataResults": [],
+        "listedCandidateCount": 0,
+        "attemptedCandidateCount": 0,
+        "retainedLicensedCandidateCount": 0,
+        "heldMissingImagePermissionCount": 0
+      }
+    }
+  ],
+  "passed": true,
+  "playerLedgerUnchanged": true
+}

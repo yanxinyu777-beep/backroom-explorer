@@ -1,0 +1,1557 @@
+{
+  "version": "fixed-real-source-original-resolution-v1",
+  "capturedAt": "2026-10-13T20:41:39.877Z",
+  "references": [
+    {
+      "version": "retained-source-image-reference-v1",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-68",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+      },
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+      "fileTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+      "canonicalFilePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg",
+      "origin": "retained-lore-link",
+      "linkIndex": 8,
+      "linkDigest": "375818b1580ee6608dca4149926a6b8ebaa7f01d933faf74e1b1d61785d420a8",
+      "caption": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+      "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2"
+    }
+  ],
+  "officialResponses": [
+    {
+      "batchcomplete": "",
+      "query": {
+        "pages": {
+          "17046135": {
+            "pageid": 17046135,
+            "ns": 6,
+            "title": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+            "imagerepository": "local",
+            "imageinfo": [
+              {
+                "size": 1702346,
+                "width": 3000,
+                "height": 2415,
+                "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+                "descriptionurl": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+                "descriptionshorturl": "https://commons.wikimedia.org/w/index.php?curid=17046135",
+                "extmetadata": {
+                  "DateTime": {
+                    "value": "2011-10-20 08:14:10",
+                    "source": "mediawiki-metadata",
+                    "hidden": ""
+                  },
+                  "ObjectName": {
+                    "value": "<div class=\"fn\">\n<i>Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah.</i></div>",
+                    "source": "commons-desc-page"
+                  },
+                  "CommonsMetadataExtension": {
+                    "value": 1.2,
+                    "source": "extension",
+                    "hidden": ""
+                  },
+                  "Categories": {
+                    "value": "PD US Government|Images from the National Archives and Records Administration|Media contributed by the National Archives and Records Administration|Cinemas in Utah|Artworks without Wikidata item|Coal mining in Utah|CC-PD-Mark|Columbia, Utah|US National Archives series: Photographs of the Medical Survey of the Bituminous Coal Industry, compiled 1946 - 1947|Coal Mines Administration Medical Survey, 1946–1947|United States photographs taken on 1946-07-05|July 1946 in Utah|NARA-Author with ARC: B",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Assessments": {
+                    "value": "",
+                    "source": "commons-categories",
+                    "hidden": ""
+                  },
+                  "Artist": {
+                    "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Russell_Lee_(photographer)\" class=\"extiw\" title=\"w:en:Russell Lee (photographer)\"><span title=\"American photographer and photojournalist (1903–1986)\">Russell Lee</span></a></bdi>",
+                    "source": "commons-desc-page"
+                  },
+                  "DateTimeOriginal": {
+                    "value": "5 July 1946<div style=\"display: none;\">date QS:P571,+1946-07-05T00:00:00Z/11</div>",
+                    "source": "commons-desc-page"
+                  },
+                  "Credit": {
+                    "value": "<a href=\"https://en.wikipedia.org/wiki/U.S._National_Archives_and_Records_Administration\" class=\"extiw\" title=\"en:U.S. National Archives and Records Administration\">U.S. National Archives and Records Administration</a>",
+                    "source": "commons-desc-page"
+                  },
+                  "LicenseShortName": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "UsageTerms": {
+                    "value": "Public domain",
+                    "source": "commons-desc-page"
+                  },
+                  "AttributionRequired": {
+                    "value": "false",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Copyrighted": {
+                    "value": "False",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "Restrictions": {
+                    "value": "",
+                    "source": "commons-desc-page",
+                    "hidden": ""
+                  },
+                  "License": {
+                    "value": "pd",
+                    "source": "commons-templates",
+                    "hidden": ""
+                  }
+                },
+                "mime": "image/jpeg"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "resolutions": [
+    {
+      "version": "commons-original-resolution-v1",
+      "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-68",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+      },
+      "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+      "canonicalFilePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg",
+      "fileTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000,
+      "height": 2415,
+      "bytes": 1702346,
+      "contentType": "image/jpeg",
+      "apiTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+      "apiPageId": 17046135,
+      "apiResponseHash": "9a4a17db2e8d596973b2a7672c3b28a4f647e79c028b4386ef1369e905e6e0c3",
+      "originalFileReturnedBySite": true,
+      "creator": "Russell Lee",
+      "creatorLink": "https://en.wikipedia.org/wiki/en:Russell_Lee_(photographer)",
+      "credit": "U.S. National Archives and Records Administration",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "attributionRequired": false,
+      "copyrighted": false,
+      "usageTerms": "Public domain",
+      "qualityApproved": false,
+      "permissionApprovalGranted": false,
+      "sceneApprovalGranted": false,
+      "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+    }
+  ],
+  "images": [
+    {
+      "kind": "commons-source-file-page",
+      "levelSlug": "level-68",
+      "assetHash": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+      "filename": "commons-theater-original.img",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3000,
+      "height": 2415,
+      "bytes": 1702346
+    },
+    {
+      "kind": "explicit-wikidot-original",
+      "levelSlug": "level-37",
+      "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+      "filename": "wikidot-poolrooms-original.img",
+      "originalUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+      "width": 1748,
+      "height": 2185,
+      "bytes": 493369
+    }
+  ],
+  "levels": [
+    {
+      "level": {
+        "slug": "level-68",
+        "label": "Level 68",
+        "alias": "电影院- 啖你院",
+        "title": "Level 68 - “电影院- 啖你院”",
+        "difficulty": "在线档案 / 迷失诱导",
+        "survivalDifficulty": "Class 3",
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-68",
+        "summary": [
+          "Level 68的物理外观像是一巨大的影院建筑；具有延伸极长的走廊，走廊两侧的门各通向不同的房间。这些房间中放置有一排排座椅，每排各具不同的数量和造型；不过，它们始终是红色的，粘液状的物质覆盖在其表面。尽管存在这些异常且整体令人反感的特点，但人们通常还是会倾向于坐在距他们最近的座椅上，这通常被描述为异常舒适。",
+          "一旦这一进程完成，在房间中的大荧幕上将会开始播放电影。不同房间播放的影像各不相同，而且不是任何后室外存在的电影。这些电影通常本质上只是一些图像；虽然人们在观看这些视频时通常不会做出排斥或厌恶的反应，但这可能意味着这些视频具有催眠作用。",
+          "一旦电影结束，观看它的人将在死于休克前被暴力地抓住。此后，他们的身体将被消化酶破坏，被座椅吸收，而残余物或许会被转移到Level 68的其他部分。鉴于此，并不建议身处Level 68的人进入这些房间。"
+        ],
+        "summarySource": "wiki",
+        "blocks": [
+          "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。",
+          "Level 68是后室的第69层。其为一巨大的电影院；建筑像是美国东北部地区使用的风格。Level 68中的物品本质上都是生物性的，真菌的生长遍布此处。",
+          "Level 68的物理外观像是一巨大的影院建筑；具有延伸极长的走廊，走廊两侧的门各通向不同的房间。这些房间中放置有一排排座椅，每排各具不同的数量和造型；不过，它们始终是红色的，粘液状的物质覆盖在其表面。尽管存在这些异常且整体令人反感的特点，但人们通常还是会倾向于坐在距他们最近的座椅上，这通常被描述为异常舒适。",
+          "一旦房间中的所有个体都已入座，这些座椅将释放一种会快速液化并再固化人体组织与布料的化学酶；这通常会最终使个体与座椅融为一体，使得一个人不可能再凭一己之力从上面离开；不过由于这些座椅对人类精神的影响，人们通常不会想起离开座椅这件事。",
+          "一旦这一进程完成，在房间中的大荧幕上将会开始播放电影。不同房间播放的影像各不相同，而且不是任何后室外存在的电影。这些电影通常本质上只是一些图像；虽然人们在观看这些视频时通常不会做出排斥或厌恶的反应，但这可能意味着这些视频具有催眠作用。",
+          "一旦电影结束，观看它的人将在死于休克前被暴力地抓住。此后，他们的身体将被消化酶破坏，被座椅吸收，而残余物或许会被转移到Level 68的其他部分。鉴于此，并不建议身处Level 68的人进入这些房间。",
+          "目前为止，在Level 68中并未找到人类基地；不过一些画作和文字使人们相信一些团体或许位于本层中某个未被发现的地方。",
+          "Level 68可通过在Level 11中寻找到一座电影院来进入。",
+          "切入荧幕将会带你去往Level 94。",
+          "本层中存在一些位于拐落处的门扉，它们之中一些红色的门与Level 117中的一扇门十分相似。穿过这些门会带你去往Level 74。"
+        ],
+        "supplementalSources": [],
+        "loreSource": {
+          "version": "lore-v3-complete-dom-archive",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-68",
+          "entries": [
+            {
+              "section": [],
+              "text": "生存难度：生存難度："
+            },
+            {
+              "section": [],
+              "text": "等级等級 3"
+            },
+            {
+              "section": [],
+              "text": "{$one}"
+            },
+            {
+              "section": [],
+              "text": "{$two}"
+            },
+            {
+              "section": [],
+              "text": "{$three}"
+            },
+            {
+              "section": [],
+              "text": "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。"
+            },
+            {
+              "section": [],
+              "text": "Level 68是后室的第69层。其为一巨大的电影院；建筑像是美国东北部地区使用的风格。Level 68中的物品本质上都是生物性的，真菌的生长遍布此处。"
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "Level 68的物理外观像是一巨大的影院建筑；具有延伸极长的走廊，走廊两侧的门各通向不同的房间。这些房间中放置有一排排座椅，每排各具不同的数量和造型；不过，它们始终是红色的，粘液状的物质覆盖在其表面。尽管存在这些异常且整体令人反感的特点，但人们通常还是会倾向于坐在距他们最近的座椅上，这通常被描述为异常舒适。"
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "一旦房间中的所有个体都已入座，这些座椅将释放一种会快速液化并再固化人体组织与布料的化学酶；这通常会最终使个体与座椅融为一体，使得一个人不可能再凭一己之力从上面离开；不过由于这些座椅对人类精神的影响，人们通常不会想起离开座椅这件事。"
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "一旦这一进程完成，在房间中的大荧幕上将会开始播放电影。不同房间播放的影像各不相同，而且不是任何后室外存在的电影。这些电影通常本质上只是一些图像；虽然人们在观看这些视频时通常不会做出排斥或厌恶的反应，但这可能意味着这些视频具有催眠作用。"
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "一旦电影结束，观看它的人将在死于休克前被暴力地抓住。此后，他们的身体将被消化酶破坏，被座椅吸收，而残余物或许会被转移到Level 68的其他部分。鉴于此，并不建议身处Level 68的人进入这些房间。"
+            },
+            {
+              "section": [
+                "基地、前哨和社区："
+              ],
+              "text": "目前为止，在Level 68中并未找到人类基地；不过一些画作和文字使人们相信一些团体或许位于本层中某个未被发现的地方。"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "入口"
+              ],
+              "text": "Level 68可通过在Level 11中寻找到一座电影院来进入。"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "切入荧幕将会带你去往Level 94。"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "本层中存在一些位于拐落处的门扉，它们之中一些红色的门与Level 117中的一扇门十分相似。穿过这些门会带你去往Level 74。"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "作者： Hexick"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "译者：DigIntoGrave"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "图片出处： https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg"
+            },
+            {
+              "section": [
+                "入口和出口：",
+                "出口"
+              ],
+              "text": "« Level 67 | Level 68 | Level 69 »"
+            }
+          ],
+          "chars": 1057,
+          "truncated": false,
+          "links": [
+            {
+              "text": "Level 11",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-11"
+            },
+            {
+              "text": "Level 94",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-94"
+            },
+            {
+              "text": "Level 117",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-117"
+            },
+            {
+              "text": "Level 74",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-74"
+            },
+            {
+              "text": "",
+              "url": "http://www.wikidot.com/user:info/hexick"
+            },
+            {
+              "text": "Hexick",
+              "url": "http://www.wikidot.com/user:info/hexick"
+            },
+            {
+              "text": "",
+              "url": "http://www.wikidot.com/user:info/digintograve"
+            },
+            {
+              "text": "DigIntoGrave",
+              "url": "http://www.wikidot.com/user:info/digintograve"
+            },
+            {
+              "text": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+              "url": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg"
+            },
+            {
+              "text": "Level 67",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-67"
+            },
+            {
+              "text": "Level 69",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-69"
+            }
+          ],
+          "images": [
+            {
+              "url": "http://backrooms-wiki.wikidot.com/local--files/level-68/theater",
+              "caption": "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。"
+            }
+          ],
+          "license": "",
+          "transport": {
+            "canonicalUrl": "https://backrooms-wiki-cn.wikidot.com/level-68",
+            "fetchedUrl": "https://brcn.backroomswiki.cn/level-68",
+            "via": "cn-readonly-proxy",
+            "fetchedAt": "2026-09-14T06:53:40.362Z",
+            "elapsedMs": 739,
+            "title": "Level 68 - “电影院- 啖你院”"
+          }
+        },
+        "sources": {
+          "primary": "https://backrooms-wiki-cn.wikidot.com/level-68",
+          "supplementary": []
+        },
+        "gallery": [
+          {
+            "rawUrl": "https://backrooms-wiki.wikidot.com/local--files/level-68/theater",
+            "url": "https://backrooms-wiki.wikidot.com/local--files/level-68/theater",
+            "caption": "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。",
+            "source": "wiki"
+          }
+        ],
+        "visualPrompt": "endless fungal garden, blue fog, damp darkness, eerie documentary photography",
+        "openingActions": [
+          "检查建筑入口与遮蔽处",
+          "核对走廊转折与固定参照",
+          "检查门框与门缝差异",
+          "核对相邻房间结构差异"
+        ],
+        "hazards": [],
+        "entities": [],
+        "finds": [],
+        "groups": [],
+        "sourceContract": {
+          "version": "2026-09-07.source.v11-equipment-not-path",
+          "corpusHash": "e4aa7cd1a7de53cf8c9fb881e2aef8bceca4aecd",
+          "entities": [],
+          "portableItems": [],
+          "hazards": [],
+          "organizations": [],
+          "operableObjects": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间",
+            "影像",
+            "些图像"
+          ],
+          "visualCues": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间",
+            "影像",
+            "些图像"
+          ],
+          "spatialAnchors": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间",
+            "影像",
+            "些图像"
+          ],
+          "pathObjects": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间"
+          ],
+          "openingActions": [
+            "检查建筑入口与遮蔽处",
+            "核对走廊转折与固定参照",
+            "检查门框与门缝差异",
+            "核对相邻房间结构差异"
+          ],
+          "evidence": [
+            {
+              "kind": "operableObject",
+              "canonical": "建筑",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "Level 68的物理外观像是一巨大的影院建筑；",
+              "charStart": 0,
+              "charEnd": 24,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "走廊",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "具有延伸极长的走廊，走廊两侧的门各通向不同的房间。",
+              "charStart": 24,
+              "charEnd": 49,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "门",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "具有延伸极长的走廊，走廊两侧的门各通向不同的房间。",
+              "charStart": 24,
+              "charEnd": 49,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "房间",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "具有延伸极长的走廊，走廊两侧的门各通向不同的房间。",
+              "charStart": 24,
+              "charEnd": 49,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "影像",
+              "aliases": [
+                "影像"
+              ],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "不同房间播放的影像各不相同，而且不是任何后室外存在的电影。",
+              "charStart": 183,
+              "charEnd": 212,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "些图像",
+              "aliases": [
+                "些图像"
+              ],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "excerpt": "这些电影通常本质上只是一些图像；",
+              "charStart": 212,
+              "charEnd": 228,
+              "polarity": "positive"
+            }
+          ]
+        },
+        "semanticContract": {
+          "version": "2026-07-27.contract.v3",
+          "domain": "garden",
+          "domainLabel": "迷失诱导",
+          "confidence": 98,
+          "evidence": [
+            "rule:garden",
+            "visual:room:13"
+          ],
+          "anchorLines": [
+            "Level 68的物理外观像是一巨大的影院建筑；具有延伸极长的走廊，走廊两侧的门各通向不同的房间。这些房间中放置有一排排座椅，每排各具不同的数量和造型；不过，它们始终是红色的，粘液状的物质覆盖在其表面。尽管存在这些异常且整体令人反感的特点，但人们通常还是会倾向于坐在距他们最近的座椅上，这通常被描述为异常舒适。",
+            "一旦这一进程完成，在房间中的大荧幕上将会开始播放电影。不同房间播放的影像各不相同，而且不是任何后室外存在的电影。这些电影通常本质上只是一些图像；虽然人们在观看这些视频时通常不会做出排斥或厌恶的反应，但这可能意味着这些视频具有催眠作用。",
+            "一旦电影结束，观看它的人将在死于休克前被暴力地抓住。此后，他们的身体将被消化酶破坏，被座椅吸收，而残余物或许会被转移到Level 68的其他部分。鉴于此，并不建议身处Level 68的人进入这些房间。",
+            "Level 68其中一间房间的照片。本照片由一名已注销账号的未知用户拍摄。"
+          ],
+          "domainRequiredCues": [],
+          "mustIncludeCues": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间"
+          ],
+          "forbiddenCues": [
+            "收银台",
+            "柜台",
+            "中庭"
+          ],
+          "imageKeywords": [
+            "建筑",
+            "走廊",
+            "门",
+            "房间",
+            "影像",
+            "些图像",
+            "hallway",
+            "room"
+          ],
+          "preferredActions": [
+            "检查建筑入口与遮蔽处",
+            "核对走廊转折与固定参照",
+            "检查门框与门缝差异"
+          ],
+          "survivalDifficulty": "Class 3"
+        },
+        "facts": {
+          "identity": {
+            "slug": "level-68",
+            "title": "Level 68",
+            "canon": "wikidot-cn"
+          },
+          "space": [
+            "这里的物理外观像是一巨大的影院建筑",
+            "具有延伸极长的走廊，走廊两侧的门各通向不同的房间",
+            "这些房间中放置有一排排座椅，每排各具不同的数量和造型",
+            "一旦这一进程完成，在房间中的大荧幕上将会开始播放电影",
+            "不同房间播放的影像各不相同，而且不是任何后室外存在的电影",
+            "鉴于此，并不建议身处这里的人进入这些房间",
+            "这里其中一间房间的照片",
+            "建筑像是美国东北部地区使用的风格",
+            "一旦房间中的所有个体都已入座，这些座椅将释放一种会快速液化并再固化人体组织与布料的化学酶"
+          ],
+          "materials": [],
+          "sensoryRules": [],
+          "anomalies": [
+            "具有延伸极长的走廊，走廊两侧的门各通向不同的房间",
+            "这些房间中放置有一排排座椅，每排各具不同的数量和造型",
+            "不同房间播放的影像各不相同，而且不是任何后室外存在的电影",
+            "虽然人们在观看这些视频时通常不会做出排斥或厌恶的反应，但这可能意味着这些视频具有催眠作用",
+            "不过由于这些座椅对人类精神的影响，人们通常不会想起离开座椅这件事"
+          ],
+          "hazards": [],
+          "entities": [],
+          "resources": [],
+          "exits": [],
+          "playability": {
+            "playable": true,
+            "category": "safe-haven",
+            "reason": "安全层级，适合休息和探索",
+            "checks": {
+              "isTimeAnomalous": false,
+              "isObservationLimited": false,
+              "isPureNarrative": false,
+              "isInstantDeath": false,
+              "hasActionSpace": true
+            },
+            "source": "auto"
+          },
+          "metadata": {
+            "extractedAt": "2026-09-14T06:53:40.420Z",
+            "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-68",
+            "contentHash": "5a8aea7daaad26d5"
+          }
+        },
+        "levelIntro": [
+          "这里的物理外观像是一巨大的影院建筑。具有延伸极长的走廊，走廊两侧的门各通向不同的房间。",
+          "这些房间中放置有一排排座椅，每排各具不同的数量和造型。不同房间播放的影像各不相同，而且不是任何后室外存在的电影。"
+        ],
+        "levelIntroVersion": "facts-v11-unified-runtime-entry",
+        "playability": {
+          "playable": true,
+          "category": "safe-haven",
+          "reason": "安全层级，适合休息和探索",
+          "checks": {
+            "isTimeAnomalous": false,
+            "isObservationLimited": false,
+            "isPureNarrative": false,
+            "isInstantDeath": false,
+            "hasActionSpace": true
+          },
+          "source": "auto"
+        },
+        "sceneScope": null
+      },
+      "sourceHash": "2da88a0f84e23f5248349937ffb6996e54bed23df1e71512c6d7129d56cb6cf7"
+    },
+    {
+      "level": {
+        "slug": "level-37",
+        "label": "Level 37",
+        "alias": "崇高",
+        "title": "Level 37 - “崇高”",
+        "difficulty": "孤立水域 / 心理诱导",
+        "survivalDifficulty": "Class 2",
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "summary": [
+          "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+          "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+          "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。"
+        ],
+        "summarySource": "wiki",
+        "blocks": [
+          "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+          "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备……",
+          "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+          "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+          "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+          "Level 37中似乎完全缺乏生命迹象。在该层级中，没有任何人报告称遇到了实体或其他流浪者；这有可能是因为Level 37中存在着一种未知的隔离属性，也有可能是因为该层级庞大得难以想象，导致两个生物在其内几乎不可能相遇。直到取得更多发现之前，该层级都将被划分为生命绝迹的区域。",
+          "该层级缺乏建立哨点的必要、存在可能的隔离属性，且其地形也难以建造长期的聚居点，因此Level 37中并不存在任何前哨站。且该层级的规模过于巨大，又难以维持生命，导致这里没有愿意搭设永久性居所的居民。此外，该层级内部的声音异常也会使建立社区十分困难。",
+          "据信，以下文本应为某个未知流浪者的日记，现已逐字转录。这段文本在流浪者之间广为流传，尤其是在那些以自由奔放著称的探索团体中：他们用这段文本抒发探索后室异常的欲望。因其知名度较高，现将之收录入档案中。",
+          "在这场无穷无尽的探索之旅中，我走过了数不胜数的地方。而现在，我似乎终于抵达了一处孤僻之所。无尽的厅室、昏暗的长廊、空旷的建筑……这些我早就习以为常。然而，在这里，我在混沌与迷惘的风暴中发现了第一处落脚点——一片宁静之所，我终于能够在此歇息一会儿。我从未见过这般的建筑：明亮的房间，湛蓝的水池，轻柔地像是拥抱一般环绕在我的身边。墙上、地上，铺满了洁白的瓷砖。光线在其间折射，使得每一个角落都能够被光辉触及。",
+          "这些地方并不像现实一般界限分明——它们都是某人精神的宏观体现，是他们情绪的倒影；它们扭曲着、拙劣地模仿着现实，但其实不过是某个人意识中对现实概念的延伸，不过是在日复一日平凡生活中绝不会被提及的妄想。深入妄想，正如同游历梦境。我还不知道这里的探索是否永无止境，但我相信这些地方都是经历过它们之人脑中自成的臆念，正是他们的情感维持着这些空间的存在——情绪、思维，便是这方世界滋生、稳固的力量源泉。除了我们的想象，再也没有什么地方能出现这样的建筑；这正是为何穿梭其间时，我们总能感受到无边的孤独。它们是创造者抛诸脑后的遐想，无比熟悉，但又无比陌生。"
+        ],
+        "supplementalSources": [],
+        "loreSource": {
+          "version": "lore-v3-complete-dom-archive",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+          "entries": [
+            {
+              "section": [],
+              "text": "你逐渐感到平静。"
+            },
+            {
+              "section": [],
+              "text": "生存难度："
+            },
+            {
+              "section": [],
+              "text": "等级 0"
+            },
+            {
+              "section": [],
+              "text": "安全"
+            },
+            {
+              "section": [],
+              "text": "不稳定"
+            },
+            {
+              "section": [],
+              "text": "实体绝迹"
+            },
+            {
+              "section": [],
+              "text": "一张Level 37的照片。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "Level 37的另一张照片。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。"
+            },
+            {
+              "section": [
+                "描述"
+              ],
+              "text": "水波在走廊中荡漾。"
+            },
+            {
+              "section": [
+                "实体"
+              ],
+              "text": "Level 37中似乎完全缺乏生命迹象。在该层级中，没有任何人报告称遇到了实体或其他流浪者；这有可能是因为Level 37中存在着一种未知的隔离属性，也有可能是因为该层级庞大得难以想象，导致两个生物在其内几乎不可能相遇。直到取得更多发现之前，该层级都将被划分为生命绝迹的区域。"
+            },
+            {
+              "section": [
+                "基地、前哨与社区"
+              ],
+              "text": "该层级缺乏建立哨点的必要、存在可能的隔离属性，且其地形也难以建造长期的聚居点，因此Level 37中并不存在任何前哨站。且该层级的规模过于巨大，又难以维持生命，导致这里没有愿意搭设永久性居所的居民。此外，该层级内部的声音异常也会使建立社区十分困难。"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "据信，以下文本应为某个未知流浪者的日记，现已逐字转录。这段文本在流浪者之间广为流传，尤其是在那些以自由奔放著称的探索团体中：他们用这段文本抒发探索后室异常的欲望。因其知名度较高，现将之收录入档案中。"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "笔记复原："
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "我的冥思"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "在这场无穷无尽的探索之旅中，我走过了数不胜数的地方。而现在，我似乎终于抵达了一处孤僻之所。无尽的厅室、昏暗的长廊、空旷的建筑……这些我早就习以为常。然而，在这里，我在混沌与迷惘的风暴中发现了第一处落脚点——一片宁静之所，我终于能够在此歇息一会儿。我从未见过这般的建筑：明亮的房间，湛蓝的水池，轻柔地像是拥抱一般环绕在我的身边。墙上、地上，铺满了洁白的瓷砖。光线在其间折射，使得每一个角落都能够被光辉触及。"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "这些地方并不像现实一般界限分明——它们都是某人精神的宏观体现，是他们情绪的倒影；它们扭曲着、拙劣地模仿着现实，但其实不过是某个人意识中对现实概念的延伸，不过是在日复一日平凡生活中绝不会被提及的妄想。深入妄想，正如同游历梦境。我还不知道这里的探索是否永无止境，但我相信这些地方都是经历过它们之人脑中自成的臆念，正是他们的情感维持着这些空间的存在——情绪、思维，便是这方世界滋生、稳固的力量源泉。除了我们的想象，再也没有什么地方能出现这样的建筑；这正是为何穿梭其间时，我们总能感受到无边的孤独。它们是创造者抛诸脑后的遐想，无比熟悉，但又无比陌生。"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "我决定称它们为“景”。泡影般的世界接连划过，我沿着序列在其中穿行，如同是一场梦幻的旅程。只要做好了准备、放平了心态，任谁都能轻易退出这场旅程；然而想要沉浸其中却绝非易事，尤其是当你身处循环的回廊与破旧的办公室，却又不得不在荒谬的几何结构之间夺命狂奔之时。在忘却逻辑、拥抱异常之后，这些地方便成为了你的一切。那些你从未想象过的空间，如今却成为了你全部的现实——很讽刺，不是吗？然而就算你真正适应了生活其中，它们也终有一天会展现出光怪陆离、让你熟悉得作呕的一面，褪下梦境的伪装，露出梦魇的真容。我承认这里很危险——无论如何，我都曾直面过这些危险——也承认，它们比起幻梦倒更像是梦魇；但是，这却只能让我感到更加兴奋。每一个“景”都有可能成为我的终点。这样的想法并没有使我畏惧，比起警告它反而更像是一种鼓励；在我头顶上高悬终有一日要降临的劫难就随它去吧，我只会面带微笑脚步轻盈地体验每一次旅程。也许我永远也不会在这场漫长的旅途中取得胜利，但只要我到死仍在走向未知，那么在弥留之际我就只会因这艰苦之旅的结束心满意足。"
+            },
+            {
+              "section": [
+                "附加信息"
+              ],
+              "text": "我偏题了。简而言之，这片“景”真正地折服了我。这里的特殊效应简直引人入胜；当有些人沉浸于此享受平静与祥和之时，其他人却无时无刻不恐惧着自己被下一个转角淹没。“那里藏着什么？”他们也许会这样想，“是一片荒芜，还是一份恶意？”也许一位探索者会在此踌躇不前，但另一位却感到了宁静悠远。每个个体之间的差异，这对我而言一直都是一个令人迷恋的论题。这片“景”中，既无瑕疵，也无缺憾。“泳池房”只是在展示它那惊人的美——错综复杂的设计，一片没有尽头的图卷，但其中的每块拼图却又各有韵味——难以言说的奇异，难以言说的完美。鬼斧神工。"
+            },
+            {
+              "section": [
+                "入口与出口"
+              ],
+              "text": "光线渗入了黑暗的角落。"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "入口"
+              ],
+              "text": "沉没在Level 58或Level 119的水中，有可能会使人出现在该层级；"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "入口"
+              ],
+              "text": "Level 233中铺有瓷砖的区域有小概率通往该层级；"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "入口"
+              ],
+              "text": "在少数情况下，Level 130的水下区域可以成为该层级的入口。"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "浸入Level 37的水中可能会使人进入Level 130内的泳池；"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "该层级内封闭、阴暗的隧道可能通往Level 43；"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "Level 37的走廊有小概率连接到Level 233中相同的走廊。"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "作者"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "egglord"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "指导"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "Sariastuff"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "译者"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "Ambersight"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "更多译作。"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "图像"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。"
+            },
+            {
+              "section": [
+                "入口与出口",
+                "出口"
+              ],
+              "text": "« Level 36 | Level 37 | Level 38 »"
+            }
+          ],
+          "chars": 3214,
+          "truncated": false,
+          "links": [
+            {
+              "text": "Level 58",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-58"
+            },
+            {
+              "text": "Level 119",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-119"
+            },
+            {
+              "text": "Level 233",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-233"
+            },
+            {
+              "text": "Level 130",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-130"
+            },
+            {
+              "text": "Level 130",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-130"
+            },
+            {
+              "text": "Level 43",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-43"
+            },
+            {
+              "text": "Level 233",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-233"
+            },
+            {
+              "text": "",
+              "url": "http://www.wikidot.com/user:info/egglord"
+            },
+            {
+              "text": "egglord",
+              "url": "http://www.wikidot.com/user:info/egglord"
+            },
+            {
+              "text": "",
+              "url": "http://www.wikidot.com/user:info/sariastuff"
+            },
+            {
+              "text": "Sariastuff",
+              "url": "http://www.wikidot.com/user:info/sariastuff"
+            },
+            {
+              "text": "",
+              "url": "http://www.wikidot.com/user:info/ambersight"
+            },
+            {
+              "text": "Ambersight",
+              "url": "http://www.wikidot.com/user:info/ambersight"
+            },
+            {
+              "text": "更多译作。",
+              "url": "https://backrooms-wiki-cn.wikidot.com/author:ambersight"
+            },
+            {
+              "text": "u/AnarkyMusic",
+              "url": "https://www.instagram.com/anarky.3d/"
+            },
+            {
+              "text": "Level 36",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-36"
+            },
+            {
+              "text": "Level 38",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-38"
+            }
+          ],
+          "images": [
+            {
+              "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+              "caption": "一张Level 37的照片。"
+            },
+            {
+              "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+              "caption": "Level 37的另一张照片。"
+            },
+            {
+              "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+              "caption": "水波在走廊中荡漾。"
+            },
+            {
+              "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+              "caption": "光线渗入了黑暗的角落。"
+            }
+          ],
+          "license": "",
+          "transport": {
+            "canonicalUrl": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "fetchedUrl": "https://brcn.backroomswiki.cn/level-37",
+            "via": "cn-readonly-proxy",
+            "fetchedAt": "2026-10-04T12:44:42.826Z",
+            "elapsedMs": 3195,
+            "title": "Level 37 - “崇高”"
+          }
+        },
+        "sources": {
+          "primary": "https://backrooms-wiki-cn.wikidot.com/level-37",
+          "supplementary": []
+        },
+        "gallery": [
+          {
+            "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+            "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+            "caption": "一张Level 37的照片。",
+            "source": "wiki"
+          },
+          {
+            "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+            "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+            "caption": "Level 37的另一张照片。",
+            "source": "wiki"
+          },
+          {
+            "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+            "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+            "caption": "水波在走廊中荡漾。",
+            "source": "wiki"
+          },
+          {
+            "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+            "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+            "caption": "光线渗入了黑暗的角落。",
+            "source": "wiki"
+          }
+        ],
+        "visualPrompt": "poolrooms, white ceramic tiles, turquoise water, reflected light, dreamlike liminal photography",
+        "openingActions": [
+          "核对相邻房间结构差异",
+          "核对走廊转折与固定参照",
+          "检查墙面留下的差异",
+          "观察天花板光线变化"
+        ],
+        "hazards": [
+          "深水风险"
+        ],
+        "entities": [],
+        "finds": [],
+        "groups": [],
+        "sourceContract": {
+          "version": "2026-10-04.source.v15-attributed-object-evidence",
+          "corpusHash": "e504910e683867d64c68c50888e949b634fb20c0",
+          "entities": [],
+          "portableItems": [],
+          "hazards": [
+            "深水风险"
+          ],
+          "organizations": [],
+          "operableObjects": [
+            "房间",
+            "走廊",
+            "墙面",
+            "天花板",
+            "地面",
+            "瓷砖",
+            "建筑",
+            "水池",
+            "平台",
+            "楼梯",
+            "入口",
+            "水面"
+          ],
+          "visualCues": [
+            "房间",
+            "走廊",
+            "墙面",
+            "天花板",
+            "地面",
+            "瓷砖",
+            "建筑",
+            "水池"
+          ],
+          "spatialAnchors": [
+            "房间",
+            "走廊",
+            "墙面",
+            "天花板",
+            "地面",
+            "瓷砖"
+          ],
+          "pathObjects": [
+            "房间",
+            "走廊",
+            "建筑",
+            "平台",
+            "楼梯",
+            "入口"
+          ],
+          "openingActions": [
+            "核对相邻房间结构差异",
+            "核对走廊转折与固定参照",
+            "检查墙面留下的差异",
+            "观察天花板光线变化"
+          ],
+          "evidence": [
+            {
+              "kind": "hazard",
+              "canonical": "深水风险",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。",
+              "charStart": 585,
+              "charEnd": 631,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "房间",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+              "charStart": 9,
+              "charEnd": 50,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "走廊",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+              "charStart": 9,
+              "charEnd": 50,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "墙面",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+              "charStart": 151,
+              "charEnd": 190,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "天花板",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+              "charStart": 151,
+              "charEnd": 190,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "地面",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+              "charStart": 151,
+              "charEnd": 190,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "瓷砖",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+              "charStart": 151,
+              "charEnd": 190,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "建筑",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。",
+              "charStart": 301,
+              "charEnd": 341,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "水池",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。",
+              "charStart": 371,
+              "charEnd": 415,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "平台",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "而在更开阔的区域，则缺乏供人驻足的平台。",
+              "charStart": 475,
+              "charEnd": 495,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "楼梯",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。",
+              "charStart": 531,
+              "charEnd": 559,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "入口",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。",
+              "charStart": 559,
+              "charEnd": 585,
+              "polarity": "positive"
+            },
+            {
+              "kind": "operableObject",
+              "canonical": "水面",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。",
+              "charStart": 914,
+              "charEnd": 964,
+              "polarity": "positive"
+            },
+            {
+              "kind": "entity",
+              "canonical": "实体",
+              "aliases": [],
+              "source": "wiki",
+              "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+              "excerpt": "在该层级中，没有任何人报告称遇到了实体或其他流浪者；",
+              "charStart": 1326,
+              "charEnd": 1352,
+              "polarity": "negated"
+            }
+          ]
+        },
+        "semanticContract": {
+          "version": "2026-07-27.contract.v3",
+          "domain": "water",
+          "domainLabel": "水域未知",
+          "confidence": 99,
+          "evidence": [
+            "fixed:level-37"
+          ],
+          "anchorLines": [
+            "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调……",
+            "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入……",
+            "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+            "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。"
+          ],
+          "domainRequiredCues": [],
+          "mustIncludeCues": [
+            "深水风险",
+            "房间",
+            "走廊",
+            "墙面",
+            "天花板"
+          ],
+          "forbiddenCues": [
+            "中庭",
+            "店铺",
+            "柜台",
+            "收银台",
+            "扶梯"
+          ],
+          "imageKeywords": [
+            "房间",
+            "走廊",
+            "墙面",
+            "天花板",
+            "地面",
+            "瓷砖",
+            "建筑",
+            "水池"
+          ],
+          "preferredActions": [
+            "核对相邻房间结构差异",
+            "核对走廊转折与固定参照",
+            "检查墙面留下的差异"
+          ],
+          "survivalDifficulty": "Class 2"
+        },
+        "facts": {
+          "identity": {
+            "slug": "level-37",
+            "title": "Level 37",
+            "canon": "wikidot-cn"
+          },
+          "space": [
+            "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水",
+            "这里的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁",
+            "而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比",
+            "在“异常”这一点上，每一个房间都是相同的",
+            "这里的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色",
+            "所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹",
+            "所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧",
+            "以现有的技术，不可能通过钻开墙面来快捷地穿过这里",
+            "这里的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序",
+            "这里的不同区域之间以平滑的过渡相连，缺乏显著的可识别性"
+          ],
+          "materials": [
+            "瓷砖"
+          ],
+          "sensoryRules": [
+            "这里的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色",
+            "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中",
+            "值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此",
+            "这里中的声音会受到严重的干扰"
+          ],
+          "anomalies": [
+            "这里的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁",
+            "在“异常”这一点上，每一个房间都是相同的",
+            "这里的不同区域之间以平滑的过渡相连，缺乏显著的可识别性",
+            "尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的",
+            "这里内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计",
+            "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中",
+            "有趣的是，整个这里内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因",
+            "这是在后室的其他层级中从未出现过的现象"
+          ],
+          "hazards": [],
+          "entities": [],
+          "resources": [],
+          "exits": [],
+          "playability": {
+            "playable": true,
+            "category": "safe-haven",
+            "reason": "安全层级，适合休息和探索",
+            "checks": {
+              "isTimeAnomalous": false,
+              "isObservationLimited": false,
+              "isPureNarrative": false,
+              "isInstantDeath": false,
+              "hasActionSpace": true
+            },
+            "source": "auto"
+          },
+          "metadata": {
+            "extractedAt": "2026-10-04T12:44:42.909Z",
+            "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "contentHash": "c946bfe2c849a031"
+          }
+        },
+        "levelIntro": [
+          "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。这里的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁。",
+          "主要材质包括瓷砖。这里的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。",
+          "在“异常”这一点上，每一个房间都是相同的。这里的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。"
+        ],
+        "levelIntroVersion": "facts-v11-unified-runtime-entry",
+        "playability": {
+          "playable": true,
+          "category": "safe-haven",
+          "reason": "安全层级，适合休息和探索",
+          "checks": {
+            "isTimeAnomalous": false,
+            "isObservationLimited": false,
+            "isPureNarrative": false,
+            "isInstantDeath": false,
+            "hasActionSpace": true
+          },
+          "source": "auto"
+        },
+        "levelIntroSections": [
+          {
+            "id": "space",
+            "label": "空间概貌",
+            "items": [
+              {
+                "text": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。",
+                "context": "",
+                "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 8,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "context": "",
+                "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 8,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "sensory",
+            "label": "环境与感官",
+            "items": [
+              {
+                "text": "所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+                "context": "",
+                "evidence": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 7,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。",
+                "context": "",
+                "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 8,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "Level 37中的声音会受到严重的干扰。",
+                "context": "",
+                "evidence": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 12,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "anomaly",
+            "label": "规则与特性",
+            "items": [
+              {
+                "text": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。",
+                "context": "",
+                "evidence": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 7,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。",
+                "context": "",
+                "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 8,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+                "context": "",
+                "evidence": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 11,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              },
+              {
+                "text": "例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。",
+                "context": "",
+                "evidence": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 12,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "risk",
+            "label": "风险与生存",
+            "items": [
+              {
+                "text": "倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。",
+                "context": "",
+                "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+                "sourceRef": {
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                  "entryIndex": 8,
+                  "section": [
+                    "描述"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "levelIntroContractVersion": 13,
+        "levelIntroSource": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+          "label": "中文后室 Wikidot",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "a58338e600b341538c6ba181a95d98ed8d5781add8b664cd024ff3ffe29995c9",
+          "partial": false,
+          "region": ""
+        },
+        "sceneScope": null
+      },
+      "sourceHash": "b5bf6adc56de7091f0a838410b8d0bb6804c77cdd05289016aab7ab057c26f8f"
+    }
+  ],
+  "acquisitionReport": "artifacts/source-validation/2026-10-13T20-41-39-877Z-source-original-assets.json",
+  "bytesUnchanged": true,
+  "syntheticImages": false,
+  "approvedForDisplay": false,
+  "gameScenesApproved": 0
+}

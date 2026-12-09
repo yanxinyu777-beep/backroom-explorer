@@ -1,0 +1,268 @@
+{
+  "at": "2026-10-04T01:14:01.526Z",
+  "slug": "level-c-1712",
+  "elapsedMs": 59845,
+  "completed": false,
+  "han": 0,
+  "stages": [
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "safe_level_forced_threat",
+        "restraint_report_loop",
+        "stationary_report_loop"
+      ]
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "safe_level_forced_threat",
+        "restraint_report_loop",
+        "stationary_report_loop"
+      ],
+      "regressed": [
+        "narrative_under_literary_floor",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "polishing",
+      "attempt": 3,
+      "message": "正在定向修订表达；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "safe_level_forced_threat",
+        "restraint_report_loop",
+        "stationary_report_loop"
+      ]
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用3/4次）…"
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "revision_evaluated",
+      "attempt": 3,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "safe_level_forced_threat",
+        "restraint_report_loop",
+        "stationary_report_loop"
+      ],
+      "regressed": [
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "polishing",
+      "attempt": 4,
+      "message": "正在完成最后的定向修订；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "restraint_report_loop",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 4,
+      "creativeUsed": 3,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用4/4次）…"
+    },
+    {
+      "turnId": "f5e84de5-709e-464d-81cb-5ab57714632a",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "revision_evaluated",
+      "attempt": 4,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "safe_level_forced_threat",
+        "stationary_report_loop"
+      ],
+      "regressed": [
+        "simile_overuse"
+      ]
+    }
+  ],
+  "error": {
+    "status": 422,
+    "error": "quality_check_failed",
+    "retryable": false,
+    "detail": "经过4次生成，正文仍未达到展示要求：正文不足620字展示线；场景细节缺少依据。已停止本次生成，原进度保留。"
+  },
+  "narrative": "",
+  "intro": [
+    {
+      "id": "space",
+      "label": "空间概貌",
+      "items": [
+        {
+          "text": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "推测该层级无限大且不存在房间以外的空间。",
+          "context": "描述：",
+          "evidence": "目前Level C-1712暂无已知的边界。推测该层级无限大且不存在房间以外的空间。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 8,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "label": "环境与感官",
+      "items": [
+        {
+          "text": "房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anomaly",
+      "label": "规则与特性",
+      "items": [
+        {
+          "text": "尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "除此之外，该层级似乎还存在某种特殊性质，使得流浪者在该层级内的一切所见都将真实地体现在其正观察的物体上，即使它只是流浪者的视错觉。一旦流浪者移开视线或有其它流浪者观察同一物体而没有形成相同错觉，该特性将立即消失。",
+          "context": "描述： / 视觉效应",
+          "evidence": "除此之外，该层级似乎还存在某种特殊性质，使得流浪者在该层级内的一切所见都将真实地体现在其正观察的物体上，即使它只是流浪者的视错觉。一旦流浪者移开视线或有其它流浪者观察同一物体而没有形成相同错觉，该特性将立即消失。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 9,
+            "section": [
+              "描述：",
+              "视觉效应"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "风险与生存",
+      "items": []
+    }
+  ],
+  "imageGenerationRequests": 0
+}

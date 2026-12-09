@@ -1,0 +1,257 @@
+{
+  "at": "2026-10-13T20:55:22.310Z",
+  "archiveLevels": 201,
+  "mode": "offline",
+  "transport": "explicit-existing-windows-local-proxy-7897",
+  "transfer": {
+    "maxRequests": 4,
+    "maxBytes": 10485760,
+    "maxResponseBytes": 5242880,
+    "requests": 0,
+    "receivedBytes": 0,
+    "receipts": []
+  },
+  "resultSets": [
+    {
+      "version": "archive-source-asset-acquirer-v1",
+      "clientDate": "2026-10-09",
+      "acquiredAt": "2026-10-13T20:55:22.138Z",
+      "mode": "offline-original-inspection",
+      "limits": {
+        "maxAssets": 1,
+        "maxNetworkCalls": 2,
+        "concurrency": 2,
+        "maxBytes": 5242880,
+        "assetTimeoutMs": 20000,
+        "batchTimeoutMs": 60000,
+        "maxRedirects": 2,
+        "maxBytesPerAsset": 5242880,
+        "maxPermittedImageResponseBytes": 10485760,
+        "transportRetries": 0
+      },
+      "networkCalls": 0,
+      "modelHttpCalls": {
+        "text": 0,
+        "generation": 0,
+        "vision": 0
+      },
+      "candidateCount": 1,
+      "attemptedCandidateCount": 1,
+      "deferredCandidateCount": 0,
+      "distinctResolutionMetOriginals": 1,
+      "distinctLicensedOriginals": 0,
+      "acquiredOriginalBytes": 1702346,
+      "playerSaveReadOrChanged": false,
+      "randomPoolChanged": false,
+      "approvalGranted": false,
+      "sameSceneThreeViewSetsProved": 0,
+      "routeOrPassabilitySettled": false,
+      "results": [
+        {
+          "candidateId": "4fa70a43b7303a8f785b33d60314b93f1c78afeec6574271450352eaff0d139e",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-68",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+          "sourceUrlDigest": "83df5347bd02393143c62dfa11bab20e7d41e395facdc83a5349601e558b3834",
+          "appearances": [
+            {
+              "origin": "retained-credit-page-original",
+              "index": 8,
+              "caption": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+              "sourceEntryDigest": "375818b1580ee6608dca4149926a6b8ebaa7f01d933faf74e1b1d61785d420a8",
+              "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+              "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+              "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+            }
+          ],
+          "credit": {
+            "status": "unverified",
+            "imageLicenseEvidenceRetained": false,
+            "imageLicenseVerified": false,
+            "retainedParagraphRefs": [],
+            "reason": "image-specific-credit-not-retained",
+            "legalOrSceneApproval": false
+          },
+          "originalSourceAttribution": {
+            "version": "commons-original-resolution-v1",
+            "referenceId": "9860b1b275f4bcdb8108db89a81860774adeb780198f5a15a39027a7d0aca1a2",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-68",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-68",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "ebe213619c13987a92ab8f1697e3d1d307e8dce4c6dcae4ede9888ad9d839f8a"
+            },
+            "referencePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company,_Columbia_Mine,_Columbia,_Carbon_County,_Utah._-_NARA_-_540498.jpg",
+            "canonicalFilePage": "https://commons.wikimedia.org/wiki/File:Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg",
+            "fileTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+            "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Interior_of_recreation_hall_and_the_movie_theater._Columbia_Steel_Company%2C_Columbia_Mine%2C_Columbia%2C_Carbon_County%2C_Utah._-_NARA_-_540498.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "width": 3000,
+            "height": 2415,
+            "bytes": 1702346,
+            "contentType": "image/jpeg",
+            "apiTitle": "File:Interior of recreation hall and the movie theater. Columbia Steel Company, Columbia Mine, Columbia, Carbon County, Utah. - NARA - 540498.jpg",
+            "apiPageId": 17046135,
+            "apiResponseHash": "9a4a17db2e8d596973b2a7672c3b28a4f647e79c028b4386ef1369e905e6e0c3",
+            "originalFileReturnedBySite": true,
+            "creator": "Russell Lee",
+            "creatorLink": "https://en.wikipedia.org/wiki/en:Russell_Lee_(photographer)",
+            "credit": "U.S. National Archives and Records Administration",
+            "license": "Public domain",
+            "licenseUrl": "",
+            "attributionRequired": false,
+            "copyrighted": false,
+            "usageTerms": "Public domain",
+            "qualityApproved": false,
+            "permissionApprovalGranted": false,
+            "sceneApprovalGranted": false,
+            "resolutionId": "0944d67d210b436381bf5dd5dae18191770f46ae326da8b41b1a4cdcfd76695a"
+          },
+          "approvedForDisplay": false,
+          "semanticReviewComplete": false,
+          "assetHash": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+          "bytes": 1702346,
+          "originalBytesUnchanged": true,
+          "actualRasterDecoded": true,
+          "width": 3000,
+          "height": 2415,
+          "format": "jpeg",
+          "valid": true,
+          "contentType": "image/jpeg",
+          "resolutionRequirementMet": true,
+          "immutable": {
+            "assetHash": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+            "url": "/api/images/source/d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+            "originalPixelsVerified": true,
+            "bytes": 1702346,
+            "contentType": "image/jpeg",
+            "width": 3000,
+            "height": 2415
+          },
+          "storage": "verified-local-source-snapshot",
+          "snapshotFetchedAt": 1791924097496,
+          "status": "acquired-unlicensed-candidate",
+          "approvalGranted": false
+        }
+      ]
+    },
+    {
+      "version": "archive-source-asset-acquirer-v1",
+      "clientDate": "2026-10-09",
+      "acquiredAt": "2026-10-13T20:55:22.258Z",
+      "mode": "offline-original-inspection",
+      "limits": {
+        "maxAssets": 1,
+        "maxNetworkCalls": 2,
+        "concurrency": 2,
+        "maxBytes": 5242880,
+        "assetTimeoutMs": 20000,
+        "batchTimeoutMs": 60000,
+        "maxRedirects": 2,
+        "maxBytesPerAsset": 5242880,
+        "maxPermittedImageResponseBytes": 10485760,
+        "transportRetries": 0
+      },
+      "networkCalls": 0,
+      "modelHttpCalls": {
+        "text": 0,
+        "generation": 0,
+        "vision": 0
+      },
+      "candidateCount": 1,
+      "attemptedCandidateCount": 1,
+      "deferredCandidateCount": 0,
+      "distinctResolutionMetOriginals": 1,
+      "distinctLicensedOriginals": 0,
+      "acquiredOriginalBytes": 493369,
+      "playerSaveReadOrChanged": false,
+      "randomPoolChanged": false,
+      "approvalGranted": false,
+      "sameSceneThreeViewSetsProved": 0,
+      "routeOrPassabilitySettled": false,
+      "results": [
+        {
+          "candidateId": "d30c929a3a8318144db23a44241f74c510204498c87347ab886f159710b163f1",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+          "sourceUrlDigest": "0fb462b718354dcb70f47c4986182ceadbbac2b3edfd76629e10c2d6eb45cac6",
+          "appearances": [
+            {
+              "origin": "gallery",
+              "index": 0,
+              "caption": "一张Level 37的照片。",
+              "sourceEntryDigest": "0dbc12a2e0694f3909c2d8d311f210117ffc04b9146ea6437d78aacebd0bda46"
+            },
+            {
+              "origin": "lore-images",
+              "index": 0,
+              "caption": "一张Level 37的照片。",
+              "sourceEntryDigest": "3965bc696eaec996e597e9c88d4dde53ff03a6019e2acc3f75db8c2d17f73931"
+            }
+          ],
+          "credit": {
+            "status": "unverified",
+            "imageLicenseEvidenceRetained": false,
+            "imageLicenseVerified": false,
+            "retainedParagraphRefs": [
+              {
+                "entryIndex": 38,
+                "section": [
+                  "入口与出口",
+                  "出口"
+                ],
+                "textDigest": "7820a944a53b078a08e01926ec0e69fb2a025ca3d1c6f501abc623892ec90f34",
+                "authority": "retained-source-credit-paragraph"
+              }
+            ],
+            "reason": "retained-credits-not-yet-image-bound",
+            "legalOrSceneApproval": false
+          },
+          "approvedForDisplay": false,
+          "semanticReviewComplete": false,
+          "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "bytes": 493369,
+          "originalBytesUnchanged": true,
+          "actualRasterDecoded": true,
+          "width": 1748,
+          "height": 2185,
+          "format": "jpeg",
+          "valid": true,
+          "contentType": "image/jpeg",
+          "resolutionRequirementMet": true,
+          "immutable": {
+            "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+            "url": "/api/images/source/1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+            "originalPixelsVerified": true,
+            "bytes": 493369,
+            "contentType": "image/jpeg",
+            "width": 1748,
+            "height": 2185
+          },
+          "storage": "verified-local-source-snapshot",
+          "snapshotFetchedAt": 1791924099816,
+          "status": "acquired-unlicensed-candidate",
+          "approvalGranted": false
+        }
+      ]
+    }
+  ],
+  "metadataNetworkCalls": 0,
+  "approvedForDisplay": false,
+  "gameSceneChanged": false,
+  "userSaveReadOrChanged": false,
+  "modelRequests": 0,
+  "limitations": "Native originals and public attribution only; no person/OCR/geometry/final-prose approval or same-scene three-view claim."
+}

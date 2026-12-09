@@ -1,0 +1,4597 @@
+{
+  "slug": "level-c-28-1",
+  "actionText": "观察刚刚切入后的周围环境",
+  "recordedAt": "2026-11-27T10:06:50.619Z",
+  "passed": false,
+  "rejectedNarrative": "刚切进来的那阵晕劲还没彻底散干净，我扶着膝盖在原地站了几秒，等视野里的虚影慢慢稳住，才抬眼看向四周。\n\n入目是座规整的庭院，一栋占地约八百平方米的建筑立在院落后方，灰白色的外墙看起来平整普通，没有任何特殊标识，就是一处再寻常不过的儿童收容场所。眼下这里没有成年人的交谈声，只有风擦过墙体的细微声响，我下意识把后背绷紧了一点，原本在公司对着报表的熟稔劲儿，在这儿一点也派不上用场。\n\n目光落到庭院中，几样适合孩童的娱乐设施散落在开阔的空地上，秋千的铁架静静立在一侧，滑梯的坡面平缓向内倾斜，旁边还摆着几架矮小的木马，都摆得齐整，没有半分杂乱的模样。这些设施在城市里的小区、公园随处可见，如今放在这座凭空出现的收容建筑前，反差大得让我有些恍惚，心里头升起一股不真实的发空感，像刚从工位上被猛地拽走，还没踩在实地上。\n\n院落边缘搭着连片的简易棚架，棚下摆放着整齐的桌椅，桌上整齐码放着书本、文具，角落立着一块黑板，各类教育物品都归置得井然有序，是一处专为孩子设置的学习区域。看着这些干净的桌椅和崭新的文具，现实里每日挤在格子间、对着电脑赶工的日子不受控地浮上来：上周还在为季度考核焦头烂额，满脑子都是流程与截止日期，哪能想到会站在这样一个未知的庭院里，看着属于孩童的学习陈设发呆。那段忙碌的寻常日子像隔着一层薄雾，明明很近，却又隔着完全陌生的境遇，让眼前的景物都多了几分不真切的分量。\n\n收回飘远的思绪，我将目光移向建筑一侧，几扇卧室门半掩着，能清晰听见细碎的声音就在近前传出，像是孩子压低的说话声，可凝神细听，半开的房门内空荡荡的，那些本该待在里面的未成年人员全无踪影，只有空落落的屋室留在门后。\n\n我站在原地没有挪动半步，目光定在院角一架停在微风里的秋千上，悬空的座板轻轻晃了半下，又归于静止。",
+  "quality": {
+    "valid": false,
+    "errors": [
+      {
+        "code": "unsupported_scene_assertion",
+        "severity": "high",
+        "message": "正文新增未获来源或结算支持的细节：没有现场存在依据的门、风或气流",
+        "details": [
+          "收回飘远的思绪，我将目光移向建筑一侧，几扇卧室门半掩着，能清晰听见细碎的声音就在近前传出，像是孩子压低的说话声，可凝神细听，半开的房门内空荡荡的，那些本该待在里面的未成年人员全无踪影，只有空落落的屋室留在门后。",
+          "我站在原地没有挪动半步，目光定在院角一架停在微风里的秋千上，悬空的座板轻轻晃了半下，又归于静止"
+        ],
+        "unsupportedDetails": [
+          {
+            "identity": "没有现场存在依据的门",
+            "evidence": "收回飘远的思绪，我将目光移向建筑一侧，几扇卧室门半掩着，能清晰听见细碎的声音就在近前传出，像是孩子压低的说话声，可凝神细听，半开的房门内空荡荡的，那些本该待在里面的未成年人员全无踪影，只有空落落的屋室留在门后。",
+            "fragment": "门",
+            "pruneMode": "sentence"
+          },
+          {
+            "identity": "风或气流",
+            "evidence": "我站在原地没有挪动半步，目光定在院角一架停在微风里的秋千上，悬空的座板轻轻晃了半下，又归于静止",
+            "fragment": "微风",
+            "pruneMode": "sentence"
+          }
+        ]
+      },
+      {
+        "code": "unchosen_contact_action",
+        "message": "纯观察回合擅自触摸、敲击或试探现场物体",
+        "severity": "high",
+        "details": [
+          "我扶着膝盖在原地站了几秒"
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "code": "narrative_below_target",
+        "message": "narrative 有 677 字，已过硬下限但低于目标 1000 字",
+        "severity": "medium",
+        "category": "editorial"
+      },
+      {
+        "code": "single_negative_reaction",
+        "severity": "low",
+        "category": "editorial",
+        "message": "有一次退避或否定反应；它本身不是循环，仅检查是否服务此刻处境。"
+      },
+      {
+        "code": "opening_report_hook",
+        "message": "检查开篇是否只是行动概括；首段长短或个别观察动词本身不能判定小说质量。",
+        "severity": "low",
+        "category": "editorial",
+        "details": [
+          "刚切进来的那阵晕劲还没彻底散干净，我扶着膝盖在原地站了几秒，等视野里的虚影慢慢稳住，才抬眼看向四周。"
+        ]
+      }
+    ],
+    "score": 51
+  },
+  "revisions": [
+    {
+      "attempt": 1,
+      "stage": "draft",
+      "accepted": true,
+      "creativeCallsUsed": 1,
+      "metrics": {
+        "digest": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+        "han": 677,
+        "defects": {
+          "unsupported_scene_assertion": 2,
+          "unchosen_contact_action": 1
+        },
+        "editorial": {},
+        "passed": false
+      }
+    },
+    {
+      "attempt": "source-semantic-review",
+      "stage": "progress-repair-final-source-review",
+      "accepted": false,
+      "version": "draft-bound-four-drafts-v3-verified-working-base",
+      "sourceReviewVersion": "source-action-state-sentence-review-v17-explicit-live-memory",
+      "status": "insufficient_repair_and_review_budget",
+      "publicationReady": false,
+      "reviewCompleted": false,
+      "draftCount": 1,
+      "maxDrafts": 3,
+      "reviewCalls": 1,
+      "sourceReviewCalls": 1,
+      "progressReviewCalls": 0,
+      "repairCalls": 0,
+      "protocolCorrectionCalls": 0,
+      "workingBaseUses": 0,
+      "schedule": "first-review-then-edit-and-final",
+      "progressSharesFullReviewResponse": true,
+      "attempts": [
+        {
+          "stage": "source_semantic_review",
+          "reviewStage": "first_draft_diagnosis",
+          "draftAttempt": 1,
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "2cd4f6aaefb056d3aacaa4ddf51f6b32bdd42b3ba25e2010cd83d455ae371b5f",
+              "sourceSha256": "e5d16a46738c6ae2d36ad3c45937a1398e4237bc39968044e03e3eda18605d90",
+              "actionSha256": "1b3ca7d50bca6564ad8e6e656e5d9e449735aeff81a7de3c23f3bac0aa8ead4d",
+              "stateSha256": "b035b8ee3cfbaddf898a9b94412341e8ceade05f0756a66337840ef746ac40dc"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 39,
+              "submittedSourceUnits": 39,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "a044bca936f2e8bb877481f1d29924dc246555580e4c29daffee2406dae5f0a0",
+            "packetSha256": "e5bb28af2b169eeeee8d6e3edf43a0dd2b6f607a54e89a15f15f30e44778a8fd",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": {
+              "choice": "new",
+              "candidateSha256": "6ec305eb3b0d027b320adbe2144a79ddf83931e58f9bccf992c78ebd151ae003",
+              "knownSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "d58edc738868e0c3683d03238578d02fdd69d7dc7be3d2ed9acad344b3d5e2bc"
+          },
+          "promptCharacters": 7108
+        },
+        {
+          "stage": "reviewed_revision_decision",
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false,
+          "metrics": {
+            "digest": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+            "han": 677,
+            "defects": {
+              "unsupported_scene_assertion": 2,
+              "unchosen_contact_action": 1
+            },
+            "editorial": {},
+            "passed": false
+          },
+          "consecutiveNoImprovement": 0,
+          "retainedBestNarrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+          "workingBase": {
+            "eligible": false,
+            "reason": "initial_or_changed_context"
+          }
+        }
+      ],
+      "drafts": [
+        {
+          "draft": 1,
+          "narrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "2cd4f6aaefb056d3aacaa4ddf51f6b32bdd42b3ba25e2010cd83d455ae371b5f",
+              "sourceSha256": "e5d16a46738c6ae2d36ad3c45937a1398e4237bc39968044e03e3eda18605d90",
+              "actionSha256": "1b3ca7d50bca6564ad8e6e656e5d9e449735aeff81a7de3c23f3bac0aa8ead4d",
+              "stateSha256": "b035b8ee3cfbaddf898a9b94412341e8ceade05f0756a66337840ef746ac40dc"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 39,
+              "submittedSourceUnits": 39,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "a044bca936f2e8bb877481f1d29924dc246555580e4c29daffee2406dae5f0a0",
+            "packetSha256": "e5bb28af2b169eeeee8d6e3edf43a0dd2b6f607a54e89a15f15f30e44778a8fd",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": {
+              "choice": "new",
+              "candidateSha256": "6ec305eb3b0d027b320adbe2144a79ddf83931e58f9bccf992c78ebd151ae003",
+              "knownSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "d58edc738868e0c3683d03238578d02fdd69d7dc7be3d2ed9acad344b3d5e2bc"
+          },
+          "progressReceipt": {
+            "version": "narrative-progress-v7-compact-assertion-findings",
+            "bindingSha256": "a044bca936f2e8bb877481f1d29924dc246555580e4c29daffee2406dae5f0a0",
+            "packetSha256": "e5bb28af2b169eeeee8d6e3edf43a0dd2b6f607a54e89a15f15f30e44778a8fd",
+            "narrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+            "reviewCompleted": true,
+            "protocolValid": true,
+            "status": "completed",
+            "issues": [],
+            "rejected": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "993f48c32b87c552c40b6045ed0a4dbf329f02d8ae9f6e7ffc3d70ec218a848d"
+          },
+          "programPassed": false,
+          "unresolvedKnownIssues": [],
+          "metrics": {
+            "digest": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+            "han": 677,
+            "defects": {
+              "unsupported_scene_assertion": 2,
+              "unchosen_contact_action": 1
+            },
+            "editorial": {},
+            "passed": false
+          },
+          "decision": {
+            "draft": 1,
+            "accepted": true,
+            "reason": "initial_draft",
+            "improved": [],
+            "regressed": [],
+            "measuredOnly": true,
+            "literaryAcceptance": false
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false
+        }
+      ],
+      "unresolvedKnownIssues": [],
+      "progressReview": {
+        "receipt": {
+          "version": "narrative-progress-v7-compact-assertion-findings",
+          "bindingSha256": "a044bca936f2e8bb877481f1d29924dc246555580e4c29daffee2406dae5f0a0",
+          "packetSha256": "e5bb28af2b169eeeee8d6e3edf43a0dd2b6f607a54e89a15f15f30e44778a8fd",
+          "narrativeSha256": "bfc3a73177024ac8f17710d4560abb1b478730569892dbcc3cf9f12e4683bed5",
+          "reviewCompleted": true,
+          "protocolValid": true,
+          "status": "completed",
+          "issues": [],
+          "rejected": [],
+          "protocolHolds": [],
+          "unboundFindings": [],
+          "literaryAcceptance": false,
+          "factualProof": false,
+          "receiptSha256": "993f48c32b87c552c40b6045ed0a4dbf329f02d8ae9f6e7ffc3d70ec218a848d"
+        },
+        "postRepairStatus": "insufficient_repair_and_review_budget"
+      },
+      "literaryAcceptance": false,
+      "factualProof": false
+    }
+  ],
+  "inputFacts": {
+    "allowedFacts": [
+      "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+      "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+      "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+      "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+      "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+      "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+      "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+      "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+      "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+      "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+      "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+      "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。"
+    ],
+    "validationFacts": [
+      "生存难度：生存難度：",
+      "少量轻微有害实体",
+      "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+      "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+      "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+      "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+      "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+      "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+      "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+      "但近期Level C-28.1流传一些令人不安的事件。",
+      "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+      "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+      "【保育员声音】“孩子别害怕，出了什么事了？",
+      "【孩子手指房间角落】“坏人。",
+      "【保育员变的惊恐的声音】“什么坏人？",
+      "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+      "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+      "但孩子坚称看到了类人型实体。",
+      "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+      "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+      "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+      "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+      "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+      "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+      "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+      "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+      "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+      "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+      "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+      "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+      "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。"
+    ],
+    "validationSourceRecords": [
+      {
+        "section": [],
+        "text": "生存难度：生存難度：",
+        "entryIndex": 0,
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "0:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 10
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [],
+        "text": "等级等級 功能",
+        "entryIndex": 1,
+        "sourceRef": {
+          "entryIndex": 1,
+          "text": "等级等級 功能",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "儿童庇护",
+        "entryIndex": 2,
+        "sourceRef": {
+          "entryIndex": 2,
+          "text": "儿童庇护",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "温馨环境",
+        "entryIndex": 3,
+        "sourceRef": {
+          "entryIndex": 3,
+          "text": "温馨环境",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "少量轻微有害实体",
+        "entryIndex": 4,
+        "sourceRef": {
+          "entryIndex": 4,
+          "text": "少量轻微有害实体",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "4:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 8
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [],
+        "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+        "entryIndex": 5,
+        "sourceRef": {
+          "entryIndex": 5,
+          "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "5:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 34
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "Level C-28.1的内部角落",
+        "entryIndex": 6,
+        "sourceRef": {
+          "entryIndex": 6,
+          "text": "Level C-28.1的内部角落",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+        "entryIndex": 7,
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "7:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 52
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+        "entryIndex": 8,
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "8:0:0",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 0,
+            "charEnd": 75,
+            "distanceMeters": 3000000,
+            "remoteSubject": "建筑",
+            "distanceScopeReached": false,
+            "distanceSourceRef": {
+              "entryIndex": 8,
+              "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+              "charStart": 0,
+              "charEnd": 75,
+              "measurementStart": 34,
+              "meters": 3000000,
+              "remoteSubject": "建筑"
+            }
+          },
+          {
+            "unitId": "8:0:1",
+            "role": "distance-knowledge",
+            "disposition": "other-place-not-current",
+            "charStart": 75,
+            "charEnd": 127,
+            "distanceMeters": 3000000,
+            "remoteSubject": "建筑",
+            "distanceScopeReached": false,
+            "distanceSourceRef": {
+              "entryIndex": 8,
+              "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+              "charStart": 0,
+              "charEnd": 75,
+              "measurementStart": 34,
+              "meters": 3000000,
+              "remoteSubject": "建筑"
+            }
+          },
+          {
+            "unitId": "8:0:2",
+            "role": "distance-knowledge",
+            "disposition": "other-place-not-current",
+            "charStart": 127,
+            "charEnd": 163,
+            "distanceMeters": 3000000,
+            "remoteSubject": "建筑",
+            "distanceScopeReached": false,
+            "distanceSourceRef": {
+              "entryIndex": 8,
+              "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+              "charStart": 0,
+              "charEnd": 75,
+              "measurementStart": 34,
+              "meters": 3000000,
+              "remoteSubject": "建筑"
+            }
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+        "entryIndex": 9,
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "9:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 50
+          },
+          {
+            "unitId": "9:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 50,
+            "charEnd": 71
+          },
+          {
+            "unitId": "9:0:4",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 282,
+            "charEnd": 340
+          },
+          {
+            "unitId": "9:0:2",
+            "role": "behavior-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 71,
+            "charEnd": 112
+          },
+          {
+            "unitId": "9:0:3",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 112,
+            "charEnd": 282
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+        "entryIndex": 10,
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "10:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 83
+          },
+          {
+            "unitId": "10:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 83,
+            "charEnd": 130
+          },
+          {
+            "unitId": "10:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 130,
+            "charEnd": 164
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "Level C-28.1的一处教学房间",
+        "entryIndex": 11,
+        "sourceRef": {
+          "entryIndex": 11,
+          "text": "Level C-28.1的一处教学房间",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述："
+        ],
+        "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+        "entryIndex": 12,
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "12:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 105
+          },
+          {
+            "unitId": "12:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 134,
+            "charEnd": 198
+          },
+          {
+            "unitId": "12:0:3",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 198,
+            "charEnd": 225
+          },
+          {
+            "unitId": "12:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 105,
+            "charEnd": 134
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+        "entryIndex": 13,
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "13:0:0",
+            "role": "known-rule",
+            "disposition": "known-rule-not-action",
+            "charStart": 0,
+            "charEnd": 133
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+        "entryIndex": 14,
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "14:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 29
+          },
+          {
+            "unitId": "14:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 29,
+            "charEnd": 125
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "2020.5.28.23时",
+        "entryIndex": 15,
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "2020.5.28.23时",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【儿童哭声】",
+        "entryIndex": 16,
+        "sourceRef": {
+          "entryIndex": 16,
+          "text": "【儿童哭声】",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【脚步声】",
+        "entryIndex": 17,
+        "sourceRef": {
+          "entryIndex": 17,
+          "text": "【脚步声】",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+        "entryIndex": 18,
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "18:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 21
+          },
+          {
+            "unitId": "18:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 21,
+            "charEnd": 22
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【孩子手指房间角落】“坏人。”",
+        "entryIndex": 19,
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "【孩子手指房间角落】“坏人。”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "19:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 14
+          },
+          {
+            "unitId": "19:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 14,
+            "charEnd": 15
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【保育员变的惊恐的声音】“什么坏人？”",
+        "entryIndex": 20,
+        "sourceRef": {
+          "entryIndex": 20,
+          "text": "【保育员变的惊恐的声音】“什么坏人？”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "20:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 18
+          },
+          {
+            "unitId": "20:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 18,
+            "charEnd": 19
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "【玻璃碎裂声、保育员尖叫声】",
+        "entryIndex": 21,
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "【玻璃碎裂声、保育员尖叫声】",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+        "entryIndex": 22,
+        "sourceRef": {
+          "entryIndex": 22,
+          "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "22:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 41
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+        "entryIndex": 23,
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "23:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 45
+          },
+          {
+            "unitId": "23:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 45,
+            "charEnd": 59
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+        "entryIndex": 24,
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "24:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 59
+          },
+          {
+            "unitId": "24:0:1",
+            "role": "known-rule",
+            "disposition": "known-rule-not-action",
+            "charStart": 59,
+            "charEnd": 124
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+        "entryIndex": 25,
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "25:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 79,
+            "charEnd": 119
+          },
+          {
+            "unitId": "25:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 119,
+            "charEnd": 236
+          },
+          {
+            "unitId": "25:0:0",
+            "role": "known-rule",
+            "disposition": "known-rule-not-action",
+            "charStart": 0,
+            "charEnd": 79
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+        "entryIndex": 26,
+        "sourceRef": {
+          "entryIndex": 26,
+          "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "26:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 96
+          },
+          {
+            "unitId": "26:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 96,
+            "charEnd": 142
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+        "entryIndex": 27,
+        "sourceRef": {
+          "entryIndex": 27,
+          "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "27:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 36
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "梦魇事件："
+        ],
+        "text": "——Level C-28中阶主管林雨薇",
+        "entryIndex": 28,
+        "sourceRef": {
+          "entryIndex": 28,
+          "text": "——Level C-28中阶主管林雨薇",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G.未成年人员收容区"
+        ],
+        "text": "目前容纳了563名未成年儿童，大致在6-16岁之间",
+        "entryIndex": 29,
+        "sourceRef": {
+          "entryIndex": 29,
+          "text": "目前容纳了563名未成年儿童，大致在6-16岁之间",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G.未成年人员收容区"
+        ],
+        "text": "提供符合年龄的食宿、教育和娱乐",
+        "entryIndex": 30,
+        "sourceRef": {
+          "entryIndex": 30,
+          "text": "提供符合年龄的食宿、教育和娱乐",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G.未成年人员收容区"
+        ],
+        "text": "帮助孩子们寻找可能切入后室的父母",
+        "entryIndex": 31,
+        "sourceRef": {
+          "entryIndex": 31,
+          "text": "帮助孩子们寻找可能切入后室的父母",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G.未成年人员收容区"
+        ],
+        "text": "收容人员数量还在进一步增加",
+        "entryIndex": 32,
+        "sourceRef": {
+          "entryIndex": 32,
+          "text": "收容人员数量还在进一步增加",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口及出口"
+        ],
+        "text": "最主要的出入口就是从位于Level C-28建筑的正门进出。",
+        "entryIndex": 33,
+        "sourceRef": {
+          "entryIndex": 33,
+          "text": "最主要的出入口就是从位于Level C-28建筑的正门进出。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "入口及出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口及出口"
+        ],
+        "text": "少数情况下，能够发现通往Level 18的房间门，通道在视野中会一直存在，可随意进出。",
+        "entryIndex": 34,
+        "sourceRef": {
+          "entryIndex": 34,
+          "text": "少数情况下，能够发现通往Level 18的房间门，通道在视野中会一直存在，可随意进出。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "入口及出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口及出口"
+        ],
+        "text": "作者：heisetonghua",
+        "entryIndex": 35,
+        "sourceRef": {
+          "entryIndex": 35,
+          "text": "作者：heisetonghua",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "入口及出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口及出口"
+        ],
+        "text": "图源：",
+        "entryIndex": 36,
+        "sourceRef": {
+          "entryIndex": 36,
+          "text": "图源：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "入口及出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口及出口"
+        ],
+        "text": "儿童房间",
+        "entryIndex": 37,
+        "sourceRef": {
+          "entryIndex": 37,
+          "text": "儿童房间",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "入口及出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      }
+    ],
+    "validationSourceView": {
+      "version": "source-turn-v7-narrated-visit-boundaries",
+      "sourceEntries": [
+        {
+          "section": [],
+          "text": "生存难度：生存難度：",
+          "entryIndex": 0,
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "0:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 10
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [],
+          "text": "等级等級 功能",
+          "entryIndex": 1,
+          "sourceRef": {
+            "entryIndex": 1,
+            "text": "等级等級 功能",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "儿童庇护",
+          "entryIndex": 2,
+          "sourceRef": {
+            "entryIndex": 2,
+            "text": "儿童庇护",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "温馨环境",
+          "entryIndex": 3,
+          "sourceRef": {
+            "entryIndex": 3,
+            "text": "温馨环境",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "少量轻微有害实体",
+          "entryIndex": 4,
+          "sourceRef": {
+            "entryIndex": 4,
+            "text": "少量轻微有害实体",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "4:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 8
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [],
+          "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+          "entryIndex": 5,
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "5:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 34
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "Level C-28.1的内部角落",
+          "entryIndex": 6,
+          "sourceRef": {
+            "entryIndex": 6,
+            "text": "Level C-28.1的内部角落",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+          "entryIndex": 7,
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "7:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 52
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "entryIndex": 8,
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "8:0:0",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 0,
+              "charEnd": 75,
+              "distanceMeters": 3000000,
+              "remoteSubject": "建筑",
+              "distanceScopeReached": false,
+              "distanceSourceRef": {
+                "entryIndex": 8,
+                "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+                "charStart": 0,
+                "charEnd": 75,
+                "measurementStart": 34,
+                "meters": 3000000,
+                "remoteSubject": "建筑"
+              }
+            },
+            {
+              "unitId": "8:0:1",
+              "role": "distance-knowledge",
+              "disposition": "other-place-not-current",
+              "charStart": 75,
+              "charEnd": 127,
+              "distanceMeters": 3000000,
+              "remoteSubject": "建筑",
+              "distanceScopeReached": false,
+              "distanceSourceRef": {
+                "entryIndex": 8,
+                "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+                "charStart": 0,
+                "charEnd": 75,
+                "measurementStart": 34,
+                "meters": 3000000,
+                "remoteSubject": "建筑"
+              }
+            },
+            {
+              "unitId": "8:0:2",
+              "role": "distance-knowledge",
+              "disposition": "other-place-not-current",
+              "charStart": 127,
+              "charEnd": 163,
+              "distanceMeters": 3000000,
+              "remoteSubject": "建筑",
+              "distanceScopeReached": false,
+              "distanceSourceRef": {
+                "entryIndex": 8,
+                "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+                "charStart": 0,
+                "charEnd": 75,
+                "measurementStart": 34,
+                "meters": 3000000,
+                "remoteSubject": "建筑"
+              }
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "entryIndex": 9,
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "9:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 50
+            },
+            {
+              "unitId": "9:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 50,
+              "charEnd": 71
+            },
+            {
+              "unitId": "9:0:4",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 282,
+              "charEnd": 340
+            },
+            {
+              "unitId": "9:0:2",
+              "role": "behavior-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 71,
+              "charEnd": 112
+            },
+            {
+              "unitId": "9:0:3",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 112,
+              "charEnd": 282
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "entryIndex": 10,
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "10:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 83
+            },
+            {
+              "unitId": "10:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 83,
+              "charEnd": 130
+            },
+            {
+              "unitId": "10:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 130,
+              "charEnd": 164
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "Level C-28.1的一处教学房间",
+          "entryIndex": 11,
+          "sourceRef": {
+            "entryIndex": 11,
+            "text": "Level C-28.1的一处教学房间",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述："
+          ],
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "entryIndex": 12,
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "12:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 105
+            },
+            {
+              "unitId": "12:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 134,
+              "charEnd": 198
+            },
+            {
+              "unitId": "12:0:3",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 198,
+              "charEnd": 225
+            },
+            {
+              "unitId": "12:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 105,
+              "charEnd": 134
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+          "entryIndex": 13,
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "13:0:0",
+              "role": "known-rule",
+              "disposition": "known-rule-not-action",
+              "charStart": 0,
+              "charEnd": 133
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "entryIndex": 14,
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "14:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 29
+            },
+            {
+              "unitId": "14:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 29,
+              "charEnd": 125
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "2020.5.28.23时",
+          "entryIndex": 15,
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "2020.5.28.23时",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【儿童哭声】",
+          "entryIndex": 16,
+          "sourceRef": {
+            "entryIndex": 16,
+            "text": "【儿童哭声】",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【脚步声】",
+          "entryIndex": 17,
+          "sourceRef": {
+            "entryIndex": 17,
+            "text": "【脚步声】",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+          "entryIndex": 18,
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "18:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 21
+            },
+            {
+              "unitId": "18:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 21,
+              "charEnd": 22
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【孩子手指房间角落】“坏人。”",
+          "entryIndex": 19,
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "【孩子手指房间角落】“坏人。”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "19:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 14
+            },
+            {
+              "unitId": "19:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 14,
+              "charEnd": 15
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【保育员变的惊恐的声音】“什么坏人？”",
+          "entryIndex": 20,
+          "sourceRef": {
+            "entryIndex": 20,
+            "text": "【保育员变的惊恐的声音】“什么坏人？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "20:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 18
+            },
+            {
+              "unitId": "20:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 18,
+              "charEnd": 19
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "【玻璃碎裂声、保育员尖叫声】",
+          "entryIndex": 21,
+          "sourceRef": {
+            "entryIndex": 21,
+            "text": "【玻璃碎裂声、保育员尖叫声】",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+          "entryIndex": 22,
+          "sourceRef": {
+            "entryIndex": 22,
+            "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "22:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 41
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+          "entryIndex": 23,
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "23:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 45
+            },
+            {
+              "unitId": "23:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 45,
+              "charEnd": 59
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "entryIndex": 24,
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "24:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 59
+            },
+            {
+              "unitId": "24:0:1",
+              "role": "known-rule",
+              "disposition": "known-rule-not-action",
+              "charStart": 59,
+              "charEnd": 124
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "entryIndex": 25,
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "25:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 79,
+              "charEnd": 119
+            },
+            {
+              "unitId": "25:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 119,
+              "charEnd": 236
+            },
+            {
+              "unitId": "25:0:0",
+              "role": "known-rule",
+              "disposition": "known-rule-not-action",
+              "charStart": 0,
+              "charEnd": 79
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "entryIndex": 26,
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "26:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 96
+            },
+            {
+              "unitId": "26:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 96,
+              "charEnd": 142
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+          "entryIndex": 27,
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "27:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 36
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "梦魇事件："
+          ],
+          "text": "——Level C-28中阶主管林雨薇",
+          "entryIndex": 28,
+          "sourceRef": {
+            "entryIndex": 28,
+            "text": "——Level C-28中阶主管林雨薇",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ],
+          "text": "目前容纳了563名未成年儿童，大致在6-16岁之间",
+          "entryIndex": 29,
+          "sourceRef": {
+            "entryIndex": 29,
+            "text": "目前容纳了563名未成年儿童，大致在6-16岁之间",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G.未成年人员收容区"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ],
+          "text": "提供符合年龄的食宿、教育和娱乐",
+          "entryIndex": 30,
+          "sourceRef": {
+            "entryIndex": 30,
+            "text": "提供符合年龄的食宿、教育和娱乐",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G.未成年人员收容区"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ],
+          "text": "帮助孩子们寻找可能切入后室的父母",
+          "entryIndex": 31,
+          "sourceRef": {
+            "entryIndex": 31,
+            "text": "帮助孩子们寻找可能切入后室的父母",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G.未成年人员收容区"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G.未成年人员收容区"
+          ],
+          "text": "收容人员数量还在进一步增加",
+          "entryIndex": 32,
+          "sourceRef": {
+            "entryIndex": 32,
+            "text": "收容人员数量还在进一步增加",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G.未成年人员收容区"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口及出口"
+          ],
+          "text": "最主要的出入口就是从位于Level C-28建筑的正门进出。",
+          "entryIndex": 33,
+          "sourceRef": {
+            "entryIndex": 33,
+            "text": "最主要的出入口就是从位于Level C-28建筑的正门进出。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "入口及出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口及出口"
+          ],
+          "text": "少数情况下，能够发现通往Level 18的房间门，通道在视野中会一直存在，可随意进出。",
+          "entryIndex": 34,
+          "sourceRef": {
+            "entryIndex": 34,
+            "text": "少数情况下，能够发现通往Level 18的房间门，通道在视野中会一直存在，可随意进出。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "入口及出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口及出口"
+          ],
+          "text": "作者：heisetonghua",
+          "entryIndex": 35,
+          "sourceRef": {
+            "entryIndex": 35,
+            "text": "作者：heisetonghua",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "入口及出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口及出口"
+          ],
+          "text": "图源：",
+          "entryIndex": 36,
+          "sourceRef": {
+            "entryIndex": 36,
+            "text": "图源：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "入口及出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口及出口"
+          ],
+          "text": "儿童房间",
+          "entryIndex": 37,
+          "sourceRef": {
+            "entryIndex": 37,
+            "text": "儿童房间",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "入口及出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        }
+      ],
+      "currentObservations": [
+        {
+          "id": "0:0:0",
+          "text": "生存难度：生存難度：",
+          "originalText": "生存难度：生存難度：",
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 10
+          },
+          "entryIndex": 0,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "4:0:0",
+          "text": "少量轻微有害实体",
+          "originalText": "少量轻微有害实体",
+          "sourceRef": {
+            "entryIndex": 4,
+            "text": "少量轻微有害实体",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 8
+          },
+          "entryIndex": 4,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "5:0:0",
+          "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+          "originalText": "Level C-28.1是后室C层群的Level C-28的子层级。",
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-28.1是后室C层群的Level C-28的子层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 34
+          },
+          "entryIndex": 5,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "7:0:0",
+          "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+          "originalText": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-28.1是Level C-28内部为数不多的非欧几里得空间之一，表现为儿童收容所的外观。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 0,
+            "charEnd": 52
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "9:0:0",
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+          "originalText": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 0,
+            "charEnd": 50
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "9:0:1",
+          "text": "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+          "originalText": "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 50,
+            "charEnd": 71
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "9:0:4",
+          "text": "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "originalText": "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 282,
+            "charEnd": 340
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 4,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "10:0:0",
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+          "originalText": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 0,
+            "charEnd": 83
+          },
+          "entryIndex": 10,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "10:0:1",
+          "text": "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+          "originalText": "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 83,
+            "charEnd": 130
+          },
+          "entryIndex": 10,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "10:0:2",
+          "text": "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "originalText": "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 130,
+            "charEnd": 164
+          },
+          "entryIndex": 10,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "12:0:0",
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+          "originalText": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 0,
+            "charEnd": 105
+          },
+          "entryIndex": 12,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "12:0:2",
+          "text": "层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。",
+          "originalText": "层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。",
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 134,
+            "charEnd": 198
+          },
+          "entryIndex": 12,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "12:0:3",
+          "text": "但近期Level C-28.1流传一些令人不安的事件。",
+          "originalText": "但近期Level C-28.1流传一些令人不安的事件。",
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 198,
+            "charEnd": 225
+          },
+          "entryIndex": 12,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "14:0:0",
+          "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+          "originalText": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 29
+          },
+          "entryIndex": 14,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "14:0:1",
+          "text": "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "originalText": "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 29,
+            "charEnd": 125
+          },
+          "entryIndex": 14,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "18:0:0",
+          "text": "【保育员声音】“孩子别害怕，出了什么事了？",
+          "originalText": "【保育员声音】“孩子别害怕，出了什么事了？",
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 21
+          },
+          "entryIndex": 18,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "18:0:1",
+          "text": "”",
+          "originalText": "”",
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 21,
+            "charEnd": 22
+          },
+          "entryIndex": 18,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "19:0:0",
+          "text": "【孩子手指房间角落】“坏人。",
+          "originalText": "【孩子手指房间角落】“坏人。",
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "【孩子手指房间角落】“坏人。”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 14
+          },
+          "entryIndex": 19,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "19:0:1",
+          "text": "”",
+          "originalText": "”",
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "【孩子手指房间角落】“坏人。”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 14,
+            "charEnd": 15
+          },
+          "entryIndex": 19,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "20:0:0",
+          "text": "【保育员变的惊恐的声音】“什么坏人？",
+          "originalText": "【保育员变的惊恐的声音】“什么坏人？",
+          "sourceRef": {
+            "entryIndex": 20,
+            "text": "【保育员变的惊恐的声音】“什么坏人？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 18
+          },
+          "entryIndex": 20,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "20:0:1",
+          "text": "”",
+          "originalText": "”",
+          "sourceRef": {
+            "entryIndex": 20,
+            "text": "【保育员变的惊恐的声音】“什么坏人？”",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 18,
+            "charEnd": 19
+          },
+          "entryIndex": 20,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "22:0:0",
+          "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+          "originalText": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+          "sourceRef": {
+            "entryIndex": 22,
+            "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 41
+          },
+          "entryIndex": 22,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "23:0:0",
+          "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+          "originalText": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 45
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "23:0:1",
+          "text": "但孩子坚称看到了类人型实体。",
+          "originalText": "但孩子坚称看到了类人型实体。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 45,
+            "charEnd": 59
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "24:0:0",
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+          "originalText": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 59
+          },
+          "entryIndex": 24,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "25:0:1",
+          "text": "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+          "originalText": "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 79,
+            "charEnd": 119
+          },
+          "entryIndex": 25,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "25:0:2",
+          "text": "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "originalText": "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 119,
+            "charEnd": 236
+          },
+          "entryIndex": 25,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "26:0:0",
+          "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+          "originalText": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 96
+          },
+          "entryIndex": 26,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "26:0:1",
+          "text": "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "originalText": "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 96,
+            "charEnd": 142
+          },
+          "entryIndex": 26,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "27:0:0",
+          "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+          "originalText": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 36
+          },
+          "entryIndex": 27,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        }
+      ],
+      "currentRules": [
+        {
+          "id": "13:0:0",
+          "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+          "originalText": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "2020.3.16，一些孩子们开始抱怨在夜间看到了一些古怪的实体，且这些实体做出了一些惊吓他们的举动。但由于Level C-28及子层级除“暴雨”外不会出现任何有害实体，且事件全部发生于夜间，再加上孩子们并未受到任何可见伤害，所以保育员认为此种事件是儿童常见的噩梦。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 133
+          },
+          "entryIndex": 13,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "known-rule",
+          "validationDisposition": "known-rule-not-action"
+        },
+        {
+          "id": "24:0:1",
+          "text": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "originalText": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 59,
+            "charEnd": 124
+          },
+          "entryIndex": 24,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "known-rule",
+          "validationDisposition": "known-rule-not-action"
+        },
+        {
+          "id": "25:0:0",
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+          "originalText": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "梦魇事件："
+            ],
+            "charStart": 0,
+            "charEnd": 79
+          },
+          "entryIndex": 25,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "known-rule",
+          "validationDisposition": "known-rule-not-action"
+        }
+      ],
+      "conditionalRules": [
+        {
+          "id": "9:0:2",
+          "text": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+          "originalText": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 71,
+            "charEnd": 112
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "behavior-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        }
+      ],
+      "phaseRules": [],
+      "otherPlace": [
+        {
+          "id": "8:0:1",
+          "text": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+          "originalText": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 75,
+            "charEnd": 127
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": 3000000,
+          "remoteSubject": "建筑",
+          "distanceScopeReached": false,
+          "distanceSourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "charStart": 0,
+            "charEnd": 75,
+            "measurementStart": 34,
+            "meters": 3000000,
+            "remoteSubject": "建筑"
+          },
+          "role": "distance-knowledge",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "8:0:2",
+          "text": "且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "originalText": "且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 127,
+            "charEnd": 163
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": 3000000,
+          "remoteSubject": "建筑",
+          "distanceScopeReached": false,
+          "distanceSourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "charStart": 0,
+            "charEnd": 75,
+            "measurementStart": 34,
+            "meters": 3000000,
+            "remoteSubject": "建筑"
+          },
+          "role": "distance-knowledge",
+          "validationDisposition": "other-place-not-current"
+        }
+      ],
+      "epistemic": [
+        {
+          "id": "8:0:0",
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+          "originalText": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 0,
+            "charEnd": 75
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": 3000000,
+          "remoteSubject": "建筑",
+          "distanceScopeReached": false,
+          "distanceSourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+            "charStart": 0,
+            "charEnd": 75,
+            "measurementStart": 34,
+            "meters": 3000000,
+            "remoteSubject": "建筑"
+          },
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "9:0:3",
+          "text": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+          "originalText": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 112,
+            "charEnd": 282
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "12:0:1",
+          "text": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+          "originalText": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+            "section": [
+              "描述："
+            ],
+            "charStart": 105,
+            "charEnd": 134
+          },
+          "entryIndex": 12,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        }
+      ],
+      "archiveOnly": [],
+      "unboundDescriptions": []
+    },
+    "writingUnits": [
+      {
+        "id": "0:0:0",
+        "text": "生存难度：生存難度：",
+        "originalText": "生存难度：生存難度：",
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [],
+          "charStart": 0,
+          "charEnd": 10
+        },
+        "entryIndex": 0,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "0:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "4:0:0",
+        "text": "少量轻微有害实体",
+        "originalText": "少量轻微有害实体",
+        "sourceRef": {
+          "entryIndex": 4,
+          "text": "少量轻微有害实体",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [],
+          "charStart": 0,
+          "charEnd": 8
+        },
+        "entryIndex": 4,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "4:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:0",
+        "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+        "originalText": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 0,
+          "charEnd": 50
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "9:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:1",
+        "text": "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+        "originalText": "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 50,
+          "charEnd": 71
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "9:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:4",
+        "text": "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+        "originalText": "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 282,
+          "charEnd": 340
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 4,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "9:0:4",
+        "derivedIndex": 0
+      },
+      {
+        "id": "10:0:0",
+        "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+        "originalText": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 0,
+          "charEnd": 83
+        },
+        "entryIndex": 10,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "10:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "10:0:1",
+        "text": "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+        "originalText": "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 83,
+          "charEnd": 130
+        },
+        "entryIndex": 10,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "10:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "10:0:2",
+        "text": "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+        "originalText": "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 130,
+          "charEnd": 164
+        },
+        "entryIndex": 10,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "10:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "12:0:0",
+        "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+        "originalText": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 0,
+          "charEnd": 105
+        },
+        "entryIndex": 12,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "12:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "12:0:3",
+        "text": "但近期Level C-28.1流传一些令人不安的事件。",
+        "originalText": "但近期Level C-28.1流传一些令人不安的事件。",
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 198,
+          "charEnd": 225
+        },
+        "entryIndex": 12,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "12:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "14:0:0",
+        "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+        "originalText": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 29
+        },
+        "entryIndex": 14,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "14:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "14:0:1",
+        "text": "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+        "originalText": "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 29,
+          "charEnd": 125
+        },
+        "entryIndex": 14,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "14:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "18:0:0",
+        "text": "【保育员声音】“孩子别害怕，出了什么事了？",
+        "originalText": "【保育员声音】“孩子别害怕，出了什么事了？",
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "【保育员声音】“孩子别害怕，出了什么事了？”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 21
+        },
+        "entryIndex": 18,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "18:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:0",
+        "text": "【孩子手指房间角落】“坏人。",
+        "originalText": "【孩子手指房间角落】“坏人。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "【孩子手指房间角落】“坏人。”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 14
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "19:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "20:0:0",
+        "text": "【保育员变的惊恐的声音】“什么坏人？",
+        "originalText": "【保育员变的惊恐的声音】“什么坏人？",
+        "sourceRef": {
+          "entryIndex": 20,
+          "text": "【保育员变的惊恐的声音】“什么坏人？”",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 18
+        },
+        "entryIndex": 20,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "20:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "22:0:0",
+        "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+        "originalText": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+        "sourceRef": {
+          "entryIndex": 22,
+          "text": "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 41
+        },
+        "entryIndex": 22,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "22:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:0",
+        "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+        "originalText": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 45
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "23:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:1",
+        "text": "但孩子坚称看到了类人型实体。",
+        "originalText": "但孩子坚称看到了类人型实体。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。但孩子坚称看到了类人型实体。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 45,
+          "charEnd": 59
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "23:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "24:0:0",
+        "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+        "originalText": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 59
+        },
+        "entryIndex": 24,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "24:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:1",
+        "text": "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+        "originalText": "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 79,
+          "charEnd": 119
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "25:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:2",
+        "text": "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+        "originalText": "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 119,
+          "charEnd": 236
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "25:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "26:0:0",
+        "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+        "originalText": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+        "sourceRef": {
+          "entryIndex": 26,
+          "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 96
+        },
+        "entryIndex": 26,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "26:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "26:0:1",
+        "text": "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+        "originalText": "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+        "sourceRef": {
+          "entryIndex": 26,
+          "text": "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 96,
+          "charEnd": 142
+        },
+        "entryIndex": 26,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "26:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "27:0:0",
+        "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+        "originalText": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+        "sourceRef": {
+          "entryIndex": 27,
+          "text": "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 36
+        },
+        "entryIndex": 27,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "27:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:0",
+        "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+        "originalText": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 0,
+          "charEnd": 75
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": 3000000,
+        "remoteSubject": "建筑",
+        "distanceScopeReached": false,
+        "distanceSourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "charStart": 0,
+          "charEnd": 75,
+          "measurementStart": 34,
+          "meters": 3000000,
+          "remoteSubject": "建筑"
+        },
+        "role": "uncertain-knowledge",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:1",
+        "text": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+        "originalText": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 75,
+          "charEnd": 127
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": 3000000,
+        "remoteSubject": "建筑",
+        "distanceScopeReached": false,
+        "distanceSourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "charStart": 0,
+          "charEnd": 75,
+          "measurementStart": 34,
+          "meters": 3000000,
+          "remoteSubject": "建筑"
+        },
+        "role": "distance-knowledge",
+        "parentUnitId": "8:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:2",
+        "text": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+        "originalText": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 71,
+          "charEnd": 112
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "9:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:3",
+        "text": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+        "originalText": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 112,
+          "charEnd": 282
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "9:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "12:0:1",
+        "text": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+        "originalText": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 105,
+          "charEnd": 134
+        },
+        "entryIndex": 12,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "12:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "24:0:1",
+        "text": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+        "originalText": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 59,
+          "charEnd": 124
+        },
+        "entryIndex": 24,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "24:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:0",
+        "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+        "originalText": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 79
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "25:0:0",
+        "derivedIndex": 0
+      }
+    ],
+    "writingSourceFacts": [
+      "生存难度：生存難度：",
+      "少量轻微有害实体",
+      "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+      "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+      "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+      "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+      "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+      "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+      "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+      "但近期Level C-28.1流传一些令人不安的事件。",
+      "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+      "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+      "【保育员声音】“孩子别害怕，出了什么事了？",
+      "【孩子手指房间角落】“坏人。",
+      "【保育员变的惊恐的声音】“什么坏人？",
+      "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+      "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+      "但孩子坚称看到了类人型实体。",
+      "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+      "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+      "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+      "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+      "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+      "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。",
+      "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+      "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+      "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+      "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。"
+    ],
+    "observationFacts": [
+      "生存难度：生存難度：",
+      "少量轻微有害实体",
+      "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。",
+      "包括儿童卧室，娱乐场所，进餐室，教育场所。",
+      "因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+      "Level C-28.1房间内部的设施非常齐全，卧室中存在儿童床或双架床、书桌、椅子、灯、儿童电脑、书架、电视、甚至是DVD，前厅存在或不存在的漫画、影碟、游戏物品。",
+      "对子层级的探索发现了很多的儿童娱乐场所，包括一些未成年运动场，娱乐城堡，甚至是室内的水上乐园。",
+      "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。",
+      "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+      "但近期Level C-28.1流传一些令人不安的事件。",
+      "但之后更多的未成年人报告了遭遇了侵略性实体，尤其是在夜间。",
+      "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+      "【保育员声音】“孩子别害怕，出了什么事了？",
+      "【孩子手指房间角落】“坏人。",
+      "【保育员变的惊恐的声音】“什么坏人？",
+      "事后证实房间内不存在任何其他人员和实体，碎裂声是一个大玻璃罐不知原因恰巧掉落在地。",
+      "M.E.G组织警察部门和志愿流浪者搜索了大量房间以及子层级之外的城市空间，并未有任何发现。",
+      "但孩子坚称看到了类人型实体。",
+      "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。",
+      "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+      "Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+      "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+      "自此事件后，所有孩子表现的恐惧都被一扫而光，不再对子层级有不安感觉，且类似实体事件再未发生。",
+      "瞧，孩子们，当你们不再恐惧，化身勇士直面自己的梦魇时，恐惧的就是梦魇了。"
+    ],
+    "knowledgeFacts": [
+      {
+        "id": "8:0:0",
+        "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+        "originalText": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 0,
+          "charEnd": 75
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": 3000000,
+        "remoteSubject": "建筑",
+        "distanceScopeReached": false,
+        "distanceSourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "charStart": 0,
+          "charEnd": 75,
+          "measurementStart": 34,
+          "meters": 3000000,
+          "remoteSubject": "建筑"
+        },
+        "role": "uncertain-knowledge",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:1",
+        "text": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+        "originalText": "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 75,
+          "charEnd": 127
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": 3000000,
+        "remoteSubject": "建筑",
+        "distanceScopeReached": false,
+        "distanceSourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。",
+          "charStart": 0,
+          "charEnd": 75,
+          "measurementStart": 34,
+          "meters": 3000000,
+          "remoteSubject": "建筑"
+        },
+        "role": "distance-knowledge",
+        "parentUnitId": "8:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:2",
+        "text": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+        "originalText": "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 71,
+          "charEnd": 112
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "9:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:3",
+        "text": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+        "originalText": "其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "子层级的内部拥有收容未成年人所需要的一切设施，Wi-Fi信号良好而稳定，建筑装饰和物品风格十分温馨。包括儿童卧室，娱乐场所，进餐室，教育场所。空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。其中一些家具和家庭设备看上去似乎随意摆放，类似家居商场摆放状态。其内部的空间至今没有发现尽头，一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。因空间的性质，为避免儿童走失，层级内只使用足够的空间，根据需要决定是否开启更多房间，非必需情况下，多余空间将被上锁。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 112,
+          "charEnd": 282
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "9:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "12:0:1",
+        "text": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+        "originalText": "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。层级内时常举办儿童活动，养育员们带领孩子们玩乐和学习，当Level C-28内有适合孩子们的活动时，保育员们也会带领孩子们参加。但近期Level C-28.1流传一些令人不安的事件。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "描述："
+          ],
+          "charStart": 105,
+          "charEnd": 134
+        },
+        "entryIndex": 12,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "12:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "24:0:1",
+        "text": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+        "originalText": "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "2020.5.28的事件导致了恐惧在未成年儿童之间的剧烈蔓延，孩子们纷纷表示不愿在Level C-28.1内继续生活。M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 59,
+          "charEnd": 124
+        },
+        "entryIndex": 24,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "24:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:0",
+        "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+        "originalText": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "2020.6.1，Level C-28.1午夜，所有睡眠时间的儿童卧室内突然传出剧烈的打斗和喊叫声，保育员们迅速前往查看，但一些房间被未知力量锁闭，无法打开。另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。Level C-28.1立即报告了这一紧急事件，不过由于从未经历过类似事件，M.E.G.难以迅速应对情况，但第二日黎明时，所有被封闭的门却突如其来的打开，失踪的孩子们几乎是同一时刻全部从房间中走出，满身疲惫，但难以掩饰他们的兴奋之情。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+          "section": [
+            "梦魇事件："
+          ],
+          "charStart": 0,
+          "charEnd": 79
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "25:0:0",
+        "derivedIndex": 0
+      }
+    ],
+    "sourceScope": {
+      "version": 1,
+      "levelSlug": "level-c-28-1",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-28-1",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "5b3a5d85a86a0a22662a0703d03621a2ff3c9da9647d92ce00fb21979468d84b",
+      "region": "",
+      "location": "庭院",
+      "selectionReason": "session-choice",
+      "sourceRefs": [
+        {
+          "entryIndex": 8,
+          "text": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。且子层级显现了Level C-28相同的性质，在视觉中呈现出失真的状态。"
+        }
+      ]
+    },
+    "sourceScopeAudit": {
+      "projectionVersion": "source-turn-v7-narrated-visit-boundaries",
+      "observationCount": 30,
+      "knowledgeCount": 9,
+      "withheldCount": 0,
+      "scopeValid": true,
+      "scopeBound": true,
+      "selectionReason": "session-choice"
+    },
+    "selectionAudit": {
+      "candidates": 31,
+      "deduplicated": 31,
+      "selected": 12,
+      "chars": 827,
+      "categories": [
+        "rule",
+        "space",
+        "sound",
+        "entity"
+      ],
+      "limit": {
+        "count": 12,
+        "chars": 4800
+      }
+    },
+    "spaceDescription": "Level C-28.1内部环境尚未完全探明，最远的一次探索距离达到3000公里，仍未发现建筑尽头，因此目前认为Level C-28.1拥有无限空间。外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+    "entityPolicy": "documented-only",
+    "documentedEntities": [
+      "死亡飞蛾",
+      "未分类实体"
+    ],
+    "documentedHazards": [],
+    "documentedObjects": [
+      "黑板",
+      "门",
+      "房间",
+      "建筑"
+    ],
+    "documentedPaths": [
+      "建筑",
+      "门",
+      "房间"
+    ]
+  },
+  "developmentFacts": [
+    "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。因此子层级的完善设施，工作一直顺利进行。",
+    "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+    "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+    "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+    "一些被发现的房间甚至是室外景观，包括类似拥有晴朗天空和大片水域，码头延伸至水面中的木板路，大型室外露天的运动场，以及森林的林中小路。不过随后证实，这些区域仍然属于室内，其天空是特殊材质的构成、可变化景观的天花板，四周也是能够防水，逼真绘画的墙壁。",
+    "他们声称实体包括大型蜘蛛，死亡飞蛾体型的蝙蝠，生长着多只手臂的类灵长生物，不过由于他们一致声称这些实体都是漫画和动画中的卡通风格，而且没有任何成年人员见过孩子们所描述的实体。所以并未引起重视。",
+    "并且M.E.G.也进行寻访，以寻找可能切入后室的孩子父母。",
+    "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。"
+  ],
+  "writingFacts": [
+    "自探索事件之后，因为绝大部分的孩子父母并未随他们一起切入后室，417名大部分为6-12岁的未成年孩子们被送到了Level C-28.1，由M.E.G.的专职人员进行照顾。",
+    "因此子层级的完善设施，工作一直顺利进行。",
+    "他们说昨夜房间环境发生变化，他们的房间互相连通，大量实体对他们进行惊吓行为，但是这一次他们没有选择逃避，而是勇敢面对它们，用手边一切能找到的玩具武器进行战斗，最后孩子们获得了胜利，赶走了实体。",
+    "另一些可以被打开的卧室，可以听见声音就在近前传出，但房间中的未成年人员却已消失。",
+    "M.E.G.内部也开始讨论子层级内部是否存在只限于儿童视野的实体，在后续事件中是否可能造成儿童伤害，以及是否将所有人员迁出子层级。",
+    "外部景观较为普通，一座建筑占地800平方米，外有庭院的儿童收容场所，庭院中摆放了一些适合儿童的娱乐设施。",
+    "空间的分割并无规律，任何功能的房间、走廊公共区域都会随机出现，而且没有相同的房间。",
+    "也包括摆放整齐的桌椅，黑板、书籍、文具和其他教育物品的集中学校设施。"
+  ],
+  "memoryCue": "",
+  "actionAuthority": {
+    "actionKind": "observe",
+    "canRelocate": false,
+    "capabilityIds": [],
+    "activeItems": [],
+    "receivedItems": [],
+    "inventoryItems": [
+      "手电筒",
+      "杏仁水",
+      "绷带",
+      "旧笔记本",
+      "短铅笔",
+      "备用电池"
+    ],
+    "sceneObjects": [
+      "黑板",
+      "门",
+      "房间",
+      "建筑"
+    ]
+  },
+  "drafts": [
+    {
+      "paragraphs": [
+        "刚切进来的那阵晕劲还没彻底散干净，我扶着膝盖在原地站了几秒，等视野里的虚影慢慢稳住，才抬眼看向四周。",
+        "入目是座规整的庭院，一栋占地约八百平方米的建筑立在院落后方，灰白色的外墙看起来平整普通，没有任何特殊标识，就是一处再寻常不过的儿童收容场所。眼下这里没有成年人的交谈声，只有风擦过墙体的细微声响，我下意识把后背绷紧了一点，原本在公司对着报表的熟稔劲儿，在这儿一点也派不上用场。",
+        "目光落到庭院中，几样适合孩童的娱乐设施散落在开阔的空地上，秋千的铁架静静立在一侧，滑梯的坡面平缓向内倾斜，旁边还摆着几架矮小的木马，都摆得齐整，没有半分杂乱的模样。这些设施在城市里的小区、公园随处可见，如今放在这座凭空出现的收容建筑前，反差大得让我有些恍惚，心里头升起一股不真实的发空感，像刚从工位上被猛地拽走，还没踩在实地上。",
+        "院落边缘搭着连片的简易棚架，棚下摆放着整齐的桌椅，桌上整齐码放着书本、文具，角落立着一块黑板，各类教育物品都归置得井然有序，是一处专为孩子设置的学习区域。看着这些干净的桌椅和崭新的文具，现实里每日挤在格子间、对着电脑赶工的日子不受控地浮上来：上周还在为季度考核焦头烂额，满脑子都是流程与截止日期，哪能想到会站在这样一个未知的庭院里，看着属于孩童的学习陈设发呆。那段忙碌的寻常日子像隔着一层薄雾，明明很近，却又隔着完全陌生的境遇，让眼前的景物都多了几分不真切的分量。",
+        "收回飘远的思绪，我将目光移向建筑一侧，几扇卧室门半掩着，能清晰听见细碎的声音就在近前传出，像是孩子压低的说话声，可凝神细听，半开的房门内空荡荡的，那些本该待在里面的未成年人员全无踪影，只有空落落的屋室留在门后。",
+        "我站在原地没有挪动半步，目光定在院角一架停在微风里的秋千上，悬空的座板轻轻晃了半下，又归于静止。"
+      ]
+    }
+  ],
+  "reviewResponses": [
+    {
+      "attempt": 2,
+      "reviewStage": "source-semantic",
+      "response": {
+        "issues": []
+      },
+      "rawContent": "{\"issues\":[]}",
+      "parseStatus": "parsed",
+      "termination": {
+        "finishReason": "unknown",
+        "tokenLimitReached": false,
+        "completionEvidence": {
+          "version": "spark-native-http-completion-v1",
+          "complete": true,
+          "basis": "official-native-nonstream",
+          "finishReason": "unknown",
+          "reasonCode": "complete-native-nonstream",
+          "flags": {
+            "httpSuccess": true,
+            "nonStreaming": true,
+            "officialEndpoint": true,
+            "singleAssistant": true,
+            "noErrorOrTool": true,
+            "providerStatusSafe": true,
+            "nativeSuccessStatus": true,
+            "absentFinishReason": true,
+            "usageConsistent": true,
+            "outputBelowLimit": true,
+            "reasonUnambiguous": true
+          },
+          "counts": {
+            "promptTokens": 3772,
+            "completionTokens": 6,
+            "totalTokens": 3778,
+            "requestedMaxTokens": 3000
+          }
+        }
+      }
+    }
+  ]
+}

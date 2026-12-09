@@ -1,0 +1,451 @@
+{
+  "mode": "bounded-follow-up-same-15-get-ledger",
+  "sourceHttp": 0,
+  "modelHttp": 0,
+  "approvedForDisplay": false,
+  "baselinePath": "artifacts/source-validation/2026-10-13T21-12-56-231Z-source-original-complete-ledger.json",
+  "baselineSha256": "3158d4ea8daafcc00d4c4c8420ac326be3423c37279cafbbf4401f8d47c1f6ee",
+  "auditSha256": "1bd944ac34ccbb845e3cdc00bb2fb78c361c87be68b4f0e34b584fcedf237456",
+  "baselineRequests": 12,
+  "remainingRequests": 3,
+  "remainingBytes": 29244427,
+  "maxResponseBytes": 5242880,
+  "requested": [
+    {
+      "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-1870",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+      },
+      "creator": "Deip*isoster",
+      "license": "CC-BY-SA-4.0",
+      "nativeDimensionsKnown": false,
+      "sourceStatementRef": {
+        "version": "retained-exact-file-credit-table-v1",
+        "field": "loreSource.license",
+        "charStart": 410,
+        "charEnd": 546,
+        "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+        "statementDigest": "b8a4f966dc9e2ffc903c24367d154baeff9090e4481b5bc7b9430f8ea16f183c",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2"
+      }
+    },
+    {
+      "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-1870",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+      },
+      "creator": "Deip*isoster",
+      "license": "CC-BY-SA-4.0",
+      "nativeDimensionsKnown": false,
+      "sourceStatementRef": {
+        "version": "retained-exact-file-credit-table-v1",
+        "field": "loreSource.license",
+        "charStart": 547,
+        "charEnd": 683,
+        "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+        "statementDigest": "869de9a966aa8584e49fb8a9b425a953b58296489ed2e5d1e51e4815dc3af1cf",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1"
+      }
+    },
+    {
+      "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-1870",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+      },
+      "creator": "Deip*isoster",
+      "license": "CC-BY-SA-4.0",
+      "nativeDimensionsKnown": false,
+      "sourceStatementRef": {
+        "version": "retained-exact-file-credit-table-v1",
+        "field": "loreSource.license",
+        "charStart": 684,
+        "charEnd": 838,
+        "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+        "statementDigest": "ef345b8482b2046eff4fbdbd57f133eef213214bb5b472e704ad745ab6fd1d9e",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4"
+      }
+    }
+  ],
+  "at": "2026-10-16T12:18:47.145Z",
+  "transport": "existing-local-proxy-7897",
+  "transfer": {
+    "maxRequests": 3,
+    "maxBytes": 29244427,
+    "maxResponseBytes": 5242880,
+    "requests": 3,
+    "receivedBytes": 449918,
+    "receipts": [
+      {
+        "request": 1,
+        "host": "brsandbox-pro.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 185559
+      },
+      {
+        "request": 2,
+        "host": "brsandbox-pro.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 106775
+      },
+      {
+        "request": 3,
+        "host": "brsandbox-pro.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 157584
+      }
+    ]
+  },
+  "reserved": 3,
+  "combined": {
+    "maxRequests": 15,
+    "requests": 15,
+    "maxBytes": 31457280,
+    "receivedBytes": 2662771,
+    "unresolvedReservations": 0
+  },
+  "result": {
+    "version": "archive-source-asset-acquirer-v1",
+    "clientDate": "2026-10-09",
+    "acquiredAt": "2026-10-16T12:18:43.191Z",
+    "mode": "bounded-public-source-acquisition",
+    "limits": {
+      "maxAssets": 3,
+      "maxNetworkCalls": 3,
+      "concurrency": 1,
+      "maxBytes": 5242880,
+      "assetTimeoutMs": 20000,
+      "batchTimeoutMs": 60000,
+      "maxRedirects": 0,
+      "maxBytesPerAsset": 5242880,
+      "maxPermittedImageResponseBytes": 15728640,
+      "transportRetries": 0
+    },
+    "networkCalls": 3,
+    "modelHttpCalls": {
+      "text": 0,
+      "generation": 0,
+      "vision": 0
+    },
+    "candidateCount": 3,
+    "attemptedCandidateCount": 3,
+    "deferredCandidateCount": 0,
+    "distinctResolutionMetOriginals": 3,
+    "distinctLicensedOriginals": 3,
+    "acquiredOriginalBytes": 449918,
+    "playerSaveReadOrChanged": false,
+    "randomPoolChanged": false,
+    "approvalGranted": false,
+    "sameSceneThreeViewSetsProved": 0,
+    "routeOrPassabilitySettled": false,
+    "results": [
+      {
+        "candidateId": "224061eb0b2cc458817302066ceedf5c6839ce35ffcf6f9b4fe4a90cc447b851",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2",
+        "sourceUrlDigest": "89f6edb6abcee8de1253c867ea6890d6d1fad33a4096768e60eb4270ff7aa68c",
+        "appearances": [
+          {
+            "origin": "lore-images",
+            "index": 0,
+            "caption": "Level C-1870一隅。",
+            "sourceEntryDigest": "a3aedfdb6fc0afc3f951b2918109d54ae06df5db8df1b57d60450a31328b8efe"
+          }
+        ],
+        "credit": {
+          "status": "image-specific-retained-file-table",
+          "imageLicenseEvidenceRetained": true,
+          "imageLicenseVerified": true,
+          "permissionScope": "this-image",
+          "imageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "creator": "Deip*isoster",
+          "creatorLink": "",
+          "license": "CC-BY-SA-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "licenseUrlDerivedFromDeclaredId": true,
+          "sourceStatement": "名称： 桥之间1 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2 许可： CC BY-SA 4.0 来源： 本人建模渲染",
+          "sourceStatementRef": {
+            "version": "retained-exact-file-credit-table-v1",
+            "field": "loreSource.license",
+            "charStart": 410,
+            "charEnd": 546,
+            "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+            "statementDigest": "b8a4f966dc9e2ffc903c24367d154baeff9090e4481b5bc7b9430f8ea16f183c",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-c-1870",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+            },
+            "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2"
+          },
+          "workName": "桥之间1",
+          "modifications": "未修改原始像素",
+          "reuseRequirements": [
+            "Credit the image creator",
+            "Link the original source and license",
+            "Indicate modifications",
+            "Share adapted images under the same license"
+          ],
+          "legalOrSceneApproval": false,
+          "retainedParagraphRefs": []
+        },
+        "approvedForDisplay": false,
+        "semanticReviewComplete": false,
+        "assetHash": "3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4",
+        "bytes": 185559,
+        "originalBytesUnchanged": true,
+        "actualRasterDecoded": true,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "valid": true,
+        "contentType": "image/jpeg",
+        "resolutionRequirementMet": true,
+        "immutable": {
+          "assetHash": "3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4",
+          "url": "/api/images/source/3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4",
+          "originalPixelsVerified": true,
+          "bytes": 185559,
+          "contentType": "image/jpeg",
+          "width": 1920,
+          "height": 1080
+        },
+        "storage": "source-http-original",
+        "snapshotFetchedAt": 1792153125520,
+        "status": "acquired-licensed-candidate",
+        "approvalGranted": false
+      },
+      {
+        "candidateId": "abef0f34cd0f925395ee384184dd369dd5060b9ffe8f2524993d59ce9340fcdc",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1",
+        "sourceUrlDigest": "6ca344af77ff1acb8935cafc9814abdd744af3d491672c560d254c93c4a3978d",
+        "appearances": [
+          {
+            "origin": "lore-images",
+            "index": 1,
+            "caption": "弥足珍贵的生命跃动的每一刻中，你会将其投向哪条路？",
+            "sourceEntryDigest": "cd5fd4dc8191fe7bf838178fe10cb62622a95212f62550007eb70e53d208e1e4"
+          }
+        ],
+        "credit": {
+          "status": "image-specific-retained-file-table",
+          "imageLicenseEvidenceRetained": true,
+          "imageLicenseVerified": true,
+          "permissionScope": "this-image",
+          "imageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "creator": "Deip*isoster",
+          "creatorLink": "",
+          "license": "CC-BY-SA-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "licenseUrlDerivedFromDeclaredId": true,
+          "sourceStatement": "名称： 桥之间2 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1 许可： CC BY-SA 4.0 来源： 本人建模渲染",
+          "sourceStatementRef": {
+            "version": "retained-exact-file-credit-table-v1",
+            "field": "loreSource.license",
+            "charStart": 547,
+            "charEnd": 683,
+            "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+            "statementDigest": "869de9a966aa8584e49fb8a9b425a953b58296489ed2e5d1e51e4815dc3af1cf",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-c-1870",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+            },
+            "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1"
+          },
+          "workName": "桥之间2",
+          "modifications": "未修改原始像素",
+          "reuseRequirements": [
+            "Credit the image creator",
+            "Link the original source and license",
+            "Indicate modifications",
+            "Share adapted images under the same license"
+          ],
+          "legalOrSceneApproval": false,
+          "retainedParagraphRefs": []
+        },
+        "approvedForDisplay": false,
+        "semanticReviewComplete": false,
+        "assetHash": "d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487",
+        "bytes": 106775,
+        "originalBytesUnchanged": true,
+        "actualRasterDecoded": true,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "valid": true,
+        "contentType": "image/jpeg",
+        "resolutionRequirementMet": true,
+        "immutable": {
+          "assetHash": "d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487",
+          "url": "/api/images/source/d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487",
+          "originalPixelsVerified": true,
+          "bytes": 106775,
+          "contentType": "image/jpeg",
+          "width": 1920,
+          "height": 1080
+        },
+        "storage": "source-http-original",
+        "snapshotFetchedAt": 1792153126329,
+        "status": "acquired-licensed-candidate",
+        "approvalGranted": false
+      },
+      {
+        "candidateId": "c771856f0481835b3e98157c73fd0eab48f1d217829cbcb0fa98737c6a0ef27d",
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-1870",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+        },
+        "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4",
+        "sourceUrlDigest": "7c05b2bd667b620e912676dadfd62d5cbd30293815292bc310500d341c6c45e8",
+        "appearances": [
+          {
+            "origin": "lore-images",
+            "index": 2,
+            "caption": "pale-bridge-4",
+            "sourceEntryDigest": "fb8c87cf2099ead74be12697c7d3e58001872fb82166c130d38a5d4fd71a8604"
+          }
+        ],
+        "credit": {
+          "status": "image-specific-retained-file-table",
+          "imageLicenseEvidenceRetained": true,
+          "imageLicenseVerified": true,
+          "permissionScope": "this-image",
+          "imageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+          "creator": "Deip*isoster",
+          "creatorLink": "",
+          "license": "CC-BY-SA-4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "licenseUrlDerivedFromDeclaredId": true,
+          "sourceStatement": "名称： 水天相接 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4 许可： CC BY-SA 4.0 来源： 本人建模渲染 更多授权相关信息，请查阅授权指导。",
+          "sourceStatementRef": {
+            "version": "retained-exact-file-credit-table-v1",
+            "field": "loreSource.license",
+            "charStart": 684,
+            "charEnd": 838,
+            "textDigest": "2bf22115c7760337b34fba67a6505b548a1c547ab69b246891ceb4c9d5c7e49f",
+            "statementDigest": "ef345b8482b2046eff4fbdbd57f133eef213214bb5b472e704ad745ab6fd1d9e",
+            "sourceIdentity": {
+              "sourceId": "wikidot-cn",
+              "canon": "wikidot",
+              "levelSlug": "level-c-1870",
+              "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+              "archiveVersion": "lore-v3-complete-dom-archive",
+              "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+            },
+            "declaredImageUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4"
+          },
+          "workName": "水天相接",
+          "modifications": "未修改原始像素",
+          "reuseRequirements": [
+            "Credit the image creator",
+            "Link the original source and license",
+            "Indicate modifications",
+            "Share adapted images under the same license"
+          ],
+          "legalOrSceneApproval": false,
+          "retainedParagraphRefs": []
+        },
+        "approvedForDisplay": false,
+        "semanticReviewComplete": false,
+        "assetHash": "ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895",
+        "bytes": 157584,
+        "originalBytesUnchanged": true,
+        "actualRasterDecoded": true,
+        "width": 1920,
+        "height": 1080,
+        "format": "jpeg",
+        "valid": true,
+        "contentType": "image/jpeg",
+        "resolutionRequirementMet": true,
+        "immutable": {
+          "assetHash": "ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895",
+          "url": "/api/images/source/ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895",
+          "originalPixelsVerified": true,
+          "bytes": 157584,
+          "contentType": "image/jpeg",
+          "width": 1920,
+          "height": 1080
+        },
+        "storage": "source-http-original",
+        "snapshotFetchedAt": 1792153127095,
+        "status": "acquired-licensed-candidate",
+        "approvalGranted": false
+      }
+    ]
+  },
+  "error": null,
+  "permanentSourceUnchanged": true,
+  "baselineLedgerUnchanged": true,
+  "playerLedgerUnchanged": true,
+  "randomPoolChanged": false,
+  "playerSaveReadOrChanged": false,
+  "sameSceneThreeViewsProved": false,
+  "finalTextReviewed": false
+}

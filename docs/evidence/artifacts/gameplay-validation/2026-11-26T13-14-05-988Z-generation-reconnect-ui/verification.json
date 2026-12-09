@@ -1,0 +1,465 @@
+{
+  "passed": true,
+  "reports": [
+    {
+      "scenario": "start-lost-complete",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 2502
+        },
+        {
+          "phase": "intercepted-story-request",
+          "elapsedMs": 2600
+        },
+        {
+          "phase": "whole-story-response-received",
+          "elapsedMs": 2806
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 2862
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 3404
+        }
+      ],
+      "storyEndpointRequests": 2,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 1,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 0,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-image-resume",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 5560
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 5900
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 6550
+        }
+      ],
+      "storyEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 2,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 0,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "action-lost-complete",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1112
+        },
+        {
+          "phase": "intercepted-story-request",
+          "elapsedMs": 1271
+        },
+        {
+          "phase": "whole-story-response-received",
+          "elapsedMs": 1511
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1666
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 2131
+        }
+      ],
+      "storyEndpointRequests": 2,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 1,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 0,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "action-image-resume",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1296
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1602
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 1998
+        }
+      ],
+      "storyEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 2,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 0,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-lost-complete-restart-expired",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1127
+        },
+        {
+          "phase": "intercepted-story-request",
+          "elapsedMs": 1208
+        },
+        {
+          "phase": "whole-story-response-received",
+          "elapsedMs": 1361
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1430
+        },
+        {
+          "phase": "isolated-server-restarted-expired",
+          "elapsedMs": 1453
+        }
+      ],
+      "expiredStoryRecovered": true,
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "readOnlyImageReplays": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-image-resume-restart-expired",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1007
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1441
+        },
+        {
+          "phase": "isolated-server-restarted-expired",
+          "elapsedMs": 1467
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 1824
+        }
+      ],
+      "storyEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 2,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 1,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-image-resume-restart-expired-lost-read-only-response",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 929
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1339
+        },
+        {
+          "phase": "isolated-server-restarted-expired",
+          "elapsedMs": 1365
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 1897
+        }
+      ],
+      "storyEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 3,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 2,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "action-lost-complete-restart-missing",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 956
+        },
+        {
+          "phase": "intercepted-story-request",
+          "elapsedMs": 1072
+        },
+        {
+          "phase": "whole-story-response-received",
+          "elapsedMs": 1195
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1281
+        },
+        {
+          "phase": "isolated-server-restarted-missing",
+          "elapsedMs": 1296
+        }
+      ],
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "noNewStoryOrImageRequestAfterMissingLedger": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "externalRequests": 0
+    },
+    {
+      "scenario": "action-image-resume-network",
+      "passed": true,
+      "observerTimeoutMs": 60000,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1285
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1657
+        },
+        {
+          "phase": "reconnected-turn-visible",
+          "elapsedMs": 2302
+        }
+      ],
+      "storyEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageEndpointRequests": 2,
+      "sameOperation": true,
+      "oldSaveUnchangedUntilThreeImages": true,
+      "readOnlyImageReplays": 0,
+      "startedAtUnchanged": true,
+      "textCalls": 3,
+      "textHttp": 3,
+      "syntheticImageHttp": 3,
+      "syntheticVisionHttp": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "sourceNetworkRequests": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "action-image-resume-budget",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 963
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1401
+        }
+      ],
+      "expiredStoryRecovered": false,
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "readOnlyImageReplays": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-image-resume-budget",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1011
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1389
+        }
+      ],
+      "expiredStoryRecovered": false,
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "readOnlyImageReplays": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "start-image-resume-content-blocked",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1490
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1836
+        }
+      ],
+      "expiredStoryRecovered": false,
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "initialSyntheticImageAttempts": 1,
+      "moderationCode": 1301,
+      "holdReasonVisibleAfterReload": true,
+      "readOnlyImageReplays": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    },
+    {
+      "scenario": "action-image-resume-content-blocked",
+      "passed": true,
+      "timings": [
+        {
+          "phase": "initial-page-ready",
+          "elapsedMs": 1148
+        },
+        {
+          "phase": "expected-held-state-visible",
+          "elapsedMs": 1640
+        }
+      ],
+      "expiredStoryRecovered": false,
+      "originalLedgerUnchanged": true,
+      "originalSaveUnchanged": true,
+      "newWriterCalls": 0,
+      "newImageServiceCalls": 0,
+      "initialSyntheticImageAttempts": 1,
+      "moderationCode": 1301,
+      "holdReasonVisibleAfterReload": true,
+      "readOnlyImageReplays": 1,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false
+    }
+  ],
+  "protectedRealCacheHashesUnchanged": true,
+  "protectedFiles": [
+    ".cache/generation-ledger.json",
+    ".cache/generation-ledger.json.pending",
+    ".cache/story-completions/123585a731c5355891bded14fd117916e607558771add90cf1ad819651810697.json",
+    ".cache/story-completions/1dcecaabce048c078e1e5e8e22deda661c90bcc610794251d60460de356a7698.json",
+    ".cache/story-memory.json"
+  ],
+  "note": "Real caches hashed read-only only. Isolated browser contexts and temporary test stores. Not literary or pixel approval."
+}

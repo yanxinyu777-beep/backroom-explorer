@@ -1,0 +1,761 @@
+{
+  "version": "primary-source-image-shortlist-offline-v1",
+  "checkedAt": "2026-10-16 06:33:58 UTC",
+  "scope": "permanent-primary-201-read-only; short list is evidence inventory, not image/game approval",
+  "activity": {
+    "sourceHttp": 0,
+    "modelHttp": 0,
+    "sourceImageDownloads": 0,
+    "sourceArchiveWrites": 0,
+    "playerSaveReadsOrWrites": 0,
+    "sourceBudgetResets": 0,
+    "codeChanges": 0,
+    "artifactsOnly": true
+  },
+  "archiveSetHash": "b0afb0dd9c9113c1cdb0fa87d89cf2119a6cd57fc1295e4e311423928d07e964",
+  "archiveSetHashDefinition": "SHA256(JSON.stringify(sorted archive rows [{slug,primarySourceHash,loreHash}])) where loreHash=SHA256(JSON.stringify(level.loreSource))",
+  "summary": {
+    "primaryLevels": 201,
+    "archiveListedOriginalCandidates": 209,
+    "levelsWithAtLeastThreeCandidateUrls": 26,
+    "commonsFileTitleReferences": 14,
+    "currentValidatedMetadataCacheReceipts": 3,
+    "additionalStoredOfficialResponseReparsedOffline": 1,
+    "sourceUrlBoundDecodedOriginalsInCurrentSourceSnapshotCache": 5,
+    "sourceUrlBoundDecodedOriginalsOutsideLevel37": 1,
+    "non37LevelsWithThreeKnownResolutionMetOriginals": 0,
+    "existingEnumeratedImageLicenseManifestsOutsideLevel37": 0,
+    "imageApprovedByAudit": 0
+  },
+  "importantCorrections": [
+    "69 first-pass image-credit keyword hits include headings and miss statements without the word image; that count is not 69 licensed levels.",
+    "loreSource.license can contain an exact per-file image table, not just a generic site footer. C-1870 is a direct counterexample.",
+    "Level 185 has six named-asset/creator/license paragraphs even though a first regex requiring an image keyword did not match them.",
+    "C-917 has a fourth complete official imageinfo response which the current parser revalidated offline with the full current identity; it is not yet a regular resolution-cache receipt or a downloaded image."
+  ],
+  "shortlist": [
+    {
+      "rank": 1,
+      "slug": "level-c-1870",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-1870",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+      },
+      "primarySourceHash": "508fdb920a45aca020e4ce8ab8c5a5f6700b3e5650dbf81a1c2a328dad06468f",
+      "evidenceClass": "exact-file-license-table-already-retained",
+      "imageCount": 3,
+      "existingNativeOriginalCount": 0,
+      "knownNativeDimensions": null,
+      "creator": "Deip*isoster",
+      "declaredImageLicense": "CC BY-SA 4.0",
+      "articleTextLicense": "CC BY-SA 3.0 (separate from images)",
+      "licenseEvidence": {
+        "sourcePointer": "loreSource.license",
+        "text": "‡ 授权 / 引用 ‡ 隐藏授权 / 引用 请按如下方式引用此页： “Level C-1870”，作者 Deip*isoster，来自后室中文维基。原文链接：https://brcn.backroomswiki.cn/level-c-1870。遵循 CC BY-SA 3.0 协议。 名称： 版头 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-header1 许可： CC BY-SA 4.0 来源： 本人建模渲染 名称： 对称滚动图 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/symm-pale 许可： CC BY-SA 4.0 来源： 本人建模渲染 名称： 桥之间1 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2 许可： CC BY-SA 4.0 来源： 本人建模渲染 名称： 桥之间2 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1 许可： CC BY-SA 4.0 来源： 本人建模渲染 名称： 水天相接 作者： Deip*isoster 链接： https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4 许可： CC BY-SA 4.0 来源： 本人建模渲染 更多授权相关信息，请查阅授权指导。",
+        "scope": "exact names/URLs/creator/license for five files; the three selected bridge files all occur explicitly"
+      },
+      "corroboratingEntries": [
+        {
+          "entryIndex": 32,
+          "text": "作者：Deip*isoster",
+          "textDigest": "3e8634389b886bc128acb2927a49e93c024403a767634d14f55b05cde963f3b9"
+        },
+        {
+          "entryIndex": 34,
+          "text": "图源：皆为本人使用Blender所建模并渲染。",
+          "textDigest": "78157ec0b06c607d1a3bf873d81c85695f57f8abbcfb7d749de2e25476d96907"
+        }
+      ],
+      "images": [
+        {
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2",
+          "caption": "Level C-1870一隅。",
+          "creator": "Deip*isoster",
+          "declaredLicense": "CC BY-SA 4.0",
+          "licenseBinding": "exact sourceUrl present in retained image-specific license table",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1",
+          "caption": "弥足珍贵的生命跃动的每一刻中，你会将其投向哪条路？",
+          "creator": "Deip*isoster",
+          "declaredLicense": "CC BY-SA 4.0",
+          "licenseBinding": "exact sourceUrl present in retained image-specific license table",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4",
+          "caption": "pale-bridge-4",
+          "creator": "Deip*isoster",
+          "declaredLicense": "CC BY-SA 4.0",
+          "licenseBinding": "exact sourceUrl present in retained image-specific license table",
+          "nativePixelsAvailable": false
+        }
+      ],
+      "minimumNextPath": {
+        "offlineWork": "Compile the three exact file blocks from loreSource.license, bind full source hash and span, do not require a fabricated matching entries sentence.",
+        "metadataGets": 0,
+        "originalGets": 3,
+        "totalGets": 3,
+        "conditional": "Only if all three direct originals return without redirects and each fits the EXISTING 5 MB response cap, remaining global bytes and native >=1024x932. No requests executed in this audit."
+      },
+      "unproven": [
+        "native size and original byte availability",
+        "photographic quality",
+        "same physical scene versus source-supported itinerary",
+        "final current narrative/action/phase compatibility",
+        "person/OCR/geometry/joint review"
+      ],
+      "approvalGranted": false
+    },
+    {
+      "rank": 2,
+      "slug": "level-3",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-3",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-3",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "3f4d2f821df1aab65224880aeea431414b8f7e11683c679deff2c3fc3a894328"
+      },
+      "primarySourceHash": "943109c6eecf7b0abe297c2fdf0715494612809a1c8a50483f5299791bb8386e",
+      "evidenceClass": "explicit-numbered-image-credit-paragraph",
+      "imageCount": 4,
+      "existingNativeOriginalCount": 0,
+      "knownNativeDimensions": null,
+      "creditEvidence": [
+        {
+          "entryIndex": 78,
+          "text": "图1、2、4由Steve Mays拍摄并上传到Flickr，按照CC BY 2.0协议发布。 (图四有改动)",
+          "textDigest": "99bb9a957babe437786c7275fd4fe35c0f517f47095bbb26245da98cc4160711"
+        },
+        {
+          "entryIndex": 80,
+          "text": "\"CM014A - Madison Yard - Removal of 3 CMU Blocks for Conduit Access - East Wall of Electrical Room A3052 (11-11-2014)\" 由MTA C&D - EAST SIDE ACCESS创作，按照CC BY 2.0协议发布，原图有改动。",
+          "textDigest": "ae1b3d48846c2ccdd234faa45fc1de74dad3eb292fcdb1fbd1e894523999b6b3"
+        }
+      ],
+      "sourceFileReferences": [
+        {
+          "text": "原图链接",
+          "url": "https://www.flickr.com/photos/95854051@N00/8646339773"
+        }
+      ],
+      "images": [
+        {
+          "articleImageNumber": 1,
+          "sourceUrl": "https://img.imagebed.pro/img/y39beu.jpg",
+          "caption": "Level 3的一个走廊（经过加亮处理以便更好的观感）。",
+          "creator": "Steve Mays",
+          "declaredLicense": "CC BY 2.0",
+          "creditEntryIndex": 78,
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 2,
+          "sourceUrl": "https://img.imagebed.pro/img/ri3tgd.png",
+          "caption": "另一个带有锈迹斑斑的监狱栅栏的走廊，此时处于封闭状态。",
+          "creator": "Steve Mays",
+          "declaredLicense": "CC BY 2.0",
+          "creditEntryIndex": 78,
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 4,
+          "sourceUrl": "https://img.imagebed.pro/img/gu366t.jpg",
+          "caption": "Level 3中一个更黑暗的走廊，被一个不寻常的荧光灯照亮。",
+          "creator": "Steve Mays",
+          "declaredLicense": "CC BY 2.0",
+          "creditEntryIndex": 78,
+          "nativePixelsAvailable": false
+        }
+      ],
+      "minimumNextPath": {
+        "offlineWork": "Bind the explicit 1/2/4 numbers to retained ordered image records, preserve captions and source modification notices. Treat CC BY 2.0 image license separately from CC BY-SA 3.0 article text; resolve the exact canonical license identifier without claiming an unretained source hyperlink.",
+        "metadataGets": 0,
+        "originalGets": 3,
+        "totalGets": 3,
+        "conditional": "After complete credit binding; zero redirects, <=5 MB per response and actual native size still unknown."
+      },
+      "unproven": [
+        "native >=1024x932",
+        "unambiguous image-number/source binding must be retained in a compiled receipt",
+        "full source-current-text consistency",
+        "text/person/geometry and three-image joint checks"
+      ],
+      "approvalGranted": false
+    },
+    {
+      "rank": 3,
+      "slug": "level-185",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-185",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-185",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "877f2b18c73d5964b6340236b3e3f516b01f110bd6d0efdecf5a7210a174074c"
+      },
+      "primarySourceHash": "41e1de4c109b40976e38dca2044f489b22075d67cb1fdadcc13adb3b04ba0a10",
+      "evidenceClass": "named-work-creator-license-statements",
+      "imageCount": 6,
+      "existingNativeOriginalCount": 0,
+      "knownNativeDimensions": null,
+      "creditEvidence": [
+        {
+          "entryIndex": 68,
+          "text": "\"Kings Cross\"作者为Michael Wood，经CC BY-SA 2.0授权。",
+          "textDigest": "7df25cd92c37f40c1a1b2755353214906ead2dc4b82045a4667fd06c68b86d35"
+        },
+        {
+          "entryIndex": 69,
+          "text": "\"04.09.83 Hull Class 124\"作者为philstephenrichards，经CC BY-SA 2.0授权。",
+          "textDigest": "62aca0a83e41c9a45fef308ff3b61d91bc4e7da207a7f5669c551868c73d4130"
+        },
+        {
+          "entryIndex": 70,
+          "text": "\"05.06.81 London Kings Cross 55018\"作者为philstephenrichards，经CC BY-SA 2.0授权。",
+          "textDigest": "d6b54d2ca62452cb8415be437819d1c7d242809fcc4ca14eab9310efa0fa4098"
+        },
+        {
+          "entryIndex": 71,
+          "text": "\"12.04.81 Kings Cross Class 254 HSTs\"作者为philstephenrichards，经CC BY-SA 2.0授权。",
+          "textDigest": "c9e9fa0eff890f39bf1e4fecefaeb065088bc534bc3f3417d26f3e59ec2daeca"
+        },
+        {
+          "entryIndex": 72,
+          "text": "\"File:Resting at King's Cross station - geograph.org.uk - 1427194.jpg\"作者为Aubrey Dale，经CC BY-SA 2.0授权。",
+          "textDigest": "b4a0cc247902fa1685217759a57ceb50e1b7460686bc2cd012504ab8675ee344"
+        },
+        {
+          "entryIndex": 73,
+          "text": "\"21.03.85 London King's Cross 31403\"作者为philstephenrichards，经CC BY-SA 2.0授权。",
+          "textDigest": "85df8fb6f28ab1034e88983e43f5eff29d8e3f21c2c781c3e4cdbee3f8b633e2"
+        }
+      ],
+      "sourceFileReferences": [
+        {
+          "text": "\"Kings Cross\"作者为Michael Wood",
+          "url": "https://www.flickr.com/photos/10816453@N00/458556969/in/album-72157600078673079/"
+        },
+        {
+          "text": "CC BY-SA 2.0",
+          "url": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        {
+          "text": "\"Kings Cross\"作者为Michael Wood",
+          "url": "https://www.flickr.com/photos/10816453@N00/458556975/in/album-72157600078673079/"
+        },
+        {
+          "text": "\"04.09.83 Hull Class 124\"作者为philstephenrichards",
+          "url": "https://www.flickr.com/photos/13035092@N00/5931457833"
+        },
+        {
+          "text": "\"05.06.81 London Kings Cross 55018\"作者为philstephenrichards",
+          "url": "https://www.flickr.com/photos/13035092@N00/5957961768"
+        },
+        {
+          "text": "\"12.04.81 Kings Cross Class 254 HSTs\"作者为philstephenrichards",
+          "url": "https://www.flickr.com/photos/13035092@N00/5932012764"
+        },
+        {
+          "text": "\"File:Resting at King's Cross station - geograph.org.uk - 1427194.jpg\"作者为Aubrey Dale",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=8405904"
+        },
+        {
+          "text": "\"File:Resting at King's Cross station - geograph.org.uk - 1427194.jpg\"作者为Aubrey Dale",
+          "url": "https://commons.wikimedia.org/w/index.php?curid=8405904"
+        },
+        {
+          "text": "\"21.03.85 London King's Cross 31403\"作者为philstephenrichards",
+          "url": "https://www.flickr.com/photos/13035092@N00/6643569183"
+        }
+      ],
+      "images": [
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207wide.jpg",
+          "caption": "Level 185内的一些无尽月台",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207close.jpg",
+          "caption": "于Level 185内发现的一处无尽轨道的起（止）点。",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207commuter.jpg",
+          "caption": "Level 185内的一班无尽列车的前端，在其驶离前几分钟内摄得的照片。",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207loco.jpg",
+          "caption": "一个将要在几秒后停靠于月台边的机车驱动的列车组。",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207group.jpg",
+          "caption": "三列停靠在相邻月台边的经典火车，在它们抵达各自月台后的一个理想状态下所摄。",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        },
+        {
+          "sourceUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-185/207alone.jpg",
+          "caption": "在Level 185月台尽头处停靠的一个机车头，在其将车厢拉往目的地后从其前部拍摄。",
+          "creatorBinding": "not yet proven per delivered file; do not infer merely from gallery order",
+          "nativePixelsAvailable": false
+        }
+      ],
+      "minimumNextPath": {
+        "offlineWork": "Bind seven retained named origin links/six statements to six distinct article file URLs. Repeated 207alone URL is one original, not two. Existing source CC BY-SA 2.0 link is retained.",
+        "metadataGets": 0,
+        "originalGets": 3,
+        "totalGetsLowerBound": 3,
+        "conditional": "At least three exact creator/file bindings must be established first; this inventory does not prove them. Extra public metadata could be needed. Each actual file must pass existing cap/size."
+      },
+      "unproven": [
+        "per-file source statement mapping",
+        "dimensions and availability",
+        "source locations do not establish a safe authorized route",
+        "people/signage in train photos and final-text match"
+      ],
+      "approvalGranted": false
+    },
+    {
+      "rank": 4,
+      "slug": "level-c-1888",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-1888",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1888",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "5e296bd8623ffb760aaa46340720a5cb3dae9404de4355bbe457671c9dd67516"
+      },
+      "primarySourceHash": "28961214a8a368cf39887105faff2c3e2f598b99ae6e0922976a90e08e35cce4",
+      "evidenceClass": "explicit-ordered-image-origin-and-license-list",
+      "imageCount": 6,
+      "existingNativeOriginalCount": 0,
+      "knownNativeDimensions": null,
+      "creditEvidence": [
+        {
+          "entryIndex": 51,
+          "text": "图源信息（按照文中出现顺序排列）：",
+          "textDigest": "973ec43002a431c3f8779469f69cb1596d017a71e15e0ba42539561976308a45"
+        },
+        {
+          "entryIndex": 52,
+          "text": "图片一：https://commons.wikimedia.org/w/index.php?curid=152798855 符合CC-BY-SA-2.0。",
+          "textDigest": "5a5c9c2118b3d9703581d381bee74b4986469669d2ef5f9cc896d097379f06c4"
+        },
+        {
+          "entryIndex": 53,
+          "text": "图片二：https://www.flickr.com/photos/55229469@N07/10511866324 符合CC-BY-2.0。",
+          "textDigest": "925ff178f5f8f1c095278653faea56963da6db42884796440ac7719dc01315e0"
+        },
+        {
+          "entryIndex": 54,
+          "text": "图片三：https://www.flickr.com/photos/23165290@N00/6799326507 符合CC-BY-SA-2.0。",
+          "textDigest": "0c01e4ef82b0d093f305d24eb0007ebcbabe5148d31e35d27f24820619d745a4"
+        },
+        {
+          "entryIndex": 55,
+          "text": "图片四：https://commons.wikimedia.org/w/index.php?curid=1331091 符合CC-BY-SA-2.0。",
+          "textDigest": "6b7cb375e771b98dc54d8705a18b390944e8928887f52e4d716510e0187644e7"
+        },
+        {
+          "entryIndex": 56,
+          "text": "图片五：https://www.flickr.com/photos/28179929@N08/5301161200 符合CC-BY-SA-2.0。",
+          "textDigest": "1d73dfa0f23163e70ab7b4ff0c0dda6cfa42784dcad99cfe9fbb2f618a61a91c"
+        },
+        {
+          "entryIndex": 57,
+          "text": "图片六：https://www.flickr.com/photos/89374726@N02/8242203150 符合CC-BY-2.0。",
+          "textDigest": "de3b5cc1cc98d91f34077a9a73b3f381e33cbcc91542888af94367ef72ec4391"
+        }
+      ],
+      "images": [
+        {
+          "articleImageNumber": 1,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-3",
+          "caption": "腐朽的看客已至。",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://commons.wikimedia.org/w/index.php?curid=152798855",
+          "declaredLicense": "CC BY-SA 2.0",
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 2,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-2",
+          "caption": "废弃的乐园下埋藏着孩童的尸体。",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://www.flickr.com/photos/55229469@N07/10511866324",
+          "declaredLicense": "CC BY 2.0",
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 3,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-4",
+          "caption": "将过去永葬于这些文字之中。",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://www.flickr.com/photos/23165290@N00/6799326507",
+          "declaredLicense": "CC BY-SA 2.0",
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 4,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-5",
+          "caption": "正义与公平永远不会被得到。",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://commons.wikimedia.org/w/index.php?curid=1331091",
+          "declaredLicense": "CC BY-SA 2.0",
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 5,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-1",
+          "caption": "谁将被邀请前往主体?",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://www.flickr.com/photos/28179929@N08/5301161200",
+          "declaredLicense": "CC BY-SA 2.0",
+          "nativePixelsAvailable": false
+        },
+        {
+          "articleImageNumber": 6,
+          "sourceUrl": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-6",
+          "caption": "主体，依然陨落。",
+          "creator": "not retained in the numbered license paragraphs",
+          "originPage": "https://www.flickr.com/photos/89374726@N02/8242203150",
+          "declaredLicense": "CC BY 2.0",
+          "nativePixelsAvailable": false
+        }
+      ],
+      "sourceShapeGap": "Two explicit Commons /w/index.php?curid=<digits> references are not among the 14 current /wiki/File: references. Future support must whitelist exact pageid syntax and bind official API pageid/title/original URL to the retained source; never accept arbitrary query links.",
+      "minimumNextPath": {
+        "metadataGetsLowerBound": 2,
+        "originalGets": 3,
+        "totalGetsLowerBound": 5,
+        "conditional": "One future batched Commons pageid request for two originals plus at least one exact Flickr creator/metadata lookup for a third. This needs resolver support and is NOT authorized/executed here; incompatible with only three GET remaining in the original batch."
+      },
+      "unproven": [
+        "creators and exact original metadata",
+        "gallery order is explicit source order; filename suffixes are NOT ordinals (1888-3 is first)",
+        "native dimensions",
+        "derivative-image attribution chain and final-text/quality"
+      ],
+      "approvalGranted": false
+    },
+    {
+      "rank": 5,
+      "slug": "level-c-917",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-c-917",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-917",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "e0ea5b3e92eef0334fe642cedfa768975b7f769abd7e685442a61bd33d4c2105"
+      },
+      "primarySourceHash": "b5d1e5104adc0b49cb798b268c6c22add16c24d41c215426a361dee78d102d0e",
+      "evidenceClass": "four-exact-commons-file-references-one-raw-official-response-retained",
+      "imageCount": 4,
+      "existingNativeOriginalCount": 0,
+      "knownNativeDimensions": "Only first original known: 3766x5649 / 16948742 bytes; too large for existing 5 MB batch and 10 MB immutable store caps.",
+      "sourceFileReferences": [
+        {
+          "text": "图片1",
+          "url": "https://commons.m.wikimedia.org/wiki/File:20190415_Yehliu_geopark_stairs-1.jpg"
+        },
+        {
+          "text": "图片2",
+          "url": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D0%BD%D1%86%D0%B8%D1%8F_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%B2%D0%BE%D1%87%D0%BD%D0%B0%D1%8F_%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%A0%D0%96%D0%94_2020-07.jpg"
+        },
+        {
+          "text": "图片3",
+          "url": "https://commons.m.wikimedia.org/wiki/File:NPX_Office_in_WTC-1.png"
+        },
+        {
+          "text": "图片4",
+          "url": "https://commons.wikimedia.org/wiki/File:Clouds_and_blue_sky_in_Russia._IMG_109.jpg"
+        }
+      ],
+      "currentImageUrls": [
+        {
+          "sourceUrl": "https://scpsandboxcn.wikidot.com/local--files/new-img/Level%20C-917_1",
+          "caption": "Level%20C-917_1",
+          "status": "source explicitly retains these originals but scpsandboxcn host is outside existing trusted image transport; do not silently extend hosts"
+        },
+        {
+          "sourceUrl": "https://scpsandboxcn.wikidot.com/local--files/new-img/Level%20C-917_2",
+          "caption": "Level%20C-917_2",
+          "status": "source explicitly retains these originals but scpsandboxcn host is outside existing trusted image transport; do not silently extend hosts"
+        },
+        {
+          "sourceUrl": "https://scpsandboxcn.wikidot.com/local--files/new-img/Level%20C-917_3",
+          "caption": "Level%20C-917_3",
+          "status": "source explicitly retains these originals but scpsandboxcn host is outside existing trusted image transport; do not silently extend hosts"
+        },
+        {
+          "sourceUrl": "https://scpsandboxcn.wikidot.com/local--files/new-img/Level%20C-917_4",
+          "caption": "Level%20C-917_4",
+          "status": "source explicitly retains these originals but scpsandboxcn host is outside existing trusted image transport; do not silently extend hosts"
+        }
+      ],
+      "offlineRevalidatedOfficialMetadata": {
+        "responseFile": ".cache/source-original-resolutions-v1/response-59da8078c5fab76f5f6e6c2d94cc1a8657b2635fedde74511bca9cfedc6d6c47.json",
+        "valid": true,
+        "sourceIdentity": {
+          "sourceId": "wikidot-cn",
+          "canon": "wikidot",
+          "levelSlug": "level-c-917",
+          "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-917",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "e0ea5b3e92eef0334fe642cedfa768975b7f769abd7e685442a61bd33d4c2105"
+        },
+        "referenceId": "f4fc980d363e72ce3abb1fd40f1e7e2ef7baf7e6f639cd66db835821d2519cfd",
+        "resolutionId": "7c52a4bf592c1f44e8b98db9b9e9ae16fe9c78a32e290226370ccb979fb14254",
+        "creator": "Balon Greyjoy",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "Own work",
+        "width": 3766,
+        "height": 5649,
+        "bytes": 16948742,
+        "metadataHttpDuringReparse": 0,
+        "downloaded": false,
+        "grantsSceneApproval": false
+      },
+      "minimumNextPath": {
+        "offlineWork": "The first response can be recompiled into a regular source-bound metadata receipt with zero HTTP, but its oversized file should not be downloaded under current caps.",
+        "metadataGetsLowerBound": 1,
+        "originalGets": 3,
+        "totalGetsLowerBound": 4,
+        "conditional": "One batched official request for the OTHER three exact Commons files plus three original GETs, if batching implemented and all fit caps; without batching metadata costs three. Cannot finish under the original three GET remainder."
+      },
+      "unproven": [
+        "metadata/creator/license/size for other three originals",
+        "retained article files may be edits of Commons originals, not automatically identical",
+        "full current scene and final body match",
+        "all pixel/semantic checks"
+      ],
+      "approvalGranted": false
+    }
+  ],
+  "metadataEvidencePolicyRecommendation": {
+    "genericSiteFooter": "No exact file/creator/application scope: insufficient by itself; do not infer a third-party image license from article text CC BY-SA.",
+    "specificRetainedImageTable": "Exact original URL, image creator, image license, source block span and current full identity can become an auditable image-license-evidence candidate. The source license field must be inspected by content, not categorically discarded.",
+    "officialPerFileImageinfo": "A complete official response with exact file title/pageid/original filename/MIME, current six-field source binding, response SHA, author and declared license is materially stronger than a generic footer. Compile it as per-file attribution/license evidence after normalizing known license terms and required attribution, not as automatic legal or scene/pixel approval. Do not permanently demand a duplicated wiki prose sentence.",
+    "unknownOrConflicting": "Keep explicit pending/conflict status. A missing creator, unknown license/application scope or mismatched original is not repaired by site footer, cache hit, new canon, quality score or rehashed checksum.",
+    "allCases": "Actual original SHA/dimensions/bytes remain independent; person/OCR/geometry/current phase/full final text/joint review remain mandatory. No new approval is granted by this report."
+  },
+  "otherKnownOfficialMetadata": [
+    {
+      "slug": "level-68",
+      "creator": "Russell Lee",
+      "declaredLicense": "Public domain",
+      "width": 3000,
+      "height": 2415,
+      "bytes": 1702346,
+      "nativeOriginalPresent": true,
+      "status": "Exact file metadata retained, but already observed archive handwriting/English signage remains a pixel/overlay concern. Attribution alone does not cure it."
+    },
+    {
+      "slug": "level-313",
+      "creator": "DavidinNJ",
+      "declaredLicense": "CC BY-SA 3.0",
+      "width": 757,
+      "height": 540,
+      "bytes": 157289,
+      "nativeOriginalPresent": false,
+      "status": "Known original below required resolution: reject without upscale or another fetch of the same original."
+    },
+    {
+      "slug": "level-922",
+      "creator": "Stefan3345",
+      "declaredLicense": "CC BY-SA 4.0",
+      "width": 4239,
+      "height": 3156,
+      "bytes": 6682592,
+      "nativeOriginalPresent": false,
+      "status": "One original only, beyond existing 5 MB per-response acquisition cap; do not enlarge cap silently."
+    }
+  ],
+  "multiImageLinkInventory": [
+    {
+      "slug": "level-185",
+      "listedCandidateUrlCount": 6,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-189",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-24",
+      "listedCandidateUrlCount": 6,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-3",
+      "listedCandidateUrlCount": 4,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-36-1",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-37",
+      "listedCandidateUrlCount": 4,
+      "atLeastThreeNativeOriginalsProved": true,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-414",
+      "listedCandidateUrlCount": 6,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-520",
+      "listedCandidateUrlCount": 17,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-603",
+      "listedCandidateUrlCount": 8,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-614",
+      "listedCandidateUrlCount": 12,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-77",
+      "listedCandidateUrlCount": 4,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-79",
+      "listedCandidateUrlCount": 7,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-901",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-11",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1113",
+      "listedCandidateUrlCount": 13,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1235",
+      "listedCandidateUrlCount": 5,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1305",
+      "listedCandidateUrlCount": 5,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1581",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1596",
+      "listedCandidateUrlCount": 7,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1613",
+      "listedCandidateUrlCount": 6,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1712",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1870",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1888",
+      "listedCandidateUrlCount": 6,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1987",
+      "listedCandidateUrlCount": 4,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-1997",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    },
+    {
+      "slug": "level-c-956",
+      "listedCandidateUrlCount": 3,
+      "atLeastThreeNativeOriginalsProved": false,
+      "notAQualityApproval": true
+    }
+  ],
+  "existingSourceBatch": {
+    "sourceGetsAlreadyUsed": 12,
+    "sourceGetsMaximum": 15,
+    "remainingGets": 3,
+    "observedResponseBytes": 2212853,
+    "maximumResponseBytes": 31457280,
+    "maxBytesPerNewResponse": 5242880,
+    "notReopened": true,
+    "reference": "artifacts/source-validation/2026-10-13T21-12-56-231Z-source-original-complete-ledger.json"
+  },
+  "nextBatchRecommendation": "First implement and offline-test exact-file license-table/numbered statement compilation. C-1870 is the smallest conditional three-original validation path (three direct GETs only), not a newly selected game level or a guaranteed successful set. Do not request its images before permission evidence is bound. Keep any future request under the unchanged original global ledger; stop on cap/size/redirect failure without fresh budgets or substitute levels.",
+  "frozen": true
+}

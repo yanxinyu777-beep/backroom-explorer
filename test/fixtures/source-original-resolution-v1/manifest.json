@@ -1,0 +1,16 @@
+{
+  "version": "fixed-real-source-original-resolution-v1",
+  "sha256": "7ddec7c63a169b00f9c7aaf072e0033bc39524071bfee028277bcca2afc881eb",
+  "images": [
+    {
+      "filename": "commons-theater-original.img",
+      "sha256": "d37d638a667aaa0f245de9fbc03cc740752c40b7d4896cd3aea397ee26c6db77",
+      "bytes": 1702346
+    },
+    {
+      "filename": "wikidot-poolrooms-original.img",
+      "sha256": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+      "bytes": 493369
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "scope": "fixed-historical-C868-production-replay-negative-only",
+  "reviewId": "7a21dad47693575262cf40267ff86f6eb1927433670380476a62e2d460cb2a1a",
+  "finalTextHash": "9330d65587d1fa19838be526daa1f0ea7cc6c264464547729b2e67a73aa41b5b",
+  "textVersion": 51,
+  "hanCharacters": 721,
+  "currentTextApproval": false,
+  "originalImageCount": 3,
+  "images": [
+    {
+      "slot": 0,
+      "id": "6ab19556ffa4afdcd7dc3f3f32e35bbdfe681cf3",
+      "sha256": "eb262513706a078c0b6ec52bc33559a7ddf64e935130c5f0fdffeb364c57bed3",
+      "width": 1024,
+      "height": 1024,
+      "independentNegativeNote": "预定全景主要是湿砖近摄，顶部仅留局部水面；没有交代窄路与开阔海面的整体布局。"
+    },
+    {
+      "slot": 1,
+      "id": "3cec39716eafece6234d58d83d5333cef4e55eea",
+      "sha256": "b60f57f90acbe9cd5e3e3f3e23255c26b44e07d4862ab4cae6a3f61bff54386e",
+      "width": 1024,
+      "height": 1024,
+      "independentNegativeNote": "干砖末端有直立墙面状背景，正文未给出这道竖直界面，也与另两张的开放水域不连续。"
+    },
+    {
+      "slot": 2,
+      "id": "fa7713bed1cf796684eb42430cf5110b56042641",
+      "sha256": "3de225bd958b36c586da1c800161e005c593930b0827d08ff5f8a841ce761a26",
+      "width": 1024,
+      "height": 1024,
+      "independentNegativeNote": "鲸身是深色不透明的实形，不是正文所写的浅蓝透亮；前景大片碎石也未呈现全景对应的路形。"
+    }
+  ],
+  "originalProtocol": "openings_fields",
+  "finalImageApproval": false,
+  "stoppedAt": "original-total-deadline",
+  "didRunNativeOrVisionReview": false,
+  "replayCalls": 1,
+  "effects": {
+    "network": 0,
+    "writes": 0,
+    "newWork": 0,
+    "environment": 0
+  },
+  "immutableEvidenceUnchanged": true,
+  "originalBudgetUsed": {
+    "textCalls": 3,
+    "textHttp": 3,
+    "imageHttp": 4,
+    "visionHttp": 1
+  },
+  "originalDeadlineAt": "2026-11-11T08:10:30.566Z"
+}

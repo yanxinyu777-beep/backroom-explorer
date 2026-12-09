@@ -1,0 +1,21 @@
+{
+  "version": "actual-file-table-originals-v1",
+  "sourceIdentity": {
+    "sourceId": "wikidot-cn", "canon": "wikidot", "levelSlug": "level-c-1870",
+    "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-1870",
+    "archiveVersion": "lore-v3-complete-dom-archive",
+    "archiveHash": "2e06a1c6351ad5fe08832e36f0ab66e61bd40ae5ba76a0581e19a0c65a1a188f"
+  },
+  "primarySourceHash": "508fdb920a45aca020e4ce8ab8c5a5f6700b3e5650dbf81a1c2a328dad06468f",
+  "acquisitionReceipt": "artifacts/source-validation/source-credit-originals-20261016/result.json",
+  "creator": "Deip*isoster", "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "modifications": "未修改原始像素；只复制原文件供离线回归",
+  "qualityApprovalGranted": false, "sameSceneThreeViewsProved": false,
+  "images": [
+    { "filename": "bridge-2.jpg", "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-2", "sha256": "3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4", "width": 1920, "height": 1080, "bytes": 185559 },
+    { "filename": "bridge-1.jpg", "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-1", "sha256": "d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487", "width": 1920, "height": 1080, "bytes": 106775 },
+    { "filename": "bridge-4.jpg", "url": "https://brsandbox-pro.wdfiles.com/local--files/file-pale-chamber/pale-bridge-4", "sha256": "ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895", "width": 1920, "height": 1080, "bytes": 157584 }
+  ],
+  "reuseRequirements": ["Credit the image creator", "Link the original source and license", "Indicate modifications", "Share adapted images under the same license"]
+}

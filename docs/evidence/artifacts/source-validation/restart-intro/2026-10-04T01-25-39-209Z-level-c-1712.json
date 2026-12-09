@@ -1,0 +1,250 @@
+{
+  "at": "2026-10-04T01:25:39.209Z",
+  "slug": "level-c-1712",
+  "elapsedMs": 38234,
+  "completed": true,
+  "han": 821,
+  "stages": [
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_response",
+      "attempt": 1,
+      "finishReason": "unknown",
+      "promptTokens": 638,
+      "completionTokens": 431,
+      "returnedHan": 569
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "opening_report_hook"
+      ]
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_response",
+      "attempt": 2,
+      "finishReason": "unknown",
+      "promptTokens": 359,
+      "completionTokens": 30,
+      "returnedHan": 23
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "unsupported_scene_assertion"
+      ],
+      "regressed": [
+        "narrative_under_literary_floor"
+      ]
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "polishing",
+      "attempt": 3,
+      "message": "正在定向修订表达；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "opening_report_hook"
+      ]
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用3/4次）…"
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "model_response",
+      "attempt": 3,
+      "finishReason": "unknown",
+      "promptTokens": 1253,
+      "completionTokens": 431,
+      "returnedHan": 618
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "revision_evaluated",
+      "attempt": 3,
+      "accepted": true,
+      "reason": "quality_passed",
+      "improved": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion",
+        "opening_report_hook"
+      ],
+      "regressed": []
+    },
+    {
+      "turnId": "254a93a6-426d-4017-97af-9ee1b321eee1",
+      "levelSlug": "level-c-1712",
+      "levelLabel": "Level C-1712",
+      "phase": "enriching",
+      "message": "正在补充场景信息..."
+    }
+  ],
+  "error": null,
+  "narrative": "我站在新修的水泥与砖墙之间，眼前窄窄的白漆门把空间切得生硬。\n\n门框没有被粉刷成简单的白色，反倒显出水泥原本的颜色。门缝却透出微光，明明视觉上是这样不透明。我头皮一阵发麻，心里忍不住犯嘀咕，这诡异的透光性连一点明显的阴影都没给我留下，连躲都没处躲。我没那么容易被吓住，无非是想让它真一些，好让我不再像无头苍蝇乱撞。\n\n房间由崭新的砖墙砌成，地面是平整的水泥地，四下空空荡荡，偶尔摆上几把桌凳也是最简单的几何体，清一色浅色，完美符合极简的布局。眼前这些极简的家具根本没有任何可供躲避的角落，我必须在这种看似平静且无限延伸的空间里保持清醒，确保自己不会因为一时大意而被动陷入不可逆转的局面，因此我对周围的一切保持高度戒备。我清楚地明白，越是看似安全且空荡的现场，越容易藏匿致命风险，我别无选择，只能尽可能利用这有限的条件避开潜在的未知变故，只能依靠自己细致地记录每一处异常，绝不让这里的危险悄无声息地剥夺我活下去的可能。\n\n我的视线在受限的视野中移动，四周全是由长短不一、宽窄各异的走廊、楼梯和数不清的房门互相拼接而成，所有区域都像是一个封闭的整体，根本找不到通往外部世界的痕迹，更不存在房间之外的另外空间。这种没有边界感的架构让身处其中的我倍感压抑，毫无方向感的布局更是让我感到迷茫，我完全摸不清这里的运作规律，丝毫不清楚哪些走廊是死路，也不确定哪扇紧闭的门后藏着生机。我迫切想要掌握这里的生存法则，不是为了总结出什么具有指导意义的规律，只是想迅速梳理出一条清晰可行的路线，以免在无尽的徘徊中耗尽体力，在这看似稳定实则充满变数的诡异空间里寻得一条真正的活路。\n\n我想起出租屋的玄关窄得转不开身，我把钥匙放进鞋柜上的小碟，门锁合上时只响了短短一声。厨房水壶还热着，那扇门确实把夜风挡在外面。想到这个现实瞬间，眼前的白墙便如同泛黄的旧报纸，连同这无穷尽的幻象都在这一瞬有了让人安心的底气。\n\n走廊尽头的一扇门缓缓透出极其微弱的亮光，另一端的楼梯向下延伸，深得没有尽头。我就站在十字口，手垂在身侧，风没有吹过来。我伸出去的那只手悬在半空，指缝间依旧空空荡荡，散发着水泥的质感，眼前的微光还在慢慢闪烁。",
+  "intro": [
+    {
+      "id": "space",
+      "label": "空间概貌",
+      "items": [
+        {
+          "text": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "推测该层级无限大且不存在房间以外的空间。",
+          "context": "描述：",
+          "evidence": "目前Level C-1712暂无已知的边界。推测该层级无限大且不存在房间以外的空间。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 8,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "label": "环境与感官",
+      "items": [
+        {
+          "text": "房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anomaly",
+      "label": "规则与特性",
+      "items": [
+        {
+          "text": "尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "context": "描述：",
+          "evidence": "Level C-1712由若干通过门、楼梯或长短宽窄不一的走廊连接的房间组成。房间的墙壁与地板均为砖墙与水泥地且完全崭新，其内通常空无一物或仅有少量家具。层级内的墙壁与家具往往被粉刷为简单的白色或浅色，所有家具均由简单的几何体组成且风格简约。尽管在视觉上不透明，该层级中的物体似乎有着某种诡异的透光性，使得层级内无明显的阴影，因而也使流浪者更易触发本层的特殊性质。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 7,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "text": "除此之外，该层级似乎还存在某种特殊性质，使得流浪者在该层级内的一切所见都将真实地体现在其正观察的物体上，即使它只是流浪者的视错觉。一旦流浪者移开视线或有其它流浪者观察同一物体而没有形成相同错觉，该特性将立即消失。",
+          "context": "描述： / 视觉效应",
+          "evidence": "除此之外，该层级似乎还存在某种特殊性质，使得流浪者在该层级内的一切所见都将真实地体现在其正观察的物体上，即使它只是流浪者的视错觉。一旦流浪者移开视线或有其它流浪者观察同一物体而没有形成相同错觉，该特性将立即消失。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1712",
+            "entryIndex": 9,
+            "section": [
+              "描述：",
+              "视觉效应"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "风险与生存",
+      "items": []
+    }
+  ],
+  "imageGenerationRequests": 0
+}

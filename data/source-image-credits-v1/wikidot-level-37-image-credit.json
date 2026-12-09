@@ -1,0 +1,25 @@
+{
+  "clientDate": "2026-10-07",
+  "sourceId": "wikidot-cn",
+  "canon": "wikidot",
+  "level": "level-37",
+  "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+  "verification": "Public original page image-credit paragraph cross-checked against cached complete archive",
+  "retainedFrom": "artifacts/source-validation/level-37-image-credit-2026-10-07.json",
+  "permissionScope": "All four illustrated image files on this specific page; not a site-wide image license",
+  "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+  "creator": "u/AnarkyMusic",
+  "creatorLinkFromSource": "https://www.instagram.com/anarky.3d/",
+  "creatorProfileFetched": false,
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "reuseRequirements": ["Credit the image creator", "Link the original source and license", "Indicate modifications", "Share adapted images under the same license"],
+  "attributionExample": "图像：u/AnarkyMusic；原作见中文后室维基 Level 37；CC BY-SA 4.0。改动：按实际处理填写，未修改时标明未修改。",
+  "images": [
+    { "file": "Poolrooms-1.jpg", "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg", "imageLicenseVerified": true, "sceneQualified": false },
+    { "file": "Poolrooms-2.jpg", "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg", "imageLicenseVerified": true, "sceneQualified": false },
+    { "file": "Poolrooms-3.jpg", "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg", "imageLicenseVerified": true, "sceneQualified": false },
+    { "file": "Poolrooms-4.jpg", "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg", "imageLicenseVerified": true, "sceneQualified": false }
+  ],
+  "limitations": ["Acquisition SHA, bytes and dimensions are recorded independently by the image team", "License and size do not prove these are the same region or compatible with the final story", "No game image has been certified or published by this source-credit manifest"]
+}

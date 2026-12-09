@@ -1,0 +1,350 @@
+{
+  "transportVersion": "matched-emitter-vndf-mixture-brdf-mis-v3",
+  "exactHelperSHA256": "89521224e572b56aed01fa849fa5b61ec04cd002254f62d6b7bef34401750175",
+  "glazeProfileVersion": "continuous-clean-glaze-micron-filtered-v1",
+  "exactGlazeHelperSHA256": "a2429bbd540ea1afe6522b48412ab7acb3df2602532f0862321e8ac7c228d972",
+  "glazeFieldGPUChecks": [
+    {
+      "uv": [
+        0.003,
+        0.001
+      ],
+      "footprint": 0,
+      "actual": [
+        -0.000001859196004261321,
+        -0.0016898028552532196,
+        -0.0017073877388611436,
+        -0.002506781369447708
+      ],
+      "reference": [
+        -0.000001859195455446882,
+        -0.001689804940580318,
+        -0.001707388112591517,
+        -0.0025067803893665825
+      ],
+      "maximumDifference": 2.085327098499956e-9,
+      "clearArtInterpretation": true,
+      "passed": true
+    },
+    {
+      "uv": [
+        0.049,
+        0.017
+      ],
+      "footprint": 0.00075,
+      "actual": [
+        0.0000039825863495934755,
+        -0.00018631285638548434,
+        -0.0008769638370722532,
+        0.0053697796538472176
+      ],
+      "reference": [
+        0.000003982590217218961,
+        -0.0001862989669404626,
+        -0.0008769494702656703,
+        0.005369784562542419
+      ],
+      "maximumDifference": 1.4366806582941094e-8,
+      "clearArtInterpretation": true,
+      "passed": true
+    },
+    {
+      "uv": [
+        1.007,
+        0.992
+      ],
+      "footprint": 0.004,
+      "actual": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "maximumDifference": 0,
+      "clearArtInterpretation": true,
+      "passed": true
+    },
+    {
+      "uv": [
+        2.23,
+        1.01
+      ],
+      "footprint": 0.001,
+      "actual": [
+        0.000002276706254633609,
+        -0.0021252839360386133,
+        -0.0016074382001534104,
+        0.0030697165057063103
+      ],
+      "reference": [
+        0.0000022776771731963396,
+        -0.00212455185714899,
+        -0.0016068117854174837,
+        0.0030710254020624808
+      ],
+      "maximumDifference": 0.0000013088963561704893,
+      "clearArtInterpretation": true,
+      "passed": true
+    }
+  ],
+  "glazeFieldChecksDoNotCertifyFullShadingNormalEnergy": true,
+  "chromeF0": [
+    0.55,
+    0.556,
+    0.554
+  ],
+  "scope": "isolated-actual-gpu-white-furnace-and-mis-math-not-picture-acceptance",
+  "samplesPerMaterial": 32768,
+  "samplingComparison": "visible-normal-and-full-ndf-same-brdf-same-seed",
+  "providerRequests": 0,
+  "externalRequests": 0,
+  "playerStateWrites": 0,
+  "rows": [
+    {
+      "name": "porcelain-normal",
+      "values": [
+        0.7244080901145935,
+        0.8971593976020813,
+        0.999969482421875,
+        0.06913936138153076
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.2",
+      "values": [
+        0.8133147358894348,
+        2.577397584915161,
+        0.999755859375,
+        0.23339486122131348
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.05",
+      "values": [
+        0.8706382513046265,
+        3.905614137649536,
+        0.997161865234375,
+        1.890548825263977
+      ]
+    },
+    {
+      "name": "porcelain-alternative-selection-0.5",
+      "values": [
+        0.7247273325920105,
+        1.4304089546203613,
+        0.999969482421875,
+        0.38873809576034546
+      ]
+    },
+    {
+      "name": "metal-normal",
+      "values": [
+        0.5562811493873596,
+        0.5791631937026978,
+        0.9998779296875,
+        0.011498689651489258
+      ]
+    },
+    {
+      "name": "metal-grazing-0.05",
+      "values": [
+        0.8851386308670044,
+        0.9477787613868713,
+        0.99615478515625,
+        0.03777116537094116
+      ]
+    },
+    {
+      "name": "white-polymer-normal",
+      "values": [
+        0.724306583404541,
+        0.8488457798957825,
+        0.9996337890625,
+        0.03270047903060913
+      ]
+    },
+    {
+      "name": "rough-porcelain-grazing-0.2",
+      "values": [
+        0.5832532644271851,
+        1.3526442050933838,
+        0.9891357421875,
+        0.027946174144744873
+      ]
+    },
+    {
+      "name": "porcelain-normal-ndf-control",
+      "values": [
+        0.7244083881378174,
+        0.8971593976020813,
+        0.999969482421875,
+        0.06913912296295166
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.2-ndf-control",
+      "values": [
+        0.8130098581314087,
+        1.7757567167282104,
+        0.9989013671875,
+        0.22664374113082886
+      ]
+    },
+    {
+      "name": "porcelain-grazing-0.05-ndf-control",
+      "values": [
+        0.8699069023132324,
+        6.154452800750732,
+        0.9871826171875,
+        2.1011266708374023
+      ]
+    },
+    {
+      "name": "porcelain-alternative-selection-0.5-ndf-control",
+      "values": [
+        0.724730372428894,
+        1.4304089546203613,
+        0.999969482421875,
+        0.3887401819229126
+      ]
+    },
+    {
+      "name": "metal-normal-ndf-control",
+      "values": [
+        0.5562801361083984,
+        0.5791631937026978,
+        0.9998779296875,
+        0.01149943470954895
+      ]
+    },
+    {
+      "name": "metal-grazing-0.05-ndf-control",
+      "values": [
+        0.8874377012252808,
+        2.541062593460083,
+        0.98681640625,
+        0.06449013948440552
+      ]
+    },
+    {
+      "name": "white-polymer-normal-ndf-control",
+      "values": [
+        0.7243068218231201,
+        0.8488457798957825,
+        0.9996337890625,
+        0.032700300216674805
+      ]
+    },
+    {
+      "name": "rough-porcelain-grazing-0.2-ndf-control",
+      "values": [
+        0.5833232998847961,
+        1.0948669910430908,
+        0.93548583984375,
+        0.04059985280036926
+      ]
+    },
+    {
+      "name": "mis-rare-bsdf",
+      "values": [
+        1,
+        9.99999993922529e-9,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "mis-equal",
+      "values": [
+        1,
+        0.5,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "mis-rare-light",
+      "values": [
+        1,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "name": "water-air-water-eta-cancellation",
+      "values": [
+        1,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "material": "porcelain-normal",
+      "meanDifference": -2.980232238769531e-7,
+      "combinedStandardError": 0.002054245469506829,
+      "threshold": 0.012325472817040974,
+      "varianceRatio": 1.0000034483888265
+    },
+    {
+      "material": "porcelain-grazing-0.2",
+      "meanDifference": 0.00030487775802612305,
+      "combinedStandardError": 0.0037469005841891927,
+      "threshold": 0.022481403505135156,
+      "varianceRatio": 1.0297873660962364
+    },
+    {
+      "material": "porcelain-grazing-0.05",
+      "meanDifference": 0.000731348991394043,
+      "combinedStandardError": 0.011037040762900262,
+      "threshold": 0.06622224457740157,
+      "varianceRatio": 0.8997786052139828
+    },
+    {
+      "material": "porcelain-alternative-selection-0.5",
+      "meanDifference": -0.000003039836883544922,
+      "combinedStandardError": 0.004871011607427073,
+      "threshold": 0.02922606964456244,
+      "varianceRatio": 0.9999946335298893
+    },
+    {
+      "material": "metal-normal",
+      "meanDifference": 0.0000010132789611816406,
+      "combinedStandardError": 0.0008377631269735194,
+      "threshold": 0.0050265787618411165,
+      "varianceRatio": 0.9999352091577968
+    },
+    {
+      "material": "metal-grazing-0.05",
+      "meanDifference": -0.002299070358276367,
+      "combinedStandardError": 0.001766569375962202,
+      "threshold": 0.010599416255773212,
+      "varianceRatio": 0.5856890010305325
+    },
+    {
+      "material": "white-polymer-normal",
+      "meanDifference": -2.384185791015625e-7,
+      "combinedStandardError": 0.0014127538321005773,
+      "threshold": 0.008476522992603465,
+      "varianceRatio": 1.0000054682658306
+    },
+    {
+      "material": "rough-porcelain-grazing-0.2",
+      "meanDifference": -0.00007003545761108398,
+      "combinedStandardError": 0.001446325942675397,
+      "threshold": 0.008677955656052382,
+      "varianceRatio": 0.6883319080528957
+    }
+  ],
+  "passed": true,
+  "device": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)"
+}

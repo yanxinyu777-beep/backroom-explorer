@@ -1,0 +1,59 @@
+{
+  "passed": true,
+  "verifiedSourcePhotos": [
+    {
+      "level": "level-37",
+      "sha": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+      "bytes": 493369
+    },
+    {
+      "level": "level-37",
+      "sha": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+      "bytes": 508351
+    },
+    {
+      "level": "level-37",
+      "sha": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+      "bytes": 366041
+    },
+    {
+      "level": "level-37",
+      "sha": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+      "bytes": 375251
+    },
+    {
+      "level": "level-c-1870",
+      "sha": "3c85ba8c29f568b500167692ed5a9daa4fb57033522e272adfc6015957c2d4a4",
+      "bytes": 185559
+    },
+    {
+      "level": "level-c-1870",
+      "sha": "d5364453dfb850379bfdccc324f3cf6ef86f33a1d2aaab9ad1f4d095411aa487",
+      "bytes": 106775
+    },
+    {
+      "level": "level-c-1870",
+      "sha": "ca15bfa60615c0b868fb726959f6a7389bcd80745a29891f8092a7ef8dcf0895",
+      "bytes": 157584
+    }
+  ],
+  "unpublishedOriginals": [
+    {
+      "level": "level-c-1888",
+      "n": 3,
+      "status": 404
+    },
+    {
+      "level": "level-414",
+      "n": 2,
+      "status": 404
+    },
+    {
+      "level": "level-414",
+      "n": 4,
+      "status": 404
+    }
+  ],
+  "modelRequests": 0,
+  "scope": "localhost native asset transport, not turn approval"
+}

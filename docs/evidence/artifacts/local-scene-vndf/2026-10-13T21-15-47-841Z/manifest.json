@@ -1,0 +1,372 @@
+{
+  "version": "same-native-raw-radiance-ndf-vndf-replicas-v1",
+  "createdAt": "2026-10-13T21:15:47.844Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "source": {
+    "key": "level-c-770",
+    "canon": "wikidot-cn",
+    "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+    "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+    "entryIndices": [
+      9,
+      11
+    ],
+    "phase": "before-bathing",
+    "facts": [
+      "封闭约11平方米卫生间",
+      "光滑洁白的墙面瓷砖",
+      "瓷砖的稀薄水雾与凝结水珠",
+      "温和白光",
+      "洗手台和下方柜子",
+      "浴缸",
+      "无标签白色包装的洗护用品"
+    ]
+  },
+  "worldHash": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade",
+  "renderCode": {
+    "renderer.js": "5246072121f8c32f24e1ec032dc3511ea3426651f03e65161a4c4b7698e11f00",
+    "world.json": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade"
+  },
+  "camera": {
+    "id": "03-basin",
+    "label": "同场景洗手台近景",
+    "position": [
+      0.94,
+      1.61,
+      0
+    ],
+    "target": [
+      0.73,
+      0.88,
+      -1.1
+    ],
+    "fov": 49
+  },
+  "samplesPerPixel": 512,
+  "sequenceSeeds": [
+    17,
+    127
+  ],
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "externalRequests": 0,
+  "generatedModelRequests": 0,
+  "paidRequests": 0,
+  "saveWrites": 0,
+  "comparisonSpace": "raw linear radiance before native denoising/exposure/tone-map",
+  "limitation": "Finite Monte Carlo A/B cannot certify exact absence of bias or photorealism. Means are checked against measured sampling uncertainty; no material/light/geometry/camera change, no brightness clipping.",
+  "images": [
+    {
+      "file": "03-basin-ndf-seed17.png",
+      "normalSampling": "ndf",
+      "seed": 17,
+      "elapsedMs": 49299,
+      "transport": {
+        "version": "matched-emitter-vndf-mixture-brdf-mis-v3",
+        "emitter": {
+          "object": "light-bezel",
+          "centre": [
+            0,
+            2.693,
+            -0.1
+          ],
+          "halfSize": [
+            0.54,
+            0.45
+          ],
+          "lowerFace": true
+        },
+        "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+        "normalSampling": "ndf",
+        "materialParameterVersion": "linear-chromium-f0-source-patterns-v3",
+        "chromeF0": [
+          0.55,
+          0.556,
+          0.554
+        ],
+        "accelerator": "bvh",
+        "bvh": {
+          "objects": 83,
+          "nodes": 63,
+          "maxDepth": 5
+        },
+        "emissionAndNextEventSamplingShareSurface": true,
+        "geometryAndCamerasUnchanged": true,
+        "completeMixtureBRDFAndPDF": true,
+        "multipleImportanceSampling": true,
+        "radianceClipping": false
+      },
+      "device": {
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+        "maxFragmentUniformVectors": 1024
+      },
+      "sha256": "01a09917041ce1d58e8aa53a1f9ca08f9a9463b0c0174ab62f18071a1f7baea9",
+      "bytes": 1466896,
+      "width": 1024,
+      "height": 1024,
+      "nativeCameraRender": true
+    },
+    {
+      "file": "03-basin-ndf-seed127.png",
+      "normalSampling": "ndf",
+      "seed": 127,
+      "elapsedMs": 46861,
+      "transport": {
+        "version": "matched-emitter-vndf-mixture-brdf-mis-v3",
+        "emitter": {
+          "object": "light-bezel",
+          "centre": [
+            0,
+            2.693,
+            -0.1
+          ],
+          "halfSize": [
+            0.54,
+            0.45
+          ],
+          "lowerFace": true
+        },
+        "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+        "normalSampling": "ndf",
+        "materialParameterVersion": "linear-chromium-f0-source-patterns-v3",
+        "chromeF0": [
+          0.55,
+          0.556,
+          0.554
+        ],
+        "accelerator": "bvh",
+        "bvh": {
+          "objects": 83,
+          "nodes": 63,
+          "maxDepth": 5
+        },
+        "emissionAndNextEventSamplingShareSurface": true,
+        "geometryAndCamerasUnchanged": true,
+        "completeMixtureBRDFAndPDF": true,
+        "multipleImportanceSampling": true,
+        "radianceClipping": false
+      },
+      "device": {
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+        "maxFragmentUniformVectors": 1024
+      },
+      "sha256": "a41489d54e68818f70e82549fa1c5f6505ff8d992b7de3f124d7d9affe803b57",
+      "bytes": 1466751,
+      "width": 1024,
+      "height": 1024,
+      "nativeCameraRender": true
+    },
+    {
+      "file": "03-basin-vndf-seed17.png",
+      "normalSampling": "vndf",
+      "seed": 17,
+      "elapsedMs": 44585,
+      "transport": {
+        "version": "matched-emitter-vndf-mixture-brdf-mis-v3",
+        "emitter": {
+          "object": "light-bezel",
+          "centre": [
+            0,
+            2.693,
+            -0.1
+          ],
+          "halfSize": [
+            0.54,
+            0.45
+          ],
+          "lowerFace": true
+        },
+        "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+        "normalSampling": "vndf",
+        "materialParameterVersion": "linear-chromium-f0-source-patterns-v3",
+        "chromeF0": [
+          0.55,
+          0.556,
+          0.554
+        ],
+        "accelerator": "bvh",
+        "bvh": {
+          "objects": 83,
+          "nodes": 63,
+          "maxDepth": 5
+        },
+        "emissionAndNextEventSamplingShareSurface": true,
+        "geometryAndCamerasUnchanged": true,
+        "completeMixtureBRDFAndPDF": true,
+        "multipleImportanceSampling": true,
+        "radianceClipping": false
+      },
+      "device": {
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+        "maxFragmentUniformVectors": 1024
+      },
+      "sha256": "37e13ae2498234c8c3c7e9b8adcb987cd23aa86806f697bafb73de3537fa5754",
+      "bytes": 1467946,
+      "width": 1024,
+      "height": 1024,
+      "nativeCameraRender": true
+    },
+    {
+      "file": "03-basin-vndf-seed127.png",
+      "normalSampling": "vndf",
+      "seed": 127,
+      "elapsedMs": 38723,
+      "transport": {
+        "version": "matched-emitter-vndf-mixture-brdf-mis-v3",
+        "emitter": {
+          "object": "light-bezel",
+          "centre": [
+            0,
+            2.693,
+            -0.1
+          ],
+          "halfSize": [
+            0.54,
+            0.45
+          ],
+          "lowerFace": true
+        },
+        "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+        "normalSampling": "vndf",
+        "materialParameterVersion": "linear-chromium-f0-source-patterns-v3",
+        "chromeF0": [
+          0.55,
+          0.556,
+          0.554
+        ],
+        "accelerator": "bvh",
+        "bvh": {
+          "objects": 83,
+          "nodes": 63,
+          "maxDepth": 5
+        },
+        "emissionAndNextEventSamplingShareSurface": true,
+        "geometryAndCamerasUnchanged": true,
+        "completeMixtureBRDFAndPDF": true,
+        "multipleImportanceSampling": true,
+        "radianceClipping": false
+      },
+      "device": {
+        "vendor": "Google Inc. (Intel)",
+        "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+        "maxFragmentUniformVectors": 1024
+      },
+      "sha256": "bc6c60040814a6e8f05db2efea9ca5758fe96b411cd14858ac75b6ca56fb0f99",
+      "bytes": 1467222,
+      "width": 1024,
+      "height": 1024,
+      "nativeCameraRender": true
+    }
+  ],
+  "regions": [
+    {
+      "name": "whole",
+      "bounds": [
+        0,
+        0,
+        1024,
+        1024
+      ],
+      "nativePixels": 1048576,
+      "ndfMean": 0.49297961349729424,
+      "vndfMean": 0.49296934099871836,
+      "meanDifference": -0.00001027249857588064,
+      "independentCombinedStandardError": 0.000018797555933073844,
+      "meanZ": -0.5464805431330797,
+      "ndfVariance": 0.0003706912257100749,
+      "vndfVariance": 0.00037033346789511385,
+      "varianceRatio": 0.9990348899835011,
+      "ndfNoiseRms": 0.019253343234619667,
+      "vndfNoiseRms": 0.01924405019467352
+    },
+    {
+      "name": "wall",
+      "bounds": [
+        32,
+        32,
+        260,
+        230
+      ],
+      "nativePixels": 45144,
+      "ndfMean": 0.5738958409717109,
+      "vndfMean": 0.5739041358213776,
+      "meanDifference": 0.00000829484966669014,
+      "independentCombinedStandardError": 0.00009043924550731275,
+      "meanZ": 0.09171736915938151,
+      "ndfVariance": 0.00036812713245653017,
+      "vndfVariance": 0.0003703616351101934,
+      "varianceRatio": 1.006069921113264,
+      "ndfNoiseRms": 0.019186639425822598,
+      "vndfNoiseRms": 0.019244782022932696
+    },
+    {
+      "name": "porcelain-basin",
+      "bounds": [
+        340,
+        400,
+        690,
+        580
+      ],
+      "nativePixels": 63000,
+      "ndfMean": 0.6884751803116232,
+      "vndfMean": 0.688468137767219,
+      "meanDifference": -0.0000070425444042010454,
+      "independentCombinedStandardError": 0.00008944243033046328,
+      "meanZ": -0.0787382943216204,
+      "ndfVariance": 0.0005035556083043625,
+      "vndfVariance": 0.0005044378829665294,
+      "varianceRatio": 1.001752089834006,
+      "ndfNoiseRms": 0.022440044748270056,
+      "vndfNoiseRms": 0.02245969463208548
+    },
+    {
+      "name": "chrome-tap",
+      "bounds": [
+        505,
+        108,
+        622,
+        345
+      ],
+      "nativePixels": 27729,
+      "ndfMean": 0.4375789939900082,
+      "vndfMean": 0.4375130674000577,
+      "meanDifference": -0.0000659265899505268,
+      "independentCombinedStandardError": 0.00011763831510233854,
+      "meanZ": -0.5604176657339446,
+      "ndfVariance": 0.00038410158478273214,
+      "vndfVariance": 0.00038336909824020145,
+      "varianceRatio": 0.998092987450325,
+      "ndfNoiseRms": 0.019598509759232514,
+      "vndfNoiseRms": 0.019579813539464606
+    },
+    {
+      "name": "cabinet",
+      "bounds": [
+        70,
+        775,
+        500,
+        940
+      ],
+      "nativePixels": 70950,
+      "ndfMean": 0.4629432774190798,
+      "vndfMean": 0.46292304369598636,
+      "meanDifference": -0.000020233723093454614,
+      "independentCombinedStandardError": 0.00006945581166593331,
+      "meanZ": -0.291317927299939,
+      "ndfVariance": 0.000339877607146056,
+      "vndfVariance": 0.00034466356980917737,
+      "varianceRatio": 1.0140814297926508,
+      "ndfNoiseRms": 0.018435769773623666,
+      "vndfNoiseRms": 0.018565117015768507
+    }
+  ],
+  "errors": [],
+  "samplingMeansCompatible": true,
+  "independentlyQualityAccepted": false
+}

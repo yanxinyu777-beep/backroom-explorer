@@ -1,0 +1,16 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>离线摄影样板 · 非游戏</title>
+<style>html,body{margin:0;background:#111}canvas{display:block;width:1024px;height:1024px}</style>
+<canvas id="frame" width="1024" height="1024"></canvas>
+<script type="module">
+import { createRenderer } from './renderer.js';
+// The runner serves one frozen world snapshot. Changing text/scene inputs
+// changes its identity; the browser never creates a per-level fallback.
+const world = await fetch('./world.json').then(response => {
+  if (!response.ok) throw new Error('immutable world snapshot unavailable');
+  return response.json();
+});
+window.sample = await createRenderer(document.getElementById('frame'), world);
+window.sampleReady = true;
+</script>

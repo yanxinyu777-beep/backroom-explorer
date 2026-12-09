@@ -1,0 +1,5222 @@
+{
+  "slug": "level-c-1244",
+  "actionText": "观察刚刚切入后的周围环境",
+  "recordedAt": "2026-11-27T07:23:29.508Z",
+  "passed": false,
+  "rejectedNarrative": "刚从那片切换的混沌里脱身，我下意识屏住呼吸，站在街边原地，把眼前这方天地仔仔细细打量了一遍。\n\n切进来之前，现实里我连着熬了一周的项目，下班挤进地铁站时，包里还塞着皱巴巴的排期表，满脑子都是截止日期，想着哪怕能找个安静地方缓一缓都好。这突兀的落脚，反倒把原先压在胸口的烦躁硬生生岔开了，我下意识站定，注意力彻底被眼前的街道拽了去。\n\n这是一条热闹得有些过头的街道，一眼看不到头，两旁挨挨挤挤排满了摊位与低矮的房屋，人流顺着窄窄的路沿来回走动，嘈杂的声响一层叠着一层，把周遭衬得格外鲜活。\n\n铺面与摊位的招牌颜色十分打眼，放眼望去，粉红和黄色的占了大多数，只零星混着灰白、红色的标牌。先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮店面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。\n\n兜兜转转的食客脚步轻快，大多围着售卖吃食的摊位，偶尔有人端着刚做好的食物，站在摊边慢慢吃，整条街都浸在忙碌的气息里，先前悬着的紧绷感也跟着松了半分。\n\n零星几家招牌偏冷调的店铺模样不同，里面规整摆放着日用物件，还专门标出了杏仁水的售卖字样，只是密度远不如卖吃食的摊位高。想到在这类地方，备好基础用品与足量杏仁水向来是稳妥选择，我忍不住多看了那几家店两眼，心里盘算着，若是后面需要补给，可以折回来先做足准备，不必临时乱撞。\n\n街边的摊主大多低着头忙活，只安安静静守着自家的摊位，没有额外的喧哗与拉扯，整条街热闹却不杂乱。我就这么站在原地，视线顺着街道延伸了一小段，最终停在眼前一处摊位上，铁盘上的肉串烤得微微发焦，正滋滋冒着细白的油泡，甜咸的香气顺着风，直直飘到了我的鼻尖前。",
+  "quality": {
+    "valid": false,
+    "errors": [
+      {
+        "code": "source_semantic_review_issue",
+        "severity": "high",
+        "category": "source-review",
+        "message": "原文仅说明大部分摊位销售烧烤、卷饼等前厅夜市常见食品，店铺主要销售面条、馄饨，并未声明该层级所有或绝大多数粉红、黄色招牌摊位与小店都售卖吃食；正文将局部列举扩大为绝大多数，与来源不符。",
+        "excerpt": "先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮店面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。",
+        "start": 291,
+        "end": 400,
+        "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+        "originalSha256": "83a0718daea7b08f91b7690b0d9e55739d2fef49d12fa7f440208cc4242ddfbf",
+        "paragraphSha256": "3c0068f3ddf070539de14bde58f599178cf209a76bfcca244ef359159fafe987",
+        "sourceIds": []
+      },
+      {
+        "code": "source_semantic_review_issue",
+        "severity": "high",
+        "category": "source-review",
+        "message": "原文将售卖日常用品与杏仁水的店铺描述为“极少量”，正文称其“密度远不如卖吃食的摊位高”，以密度比较替代极少量这一数量定性，缺乏原文依据。",
+        "excerpt": "零星几家招牌偏冷调的店铺模样不同，里面规整摆放着日用物件，还专门标出了杏仁水的售卖字样，只是密度远不如卖吃食的摊位高。",
+        "start": 478,
+        "end": 537,
+        "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+        "originalSha256": "2a41cc3622c0337fce35fa649e970ae27d41083dc0a25262af03e8585267ad60",
+        "paragraphSha256": "a404f716b9744556194688b54712e307206efa17c15cfd0eb8b83ac9b33f553a",
+        "sourceIds": []
+      }
+    ],
+    "warnings": [
+      {
+        "code": "narrative_below_target",
+        "message": "narrative 有 664 字，已过硬下限但低于目标 1000 字",
+        "severity": "medium",
+        "category": "editorial"
+      },
+      {
+        "code": "literary_image_missing",
+        "message": "未检测到显式比喻；准确的直写同样可以成立，不为通过检查强加比喻",
+        "severity": "low"
+      },
+      {
+        "code": "lexical_repetition",
+        "severity": "low",
+        "category": "editorial",
+        "message": "对象名称出现较多，检查是否重复解释；单凭名词次数不能判定动作或内容复读。",
+        "details": [
+          {
+            "phrase": "摊位",
+            "count": 8,
+            "paragraphCount": 5,
+            "repeatedContexts": 0
+          }
+        ]
+      },
+      {
+        "code": "opening_report_hook",
+        "message": "检查开篇是否只是行动概括；首段长短或个别观察动词本身不能判定小说质量。",
+        "severity": "low",
+        "category": "editorial",
+        "details": [
+          "刚从那片切换的混沌里脱身，我下意识屏住呼吸，站在街边原地，把眼前这方天地仔仔细细打量了一遍。"
+        ]
+      }
+    ],
+    "score": 59
+  },
+  "revisions": [
+    {
+      "attempt": 1,
+      "stage": "draft",
+      "accepted": true,
+      "creativeCallsUsed": 1,
+      "metrics": {
+        "digest": "7b8cdc59b41858f0a11805074c6ceff18e33fa10676cbf7f44667dc7d029a503",
+        "han": 692,
+        "defects": {
+          "unsupported_scene_assertion": 5,
+          "unchosen_posture_action": 1
+        },
+        "editorial": {
+          "lexical_repetition": 1
+        },
+        "passed": false
+      }
+    },
+    {
+      "attempt": "source-semantic-review",
+      "stage": "progress-repair-final-source-review",
+      "accepted": false,
+      "version": "local-repair-before-full-review-v4-source-recomposition",
+      "sourceReviewVersion": "source-action-state-sentence-review-v17-explicit-live-memory",
+      "status": "insufficient_repair_and_review_budget",
+      "publicationReady": false,
+      "reviewCompleted": false,
+      "draftCount": 3,
+      "maxDrafts": 4,
+      "reviewCalls": 1,
+      "sourceReviewCalls": 1,
+      "progressReviewCalls": 0,
+      "repairCalls": 2,
+      "protocolCorrectionCalls": 0,
+      "workingBaseUses": 0,
+      "progressSharesFullReviewResponse": true,
+      "attempts": [
+        {
+          "stage": "local_revision_decision",
+          "draftAttempt": 2,
+          "accepted": false,
+          "reason": "unpublished_progress_input_only",
+          "improved": [
+            "unsupported_scene_assertion",
+            "unchosen_posture_action"
+          ],
+          "regressed": [],
+          "protectedEvidenceRetained": false,
+          "workingInputSelected": true,
+          "recomposing": false,
+          "before": {
+            "digest": "7b8cdc59b41858f0a11805074c6ceff18e33fa10676cbf7f44667dc7d029a503",
+            "han": 692,
+            "defects": {
+              "unsupported_scene_assertion": 5,
+              "unchosen_posture_action": 1
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "candidate": {
+            "digest": "c66242a871cba0d7611312535ab60b7c1d8bbea698f57007f7c7b0e018d3da99",
+            "han": 664,
+            "defects": {
+              "unsupported_scene_assertion": 1
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "localCheckOnly": true,
+          "grantsQualityApproval": false
+        },
+        {
+          "stage": "local_revision_decision",
+          "draftAttempt": 3,
+          "accepted": true,
+          "reason": "quality_passed",
+          "improved": [
+            "unsupported_scene_assertion"
+          ],
+          "regressed": [],
+          "protectedEvidenceRetained": true,
+          "workingInputSelected": false,
+          "recomposing": false,
+          "before": {
+            "digest": "c66242a871cba0d7611312535ab60b7c1d8bbea698f57007f7c7b0e018d3da99",
+            "han": 664,
+            "defects": {
+              "unsupported_scene_assertion": 1
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "candidate": {
+            "digest": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+            "han": 664,
+            "defects": {},
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": true
+          },
+          "localCheckOnly": true,
+          "grantsQualityApproval": false
+        },
+        {
+          "stage": "source_semantic_review",
+          "reviewStage": "draft_final",
+          "draftAttempt": 1,
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "317dee20eb8ec32c3b393dc5daa66e6cfa853312e0e0e6aa55606f56cdccbc93",
+              "sourceSha256": "c8e862ce51cd0a27ccda4b3a4e041018941f6e7e1036a46dca3ed6bf477793d6",
+              "actionSha256": "3695d608aefb24e0e1875b8dd8d9aa2e5162fb683c0442c76c4bd6e9188f39a2",
+              "stateSha256": "5c9254d22f8a968398fa170ea201e659daaedfee902a676a75ccb56e0039a04c"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 38,
+              "submittedSourceUnits": 38,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+            "packetSha256": "65fc886db4ca6e7528173542f491a528a7f6290fe71c11231f47163d0f96db65",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": {
+              "choice": "new",
+              "candidateSha256": "61238e381a7736043c340ada1c04e2bbc11296e032d21465bd1a90df2b62f582",
+              "knownSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [
+              {
+                "id": "T6",
+                "original": "先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮店面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。",
+                "start": 291,
+                "end": 400,
+                "originalSha256": "83a0718daea7b08f91b7690b0d9e55739d2fef49d12fa7f440208cc4242ddfbf",
+                "paragraph": 4,
+                "paragraphSha256": "3c0068f3ddf070539de14bde58f599178cf209a76bfcca244ef359159fafe987",
+                "paragraphStart": 245,
+                "paragraphEnd": 400,
+                "kind": "fact",
+                "sentence": "T6",
+                "related": null,
+                "reason": "原文仅说明大部分摊位销售烧烤、卷饼等前厅夜市常见食品，店铺主要销售面条、馄饨，并未声明该层级所有或绝大多数粉红、黄色招牌摊位与小店都售卖吃食；正文将局部列举扩大为绝大多数，与来源不符。",
+                "fragments": [],
+                "sourceIds": [],
+                "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+                "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+                "sourceReferenceMode": "no-provided-support-alleged",
+                "findingKey": "fact:T6"
+              },
+              {
+                "id": "T8",
+                "original": "零星几家招牌偏冷调的店铺模样不同，里面规整摆放着日用物件，还专门标出了杏仁水的售卖字样，只是密度远不如卖吃食的摊位高。",
+                "start": 478,
+                "end": 537,
+                "originalSha256": "2a41cc3622c0337fce35fa649e970ae27d41083dc0a25262af03e8585267ad60",
+                "paragraph": 6,
+                "paragraphSha256": "a404f716b9744556194688b54712e307206efa17c15cfd0eb8b83ac9b33f553a",
+                "paragraphStart": 478,
+                "paragraphEnd": 612,
+                "kind": "fact",
+                "sentence": "T8",
+                "related": null,
+                "reason": "原文将售卖日常用品与杏仁水的店铺描述为“极少量”，正文称其“密度远不如卖吃食的摊位高”，以密度比较替代极少量这一数量定性，缺乏原文依据。",
+                "fragments": [
+                  "密度远不如卖吃食的摊位高"
+                ],
+                "sourceIds": [],
+                "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+                "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+                "sourceReferenceMode": "no-provided-support-alleged",
+                "findingKey": "fact:T8"
+              }
+            ],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "be3ebf33ce017464249f168ab5c04c0263e4f03a64ec7e7f86d8beb3d516a36c"
+          },
+          "promptCharacters": 6235
+        },
+        {
+          "stage": "reviewed_revision_decision",
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false,
+          "metrics": {
+            "digest": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+            "han": 664,
+            "defects": {
+              "review_fact": 2
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "consecutiveNoImprovement": 0,
+          "retainedBestNarrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+          "workingBase": {
+            "eligible": false,
+            "reason": "initial_or_changed_context"
+          }
+        }
+      ],
+      "drafts": [
+        {
+          "draft": 1,
+          "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "317dee20eb8ec32c3b393dc5daa66e6cfa853312e0e0e6aa55606f56cdccbc93",
+              "sourceSha256": "c8e862ce51cd0a27ccda4b3a4e041018941f6e7e1036a46dca3ed6bf477793d6",
+              "actionSha256": "3695d608aefb24e0e1875b8dd8d9aa2e5162fb683c0442c76c4bd6e9188f39a2",
+              "stateSha256": "5c9254d22f8a968398fa170ea201e659daaedfee902a676a75ccb56e0039a04c"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 38,
+              "submittedSourceUnits": 38,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+            "packetSha256": "65fc886db4ca6e7528173542f491a528a7f6290fe71c11231f47163d0f96db65",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": {
+              "choice": "new",
+              "candidateSha256": "61238e381a7736043c340ada1c04e2bbc11296e032d21465bd1a90df2b62f582",
+              "knownSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+            },
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [
+              {
+                "id": "T6",
+                "original": "先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮店面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。",
+                "start": 291,
+                "end": 400,
+                "originalSha256": "83a0718daea7b08f91b7690b0d9e55739d2fef49d12fa7f440208cc4242ddfbf",
+                "paragraph": 4,
+                "paragraphSha256": "3c0068f3ddf070539de14bde58f599178cf209a76bfcca244ef359159fafe987",
+                "paragraphStart": 245,
+                "paragraphEnd": 400,
+                "kind": "fact",
+                "sentence": "T6",
+                "related": null,
+                "reason": "原文仅说明大部分摊位销售烧烤、卷饼等前厅夜市常见食品，店铺主要销售面条、馄饨，并未声明该层级所有或绝大多数粉红、黄色招牌摊位与小店都售卖吃食；正文将局部列举扩大为绝大多数，与来源不符。",
+                "fragments": [],
+                "sourceIds": [],
+                "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+                "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+                "sourceReferenceMode": "no-provided-support-alleged",
+                "findingKey": "fact:T6"
+              },
+              {
+                "id": "T8",
+                "original": "零星几家招牌偏冷调的店铺模样不同，里面规整摆放着日用物件，还专门标出了杏仁水的售卖字样，只是密度远不如卖吃食的摊位高。",
+                "start": 478,
+                "end": 537,
+                "originalSha256": "2a41cc3622c0337fce35fa649e970ae27d41083dc0a25262af03e8585267ad60",
+                "paragraph": 6,
+                "paragraphSha256": "a404f716b9744556194688b54712e307206efa17c15cfd0eb8b83ac9b33f553a",
+                "paragraphStart": 478,
+                "paragraphEnd": 612,
+                "kind": "fact",
+                "sentence": "T8",
+                "related": null,
+                "reason": "原文将售卖日常用品与杏仁水的店铺描述为“极少量”，正文称其“密度远不如卖吃食的摊位高”，以密度比较替代极少量这一数量定性，缺乏原文依据。",
+                "fragments": [
+                  "密度远不如卖吃食的摊位高"
+                ],
+                "sourceIds": [],
+                "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+                "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+                "sourceReferenceMode": "no-provided-support-alleged",
+                "findingKey": "fact:T8"
+              }
+            ],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "be3ebf33ce017464249f168ab5c04c0263e4f03a64ec7e7f86d8beb3d516a36c"
+          },
+          "progressReceipt": {
+            "version": "narrative-progress-v7-compact-assertion-findings",
+            "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+            "packetSha256": "65fc886db4ca6e7528173542f491a528a7f6290fe71c11231f47163d0f96db65",
+            "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+            "reviewCompleted": true,
+            "protocolValid": true,
+            "status": "completed",
+            "issues": [],
+            "rejected": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "debf0fc29c2afc9a6490b20046b999e9fd39e27b61b7ef478cfcf9f1b2c2cad4"
+          },
+          "programPassed": true,
+          "unresolvedKnownIssues": [],
+          "metrics": {
+            "digest": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+            "han": 664,
+            "defects": {
+              "review_fact": 2
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "decision": {
+            "draft": 1,
+            "accepted": true,
+            "reason": "initial_draft",
+            "improved": [],
+            "regressed": [],
+            "measuredOnly": true,
+            "literaryAcceptance": false
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false
+        }
+      ],
+      "unresolvedKnownIssues": [],
+      "progressReview": {
+        "receipt": {
+          "version": "narrative-progress-v7-compact-assertion-findings",
+          "bindingSha256": "0bb2ab655b01bbd5ff412eb5e1fbee1c6863580e4d486089bd605f7b524c276d",
+          "packetSha256": "65fc886db4ca6e7528173542f491a528a7f6290fe71c11231f47163d0f96db65",
+          "narrativeSha256": "22e53a099409260139c5f3a44e1e779ff9ab142719afc8c4f682d957f62c163f",
+          "reviewCompleted": true,
+          "protocolValid": true,
+          "status": "completed",
+          "issues": [],
+          "rejected": [],
+          "protocolHolds": [],
+          "unboundFindings": [],
+          "literaryAcceptance": false,
+          "factualProof": false,
+          "receiptSha256": "debf0fc29c2afc9a6490b20046b999e9fd39e27b61b7ef478cfcf9f1b2c2cad4"
+        },
+        "postRepairStatus": "insufficient_repair_and_review_budget"
+      },
+      "literaryAcceptance": false,
+      "factualProof": false,
+      "finalReviewPipelineVersion": "draft-bound-four-drafts-v3-verified-working-base",
+      "localRepairCalls": 2,
+      "recompositionCalls": 0,
+      "localWorkingBaseUses": 1
+    }
+  ],
+  "inputFacts": {
+    "allowedFacts": [
+      "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+      "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+      "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+      "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+      "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+      "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+      "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+      "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+      "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+      "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+      "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+      "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。"
+    ],
+    "validationFacts": [
+      "生存难度：生存難度：",
+      "Level C-1244 里的美食。",
+      "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+      "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+      "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+      "层级内Wifi信号良好。",
+      "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+      "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+      "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+      "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+      "流浪者可以适当性的食用这些食品。",
+      "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+      "流浪者可偶尔地食用这些食品。",
+      "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+      "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+      "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+      "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+      "一个粉红色摊位内的火锅。",
+      "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+      "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+      "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+      "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+      "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+      "这两种颜色代指安全但可能不健康，价格适中。",
+      "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+      "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+      "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+      "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+      "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+      "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。"
+    ],
+    "validationSourceRecords": [
+      {
+        "section": [],
+        "text": "生存难度：生存難度：",
+        "entryIndex": 0,
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "0:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 10
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [],
+        "text": "等级等級 宜居",
+        "entryIndex": 1,
+        "sourceRef": {
+          "entryIndex": 1,
+          "text": "等级等級 宜居",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "{$one}",
+        "entryIndex": 2,
+        "sourceRef": {
+          "entryIndex": 2,
+          "text": "{$one}",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "{$two}",
+        "entryIndex": 3,
+        "sourceRef": {
+          "entryIndex": 3,
+          "text": "{$two}",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "极少量食品危害",
+        "entryIndex": 4,
+        "sourceRef": {
+          "entryIndex": 4,
+          "text": "极少量食品危害",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "Level C-1244是后室C层群的第1244层。",
+        "entryIndex": 5,
+        "sourceRef": {
+          "entryIndex": 5,
+          "text": "Level C-1244是后室C层群的第1244层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "5:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 26
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [],
+        "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+        "entryIndex": 6,
+        "sourceRef": {
+          "entryIndex": 6,
+          "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "6:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 18
+          },
+          {
+            "unitId": "6:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 18,
+            "charEnd": 44
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+        "entryIndex": 7,
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "7:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 43
+          },
+          {
+            "unitId": "7:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 43,
+            "charEnd": 73
+          },
+          {
+            "unitId": "7:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 73,
+            "charEnd": 85
+          },
+          {
+            "unitId": "7:0:3",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 85,
+            "charEnd": 148
+          },
+          {
+            "unitId": "7:0:4",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 148,
+            "charEnd": 174
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+        "entryIndex": 8,
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "8:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 97,
+            "charEnd": 149
+          },
+          {
+            "unitId": "8:0:0",
+            "role": "behavior-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 0,
+            "charEnd": 97
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+        "entryIndex": 9,
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "9:0:0",
+            "role": "behavior-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 0,
+            "charEnd": 44
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "颜色",
+        "entryIndex": 10,
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "颜色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "食品性质",
+        "entryIndex": 11,
+        "sourceRef": {
+          "entryIndex": 11,
+          "text": "食品性质",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "绿色",
+        "entryIndex": 12,
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "绿色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+        "entryIndex": 13,
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "13:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 78
+          },
+          {
+            "unitId": "13:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 78,
+            "charEnd": 106
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "粉红色和黄色",
+        "entryIndex": 14,
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "粉红色和黄色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+        "entryIndex": 15,
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "15:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 49
+          },
+          {
+            "unitId": "15:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 70,
+            "charEnd": 86
+          },
+          {
+            "unitId": "15:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 49,
+            "charEnd": 70
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "红色",
+        "entryIndex": 16,
+        "sourceRef": {
+          "entryIndex": 16,
+          "text": "红色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+        "entryIndex": 17,
+        "sourceRef": {
+          "entryIndex": 17,
+          "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "17:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 56
+          },
+          {
+            "unitId": "17:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 56,
+            "charEnd": 70
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "黑色",
+        "entryIndex": 18,
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "黑色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+        "entryIndex": 19,
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "19:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 48
+          },
+          {
+            "unitId": "19:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 48,
+            "charEnd": 88
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "灰白色",
+        "entryIndex": 20,
+        "sourceRef": {
+          "entryIndex": 20,
+          "text": "灰白色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+        "entryIndex": 21,
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "21:0:0",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 0,
+            "charEnd": 72
+          },
+          {
+            "unitId": "21:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 72,
+            "charEnd": 96
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "蓝色",
+        "entryIndex": 22,
+        "sourceRef": {
+          "entryIndex": 22,
+          "text": "蓝色",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "entryIndex": 23,
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "23:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 34
+          },
+          {
+            "unitId": "23:0:1",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 34,
+            "charEnd": 73
+          },
+          {
+            "unitId": "23:0:2",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 73,
+            "charEnd": 108
+          },
+          {
+            "unitId": "23:0:3",
+            "role": "conditional-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 108,
+            "charEnd": 137,
+            "conditions": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。"
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "一个粉红色摊位内的火锅。",
+        "entryIndex": 24,
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "一个粉红色摊位内的火锅。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "24:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 12
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "店铺和摊位"
+        ],
+        "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+        "entryIndex": 25,
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "25:0:0",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 0,
+            "charEnd": 75
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "人流效应"
+        ],
+        "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+        "entryIndex": 26,
+        "sourceRef": {
+          "entryIndex": 26,
+          "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "人流效应"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "26:0:0",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 0,
+            "charEnd": 23
+          },
+          {
+            "unitId": "26:0:1",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 23,
+            "charEnd": 84
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "人流效应"
+        ],
+        "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+        "entryIndex": 27,
+        "sourceRef": {
+          "entryIndex": 27,
+          "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "人流效应"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "27:0:0",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 0,
+            "charEnd": 37
+          },
+          {
+            "unitId": "27:0:1",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 37,
+            "charEnd": 154
+          },
+          {
+            "unitId": "27:0:2",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 154,
+            "charEnd": 188
+          },
+          {
+            "unitId": "27:0:3",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 188,
+            "charEnd": 213
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述",
+          "人流效应"
+        ],
+        "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+        "entryIndex": 28,
+        "sourceRef": {
+          "entryIndex": 28,
+          "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "人流效应"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "28:0:0",
+            "role": "unreached-region",
+            "disposition": "other-place-not-current",
+            "charStart": 0,
+            "charEnd": 46
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "关于实体"
+        ],
+        "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+        "entryIndex": 29,
+        "sourceRef": {
+          "entryIndex": 29,
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "关于实体"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "29:0:0",
+            "role": "observation",
+            "disposition": "current-observation",
+            "charStart": 0,
+            "charEnd": 61
+          },
+          {
+            "unitId": "29:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 61,
+            "charEnd": 95
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G夜市基地"
+        ],
+        "text": "人数为50人左右。",
+        "entryIndex": 30,
+        "sourceRef": {
+          "entryIndex": 30,
+          "text": "人数为50人左右。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G夜市基地"
+        ],
+        "text": "接纳切入此层级的流浪者，为他们提供服务。",
+        "entryIndex": 31,
+        "sourceRef": {
+          "entryIndex": 31,
+          "text": "接纳切入此层级的流浪者，为他们提供服务。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G夜市基地"
+        ],
+        "text": "将街道周围的房子作为住处。",
+        "entryIndex": 32,
+        "sourceRef": {
+          "entryIndex": 32,
+          "text": "将街道周围的房子作为住处。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "M.E.G夜市基地"
+        ],
+        "text": "寻找标牌背景色为蓝色的商铺，并预测异常人流。",
+        "entryIndex": 33,
+        "sourceRef": {
+          "entryIndex": 33,
+          "text": "寻找标牌背景色为蓝色的商铺，并预测异常人流。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "后室厨师联盟"
+        ],
+        "text": "人数约为10人。",
+        "entryIndex": 34,
+        "sourceRef": {
+          "entryIndex": 34,
+          "text": "人数约为10人。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "后室厨师联盟"
+        ],
+        "text": "致力于寻找本层级最好吃的食物，定期举办寻找食物大赛。",
+        "entryIndex": 35,
+        "sourceRef": {
+          "entryIndex": 35,
+          "text": "致力于寻找本层级最好吃的食物，定期举办寻找食物大赛。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "基地、前哨与社区",
+          "后室厨师联盟"
+        ],
+        "text": "提供外卖服务。",
+        "entryIndex": 36,
+        "sourceRef": {
+          "entryIndex": 36,
+          "text": "提供外卖服务。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "Level C-1055夜间探索美食街时，若周围开始出现本层级的特征，则已进入该层级。",
+        "entryIndex": 37,
+        "sourceRef": {
+          "entryIndex": 37,
+          "text": "Level C-1055夜间探索美食街时，若周围开始出现本层级的特征，则已进入该层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "有时，Level C-1017砂蜃中旅游区内切出会来到这里。",
+        "entryIndex": 38,
+        "sourceRef": {
+          "entryIndex": 38,
+          "text": "有时，Level C-1017砂蜃中旅游区内切出会来到这里。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "有时，逃出Level C-1242会切入这里。",
+        "entryIndex": 39,
+        "sourceRef": {
+          "entryIndex": 39,
+          "text": "有时，逃出Level C-1242会切入这里。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "在Level C-1295地面上极小概率会出现一个汉堡，捡起它会来到这里。",
+        "entryIndex": 40,
+        "sourceRef": {
+          "entryIndex": 40,
+          "text": "在Level C-1295地面上极小概率会出现一个汉堡，捡起它会来到这里。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "在Level 375的田地上散落着薯条，对准薯条切入会进入该层级。",
+        "entryIndex": 41,
+        "sourceRef": {
+          "entryIndex": 41,
+          "text": "在Level 375的田地上散落着薯条，对准薯条切入会进入该层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "目前发现的标牌背景色为蓝色的商铺通向Level C-1270、Level C-1275、Level C-1276、Level C-1278。",
+        "entryIndex": 42,
+        "sourceRef": {
+          "entryIndex": 42,
+          "text": "目前发现的标牌背景色为蓝色的商铺通向Level C-1270、Level C-1275、Level C-1276、Level C-1278。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "进入名为“枫叶店”的店铺会使流浪者来到Level C-1246。",
+        "entryIndex": 43,
+        "sourceRef": {
+          "entryIndex": 43,
+          "text": "进入名为“枫叶店”的店铺会使流浪者来到Level C-1246。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "有时店铺会变为地铁站的入口，深入即可到达Level C-1228。",
+        "entryIndex": 44,
+        "sourceRef": {
+          "entryIndex": 44,
+          "text": "有时店铺会变为地铁站的入口，深入即可到达Level C-1228。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "在人流异常事件中被挤在街道中有概率切入Level C-632、Level C-29。",
+        "entryIndex": 45,
+        "sourceRef": {
+          "entryIndex": 45,
+          "text": "在人流异常事件中被挤在街道中有概率切入Level C-632、Level C-29。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "jiazjt123",
+        "entryIndex": 46,
+        "sourceRef": {
+          "entryIndex": 46,
+          "text": "jiazjt123",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "« Level C-1243 | Level C-1244 | Level C-1245 »",
+        "entryIndex": 47,
+        "sourceRef": {
+          "entryIndex": 47,
+          "text": "« Level C-1243 | Level C-1244 | Level C-1245 »",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      }
+    ],
+    "validationSourceView": {
+      "version": "source-turn-v7-narrated-visit-boundaries",
+      "sourceEntries": [
+        {
+          "section": [],
+          "text": "生存难度：生存難度：",
+          "entryIndex": 0,
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "0:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 10
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [],
+          "text": "等级等級 宜居",
+          "entryIndex": 1,
+          "sourceRef": {
+            "entryIndex": 1,
+            "text": "等级等級 宜居",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "{$one}",
+          "entryIndex": 2,
+          "sourceRef": {
+            "entryIndex": 2,
+            "text": "{$one}",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "{$two}",
+          "entryIndex": 3,
+          "sourceRef": {
+            "entryIndex": 3,
+            "text": "{$two}",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "极少量食品危害",
+          "entryIndex": 4,
+          "sourceRef": {
+            "entryIndex": 4,
+            "text": "极少量食品危害",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "Level C-1244是后室C层群的第1244层。",
+          "entryIndex": 5,
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-1244是后室C层群的第1244层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "5:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 26
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [],
+          "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "entryIndex": 6,
+          "sourceRef": {
+            "entryIndex": 6,
+            "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "6:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 18
+            },
+            {
+              "unitId": "6:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 18,
+              "charEnd": 44
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "entryIndex": 7,
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "7:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 43
+            },
+            {
+              "unitId": "7:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 43,
+              "charEnd": 73
+            },
+            {
+              "unitId": "7:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 73,
+              "charEnd": 85
+            },
+            {
+              "unitId": "7:0:3",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 85,
+              "charEnd": 148
+            },
+            {
+              "unitId": "7:0:4",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 148,
+              "charEnd": 174
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "entryIndex": 8,
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "8:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 97,
+              "charEnd": 149
+            },
+            {
+              "unitId": "8:0:0",
+              "role": "behavior-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 0,
+              "charEnd": 97
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "entryIndex": 9,
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "9:0:0",
+              "role": "behavior-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 0,
+              "charEnd": 44
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "颜色",
+          "entryIndex": 10,
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "颜色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "食品性质",
+          "entryIndex": 11,
+          "sourceRef": {
+            "entryIndex": 11,
+            "text": "食品性质",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "绿色",
+          "entryIndex": 12,
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "绿色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "entryIndex": 13,
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "13:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 78
+            },
+            {
+              "unitId": "13:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 78,
+              "charEnd": 106
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "粉红色和黄色",
+          "entryIndex": 14,
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "粉红色和黄色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "entryIndex": 15,
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "15:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 49
+            },
+            {
+              "unitId": "15:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 70,
+              "charEnd": 86
+            },
+            {
+              "unitId": "15:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 49,
+              "charEnd": 70
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "红色",
+          "entryIndex": 16,
+          "sourceRef": {
+            "entryIndex": 16,
+            "text": "红色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+          "entryIndex": 17,
+          "sourceRef": {
+            "entryIndex": 17,
+            "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "17:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 56
+            },
+            {
+              "unitId": "17:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 56,
+              "charEnd": 70
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "黑色",
+          "entryIndex": 18,
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "黑色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "entryIndex": 19,
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "19:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 48
+            },
+            {
+              "unitId": "19:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 48,
+              "charEnd": 88
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "灰白色",
+          "entryIndex": 20,
+          "sourceRef": {
+            "entryIndex": 20,
+            "text": "灰白色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "entryIndex": 21,
+          "sourceRef": {
+            "entryIndex": 21,
+            "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "21:0:0",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 0,
+              "charEnd": 72
+            },
+            {
+              "unitId": "21:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 72,
+              "charEnd": 96
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "蓝色",
+          "entryIndex": 22,
+          "sourceRef": {
+            "entryIndex": 22,
+            "text": "蓝色",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "entryIndex": 23,
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "23:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 34
+            },
+            {
+              "unitId": "23:0:1",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 34,
+              "charEnd": 73
+            },
+            {
+              "unitId": "23:0:2",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 73,
+              "charEnd": 108
+            },
+            {
+              "unitId": "23:0:3",
+              "role": "conditional-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 108,
+              "charEnd": 137,
+              "conditions": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。"
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "一个粉红色摊位内的火锅。",
+          "entryIndex": 24,
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "一个粉红色摊位内的火锅。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "24:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 12
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "entryIndex": 25,
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "25:0:0",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 0,
+              "charEnd": 75
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "人流效应"
+          ],
+          "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+          "entryIndex": 26,
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "26:0:0",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 0,
+              "charEnd": 23
+            },
+            {
+              "unitId": "26:0:1",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 23,
+              "charEnd": 84
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "人流效应"
+          ],
+          "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+          "entryIndex": 27,
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "27:0:0",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 0,
+              "charEnd": 37
+            },
+            {
+              "unitId": "27:0:1",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 37,
+              "charEnd": 154
+            },
+            {
+              "unitId": "27:0:2",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 154,
+              "charEnd": 188
+            },
+            {
+              "unitId": "27:0:3",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 188,
+              "charEnd": 213
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述",
+            "人流效应"
+          ],
+          "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+          "entryIndex": 28,
+          "sourceRef": {
+            "entryIndex": 28,
+            "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "28:0:0",
+              "role": "unreached-region",
+              "disposition": "other-place-not-current",
+              "charStart": 0,
+              "charEnd": 46
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "关于实体"
+          ],
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "entryIndex": 29,
+          "sourceRef": {
+            "entryIndex": 29,
+            "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "关于实体"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "29:0:0",
+              "role": "observation",
+              "disposition": "current-observation",
+              "charStart": 0,
+              "charEnd": 61
+            },
+            {
+              "unitId": "29:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 61,
+              "charEnd": 95
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ],
+          "text": "人数为50人左右。",
+          "entryIndex": 30,
+          "sourceRef": {
+            "entryIndex": 30,
+            "text": "人数为50人左右。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G夜市基地"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ],
+          "text": "接纳切入此层级的流浪者，为他们提供服务。",
+          "entryIndex": 31,
+          "sourceRef": {
+            "entryIndex": 31,
+            "text": "接纳切入此层级的流浪者，为他们提供服务。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G夜市基地"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ],
+          "text": "将街道周围的房子作为住处。",
+          "entryIndex": 32,
+          "sourceRef": {
+            "entryIndex": 32,
+            "text": "将街道周围的房子作为住处。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G夜市基地"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "M.E.G夜市基地"
+          ],
+          "text": "寻找标牌背景色为蓝色的商铺，并预测异常人流。",
+          "entryIndex": 33,
+          "sourceRef": {
+            "entryIndex": 33,
+            "text": "寻找标牌背景色为蓝色的商铺，并预测异常人流。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "M.E.G夜市基地"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ],
+          "text": "人数约为10人。",
+          "entryIndex": 34,
+          "sourceRef": {
+            "entryIndex": 34,
+            "text": "人数约为10人。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "后室厨师联盟"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ],
+          "text": "致力于寻找本层级最好吃的食物，定期举办寻找食物大赛。",
+          "entryIndex": 35,
+          "sourceRef": {
+            "entryIndex": 35,
+            "text": "致力于寻找本层级最好吃的食物，定期举办寻找食物大赛。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "后室厨师联盟"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "基地、前哨与社区",
+            "后室厨师联盟"
+          ],
+          "text": "提供外卖服务。",
+          "entryIndex": 36,
+          "sourceRef": {
+            "entryIndex": 36,
+            "text": "提供外卖服务。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "基地、前哨与社区",
+              "后室厨师联盟"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "Level C-1055夜间探索美食街时，若周围开始出现本层级的特征，则已进入该层级。",
+          "entryIndex": 37,
+          "sourceRef": {
+            "entryIndex": 37,
+            "text": "Level C-1055夜间探索美食街时，若周围开始出现本层级的特征，则已进入该层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "有时，Level C-1017砂蜃中旅游区内切出会来到这里。",
+          "entryIndex": 38,
+          "sourceRef": {
+            "entryIndex": 38,
+            "text": "有时，Level C-1017砂蜃中旅游区内切出会来到这里。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "有时，逃出Level C-1242会切入这里。",
+          "entryIndex": 39,
+          "sourceRef": {
+            "entryIndex": 39,
+            "text": "有时，逃出Level C-1242会切入这里。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "在Level C-1295地面上极小概率会出现一个汉堡，捡起它会来到这里。",
+          "entryIndex": 40,
+          "sourceRef": {
+            "entryIndex": 40,
+            "text": "在Level C-1295地面上极小概率会出现一个汉堡，捡起它会来到这里。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "在Level 375的田地上散落着薯条，对准薯条切入会进入该层级。",
+          "entryIndex": 41,
+          "sourceRef": {
+            "entryIndex": 41,
+            "text": "在Level 375的田地上散落着薯条，对准薯条切入会进入该层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "目前发现的标牌背景色为蓝色的商铺通向Level C-1270、Level C-1275、Level C-1276、Level C-1278。",
+          "entryIndex": 42,
+          "sourceRef": {
+            "entryIndex": 42,
+            "text": "目前发现的标牌背景色为蓝色的商铺通向Level C-1270、Level C-1275、Level C-1276、Level C-1278。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "进入名为“枫叶店”的店铺会使流浪者来到Level C-1246。",
+          "entryIndex": 43,
+          "sourceRef": {
+            "entryIndex": 43,
+            "text": "进入名为“枫叶店”的店铺会使流浪者来到Level C-1246。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "有时店铺会变为地铁站的入口，深入即可到达Level C-1228。",
+          "entryIndex": 44,
+          "sourceRef": {
+            "entryIndex": 44,
+            "text": "有时店铺会变为地铁站的入口，深入即可到达Level C-1228。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "在人流异常事件中被挤在街道中有概率切入Level C-632、Level C-29。",
+          "entryIndex": 45,
+          "sourceRef": {
+            "entryIndex": 45,
+            "text": "在人流异常事件中被挤在街道中有概率切入Level C-632、Level C-29。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "jiazjt123",
+          "entryIndex": 46,
+          "sourceRef": {
+            "entryIndex": 46,
+            "text": "jiazjt123",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "« Level C-1243 | Level C-1244 | Level C-1245 »",
+          "entryIndex": 47,
+          "sourceRef": {
+            "entryIndex": 47,
+            "text": "« Level C-1243 | Level C-1244 | Level C-1245 »",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        }
+      ],
+      "currentObservations": [
+        {
+          "id": "0:0:0",
+          "text": "生存难度：生存難度：",
+          "originalText": "生存难度：生存難度：",
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 10
+          },
+          "entryIndex": 0,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "5:0:0",
+          "text": "Level C-1244是后室C层群的第1244层。",
+          "originalText": "Level C-1244是后室C层群的第1244层。",
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-1244是后室C层群的第1244层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 26
+          },
+          "entryIndex": 5,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "6:0:0",
+          "text": "Level C-1244 里的美食。",
+          "originalText": "Level C-1244 里的美食。",
+          "sourceRef": {
+            "entryIndex": 6,
+            "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 18
+          },
+          "entryIndex": 6,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "6:0:1",
+          "text": "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "originalText": "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "sourceRef": {
+            "entryIndex": 6,
+            "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [],
+            "charStart": 18,
+            "charEnd": 44
+          },
+          "entryIndex": 6,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "7:0:0",
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+          "originalText": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 43
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "7:0:1",
+          "text": "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+          "originalText": "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ],
+            "charStart": 43,
+            "charEnd": 73
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "7:0:2",
+          "text": "层级内Wifi信号良好。",
+          "originalText": "层级内Wifi信号良好。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ],
+            "charStart": 73,
+            "charEnd": 85
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "8:0:1",
+          "text": "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "originalText": "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 97,
+            "charEnd": 149
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "13:0:0",
+          "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+          "originalText": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 78
+          },
+          "entryIndex": 13,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "13:0:1",
+          "text": "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "originalText": "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 78,
+            "charEnd": 106
+          },
+          "entryIndex": 13,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "15:0:0",
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+          "originalText": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 49
+          },
+          "entryIndex": 15,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "15:0:2",
+          "text": "流浪者可以适当性的食用这些食品。",
+          "originalText": "流浪者可以适当性的食用这些食品。",
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 70,
+            "charEnd": 86
+          },
+          "entryIndex": 15,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "17:0:0",
+          "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+          "originalText": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+          "sourceRef": {
+            "entryIndex": 17,
+            "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 56
+          },
+          "entryIndex": 17,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "17:0:1",
+          "text": "流浪者可偶尔地食用这些食品。",
+          "originalText": "流浪者可偶尔地食用这些食品。",
+          "sourceRef": {
+            "entryIndex": 17,
+            "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 56,
+            "charEnd": 70
+          },
+          "entryIndex": 17,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "19:0:0",
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+          "originalText": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 48
+          },
+          "entryIndex": 19,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "23:0:0",
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+          "originalText": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 34
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "23:0:1",
+          "text": "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+          "originalText": "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 34,
+            "charEnd": 73
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "23:0:2",
+          "text": "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+          "originalText": "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 73,
+            "charEnd": 108
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "24:0:0",
+          "text": "一个粉红色摊位内的火锅。",
+          "originalText": "一个粉红色摊位内的火锅。",
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "一个粉红色摊位内的火锅。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 12
+          },
+          "entryIndex": 24,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        },
+        {
+          "id": "29:0:0",
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+          "originalText": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+          "sourceRef": {
+            "entryIndex": 29,
+            "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "关于实体"
+            ],
+            "charStart": 0,
+            "charEnd": 61
+          },
+          "entryIndex": 29,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "current-observation"
+        }
+      ],
+      "currentRules": [],
+      "conditionalRules": [
+        {
+          "id": "8:0:0",
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+          "originalText": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 97
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "behavior-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        },
+        {
+          "id": "9:0:0",
+          "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "originalText": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 44
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "behavior-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        },
+        {
+          "id": "23:0:3",
+          "text": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "originalText": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 108,
+            "charEnd": 137
+          },
+          "entryIndex": 23,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "conditional-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        }
+      ],
+      "phaseRules": [],
+      "otherPlace": [
+        {
+          "id": "26:0:0",
+          "text": "Level C-1244内存在特殊的人流效应。",
+          "originalText": "Level C-1244内存在特殊的人流效应。",
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 0,
+            "charEnd": 23
+          },
+          "entryIndex": 26,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "26:0:1",
+          "text": "大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+          "originalText": "大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "Level C-1244内存在特殊的人流效应。大部分时期，层级内街道上会有在此购买食物的流浪者，销售的无面灵和逛街的无面灵，街道人流适中，显出热闹的氛围，并不是很拥挤。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 23,
+            "charEnd": 84
+          },
+          "entryIndex": 26,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "27:0:0",
+          "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。",
+          "originalText": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。",
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 0,
+            "charEnd": 37
+          },
+          "entryIndex": 27,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "27:0:1",
+          "text": "此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。",
+          "originalText": "此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。",
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 37,
+            "charEnd": 154
+          },
+          "entryIndex": 27,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "27:0:2",
+          "text": "幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。",
+          "originalText": "幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。",
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 154,
+            "charEnd": 188
+          },
+          "entryIndex": 27,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "27:0:3",
+          "text": "如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+          "originalText": "如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "有些时间，本层级的街道会出现异常的人流，表现为大量逛街的无面灵涌入该层级。此时若流浪者仍停留在街道上，可能会被突然涌进来的无面灵挤在中间，堵在街道中无法动弹，虽然这对流浪者没有任何肉体和精神影响，异常人流结束后继续购买食品即可，但此举有概率意外切出至其它层级如：Level C-632、Level C-29。幸运的是，出现异常人流的概率十分小，流浪者仍可以在此层级探索和生活。如出现异常人流，流浪者只需进入街道两旁的房屋即可。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 188,
+            "charEnd": 213
+          },
+          "entryIndex": 27,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        },
+        {
+          "id": "28:0:0",
+          "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+          "originalText": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+          "sourceRef": {
+            "entryIndex": 28,
+            "text": "M.E.G已在该层级部署了观测站，若出现异常人流，M.E.G会通过电子设备向流浪者传递信息。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "人流效应"
+            ],
+            "charStart": 0,
+            "charEnd": 46
+          },
+          "entryIndex": 28,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "人流效应",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "unreached-region",
+          "validationDisposition": "other-place-not-current"
+        }
+      ],
+      "epistemic": [
+        {
+          "id": "7:0:3",
+          "text": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+          "originalText": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ],
+            "charStart": 85,
+            "charEnd": 148
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "7:0:4",
+          "text": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "originalText": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述"
+            ],
+            "charStart": 148,
+            "charEnd": 174
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 4,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "15:0:1",
+          "text": "这两种颜色代指安全但可能不健康，价格适中。",
+          "originalText": "这两种颜色代指安全但可能不健康，价格适中。",
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 49,
+            "charEnd": 70
+          },
+          "entryIndex": 15,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "19:0:1",
+          "text": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "originalText": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 48,
+            "charEnd": 88
+          },
+          "entryIndex": 19,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "21:0:0",
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+          "originalText": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+          "sourceRef": {
+            "entryIndex": 21,
+            "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 72
+          },
+          "entryIndex": 21,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "21:0:1",
+          "text": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "originalText": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "sourceRef": {
+            "entryIndex": 21,
+            "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 72,
+            "charEnd": 96
+          },
+          "entryIndex": 21,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "25:0:0",
+          "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "originalText": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "描述",
+              "店铺和摊位"
+            ],
+            "charStart": 0,
+            "charEnd": 75
+          },
+          "entryIndex": 25,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "店铺和摊位",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "29:0:1",
+          "text": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "originalText": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "sourceRef": {
+            "entryIndex": 29,
+            "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+            "section": [
+              "关于实体"
+            ],
+            "charStart": 61,
+            "charEnd": 95
+          },
+          "entryIndex": 29,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        }
+      ],
+      "archiveOnly": [],
+      "unboundDescriptions": []
+    },
+    "writingUnits": [
+      {
+        "id": "0:0:0",
+        "text": "生存难度：生存難度：",
+        "originalText": "生存难度：生存難度：",
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [],
+          "charStart": 0,
+          "charEnd": 10
+        },
+        "entryIndex": 0,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "0:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "6:0:0",
+        "text": "Level C-1244 里的美食。",
+        "originalText": "Level C-1244 里的美食。",
+        "sourceRef": {
+          "entryIndex": 6,
+          "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [],
+          "charStart": 0,
+          "charEnd": 18
+        },
+        "entryIndex": 6,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "6:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "6:0:1",
+        "text": "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+        "originalText": "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+        "sourceRef": {
+          "entryIndex": 6,
+          "text": "Level C-1244 里的美食。背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [],
+          "charStart": 18,
+          "charEnd": 44
+        },
+        "entryIndex": 6,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "6:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:0",
+        "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+        "originalText": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 43
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:1",
+        "text": "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+        "originalText": "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 43,
+          "charEnd": 73
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:2",
+        "text": "层级内Wifi信号良好。",
+        "originalText": "层级内Wifi信号良好。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 73,
+          "charEnd": 85
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:1",
+        "text": "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+        "originalText": "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 97,
+          "charEnd": 149
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "8:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "13:0:0",
+        "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+        "originalText": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 78
+        },
+        "entryIndex": 13,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "13:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "13:0:1",
+        "text": "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+        "originalText": "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 78,
+          "charEnd": 106
+        },
+        "entryIndex": 13,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "13:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:0",
+        "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+        "originalText": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 49
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "15:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:2",
+        "text": "流浪者可以适当性的食用这些食品。",
+        "originalText": "流浪者可以适当性的食用这些食品。",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 70,
+          "charEnd": 86
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "15:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "17:0:0",
+        "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+        "originalText": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+        "sourceRef": {
+          "entryIndex": 17,
+          "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 56
+        },
+        "entryIndex": 17,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "17:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "17:0:1",
+        "text": "流浪者可偶尔地食用这些食品。",
+        "originalText": "流浪者可偶尔地食用这些食品。",
+        "sourceRef": {
+          "entryIndex": 17,
+          "text": "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。流浪者可偶尔地食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 56,
+          "charEnd": 70
+        },
+        "entryIndex": 17,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "17:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:0",
+        "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+        "originalText": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 48
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "19:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:0",
+        "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+        "originalText": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 34
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "23:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:1",
+        "text": "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+        "originalText": "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 34,
+          "charEnd": 73
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "23:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:2",
+        "text": "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+        "originalText": "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 73,
+          "charEnd": 108
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "23:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "24:0:0",
+        "text": "一个粉红色摊位内的火锅。",
+        "originalText": "一个粉红色摊位内的火锅。",
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "一个粉红色摊位内的火锅。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 12
+        },
+        "entryIndex": 24,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "24:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "29:0:0",
+        "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+        "originalText": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+        "sourceRef": {
+          "entryIndex": 29,
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "关于实体"
+          ],
+          "charStart": 0,
+          "charEnd": 61
+        },
+        "entryIndex": 29,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "29:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:3",
+        "text": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+        "originalText": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 85,
+          "charEnd": 148
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "7:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:4",
+        "text": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+        "originalText": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 148,
+          "charEnd": 174
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 4,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "7:0:4",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:0",
+        "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+        "originalText": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 97
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:0",
+        "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+        "originalText": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 44
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "9:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:1",
+        "text": "这两种颜色代指安全但可能不健康，价格适中。",
+        "originalText": "这两种颜色代指安全但可能不健康，价格适中。",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 49,
+          "charEnd": 70
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "15:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:1",
+        "text": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+        "originalText": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 48,
+          "charEnd": 88
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "19:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "21:0:0",
+        "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+        "originalText": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 72
+        },
+        "entryIndex": 21,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "21:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "21:0:1",
+        "text": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+        "originalText": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 72,
+          "charEnd": 96
+        },
+        "entryIndex": 21,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "21:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:3",
+        "text": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "originalText": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 108,
+          "charEnd": 137
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "conditional-knowledge",
+        "parentUnitId": "23:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:0",
+        "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+        "originalText": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 75
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "25:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "29:0:1",
+        "text": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+        "originalText": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+        "sourceRef": {
+          "entryIndex": 29,
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "关于实体"
+          ],
+          "charStart": 61,
+          "charEnd": 95
+        },
+        "entryIndex": 29,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "29:0:1",
+        "derivedIndex": 0
+      }
+    ],
+    "writingSourceFacts": [
+      "生存难度：生存難度：",
+      "Level C-1244 里的美食。",
+      "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+      "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+      "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+      "层级内Wifi信号良好。",
+      "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+      "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+      "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+      "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+      "流浪者可以适当性的食用这些食品。",
+      "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+      "流浪者可偶尔地食用这些食品。",
+      "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+      "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+      "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+      "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+      "一个粉红色摊位内的火锅。",
+      "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。",
+      "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+      "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+      "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。"
+    ],
+    "observationFacts": [
+      "生存难度：生存難度：",
+      "Level C-1244 里的美食。",
+      "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+      "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+      "层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。",
+      "层级内Wifi信号良好。",
+      "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+      "背景色为绿色的店铺通常代指安全且健康。这种颜色一般用于上述的便利店、售卖果汁的摊位和售卖蔬菜沙拉的摊位，流浪者可以安心的购买背景色为绿色的店铺的物品并食用。",
+      "但这些店铺的价格较为昂贵，所以建议流浪者谨慎规划和购买。",
+      "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+      "流浪者可以适当性的食用这些食品。",
+      "在街道上会发现少量标牌背景色为红色的店铺和摊位，这些摊位销售的食品绝对不健康，但食用后会感到十分愉悦，价格适中。",
+      "流浪者可偶尔地食用这些食品。",
+      "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+      "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+      "目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。",
+      "M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。",
+      "一个粉红色摊位内的火锅。",
+      "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。"
+    ],
+    "knowledgeFacts": [
+      {
+        "id": "7:0:3",
+        "text": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+        "originalText": "本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 85,
+          "charEnd": 148
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "7:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:4",
+        "text": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+        "originalText": "本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。层级温度约为15℃，不遵守昼夜循环，其时间永久的停留在晚上。层级内Wifi信号良好。本层级具有非欧几里得空间的性质，街道两旁的摊位和商铺没有固定的顺序，有时流浪者可能会发现一些重复的店铺或是他们曾经路过的摊位。本层级不存在孤立效应，这使得流浪者可能在本层级相遇。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述"
+          ],
+          "charStart": 148,
+          "charEnd": 174
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 4,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "7:0:4",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:0",
+        "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+        "originalText": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 97
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:0",
+        "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+        "originalText": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "街道两旁的摊位和店铺标牌背景色代表着本摊位或店铺的食品情况，以下列举了经常性出现的颜色：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 44
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "9:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:1",
+        "text": "这两种颜色代指安全但可能不健康，价格适中。",
+        "originalText": "这两种颜色代指安全但可能不健康，价格适中。",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。这两种颜色代指安全但可能不健康，价格适中。流浪者可以适当性的食用这些食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 49,
+          "charEnd": 70
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "15:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:1",
+        "text": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+        "originalText": "非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。非常不建议流浪者食用黑色店铺和摊位的食品，这可能导致流浪者的代谢失调，肠道受损。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 48,
+          "charEnd": 88
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "19:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "21:0:0",
+        "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+        "originalText": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。",
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 72
+        },
+        "entryIndex": 21,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "21:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "21:0:1",
+        "text": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+        "originalText": "不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "灰白色代表未知，背景色为灰白色的店铺和摊位安全性，健康性和口味似乎都是随机的，价格适中，若流浪者喜欢开盲盒，可以尝试购买灰白色店铺和摊位的食品。不过似乎大部分开出来的都是黑色店铺和摊位的食品。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 72,
+          "charEnd": 96
+        },
+        "entryIndex": 21,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "21:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "23:0:3",
+        "text": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "originalText": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。目前，M.E.G已将发现的所有蓝色摊位记录下来，并通过购买获取这些摊位和店铺。M.E.G将切出可以到达的层级张贴在了对应店铺的上方，方便流浪者切出。若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 108,
+          "charEnd": 137
+        },
+        "entryIndex": 23,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "若发现了没有张贴切出信息的蓝色店铺，请及时联系M.E.G。",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "conditional-knowledge",
+        "parentUnitId": "23:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "25:0:0",
+        "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+        "originalText": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "了解上述店铺类型后，流浪者可以在此层级和无面灵交流并购买食物，注意：层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "描述",
+            "店铺和摊位"
+          ],
+          "charStart": 0,
+          "charEnd": 75
+        },
+        "entryIndex": 25,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "店铺和摊位",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "25:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "29:0:1",
+        "text": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+        "originalText": "不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+        "sourceRef": {
+          "entryIndex": 29,
+          "text": "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。不要尝试以恶劣的态度对待无面灵，它们可能会驱赶对它们不友好的流浪者。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+          "section": [
+            "关于实体"
+          ],
+          "charStart": 61,
+          "charEnd": 95
+        },
+        "entryIndex": 29,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "29:0:1",
+        "derivedIndex": 0
+      }
+    ],
+    "sourceScope": {
+      "version": 1,
+      "levelSlug": "level-c-1244",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-1244",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "288de5dcfa9fe9e00f6b5e9d31c9d76610214425381845276b91c24f2d8a5900",
+      "region": "店铺和摊位",
+      "location": "店铺和摊位",
+      "selectionReason": "session-choice",
+      "sourceRefs": [
+        {
+          "entryIndex": 8,
+          "text": "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。"
+        }
+      ]
+    },
+    "sourceScopeAudit": {
+      "projectionVersion": "source-turn-v7-narrated-visit-boundaries",
+      "observationCount": 20,
+      "knowledgeCount": 11,
+      "withheldCount": 7,
+      "scopeValid": true,
+      "scopeBound": true,
+      "selectionReason": "session-choice"
+    },
+    "selectionAudit": {
+      "candidates": 30,
+      "deduplicated": 30,
+      "selected": 12,
+      "chars": 702,
+      "categories": [
+        "temperature",
+        "space",
+        "sensory",
+        "rule"
+      ],
+      "limit": {
+        "count": 12,
+        "chars": 4800
+      }
+    },
+    "spaceDescription": "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+    "entityPolicy": "documented-only",
+    "documentedEntities": [
+      "无面灵"
+    ],
+    "documentedHazards": [],
+    "documentedObjects": [
+      "房屋",
+      "街道"
+    ],
+    "documentedPaths": [
+      "房屋",
+      "街道"
+    ]
+  },
+  "developmentFacts": [
+    "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+    "极少量作为便利店的店铺销售日常用品和杏仁水。因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+    "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。",
+    "层级内店铺可能出现除上述颜色以外的颜色，若发现，请不要尝试并尽快上报给M.E.G。",
+    "少部分店铺背景色为黑色，若有流浪者有减肥的计划，可以尝试食用黑色店铺和摊位的食品，并且价格低廉。",
+    "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+    "蓝色店铺的用处十分特殊，其用处并非用来购买食品，而是作为切出点使用。",
+    "本层级仅发现了无面灵这一种实体，部分无面灵是店铺和摊位的摊主，而其它则是充当游客。它们对流浪者友好，愿意对流浪者售卖食物。"
+  ],
+  "writingFacts": [
+    "Level C-1244 里的美食。",
+    "背景里可见一些标牌背景色为灰白色和红色的店铺和摊位。",
+    "背景色为粉红色或黄色的店铺和摊位在本层级占有最多，一般情况下，正常售卖小吃的店铺标有粉红色或黄色。",
+    "流浪者可以适当性的食用这些食品。",
+    "Level C-1244是一条十分热闹街道，长度未知，街道两旁布满了摊位和低矮的房屋。",
+    "极少量作为便利店的店铺销售日常用品和杏仁水。",
+    "因此，建议流浪者进入此层级时准备好必要的用品和足量的杏仁水。",
+    "Level C-1244内街道旁会连续不断地出现店铺和摊位，这些店铺一般是由无面灵经营的，大部分摊位主要销售一些前厅内夜市经常出现的食品如烧烤、卷饼等，而店铺主要销售如面条，馄饨一类的晚餐食品。"
+  ],
+  "memoryCue": "",
+  "actionAuthority": {
+    "actionKind": "observe",
+    "canRelocate": false,
+    "capabilityIds": [],
+    "activeItems": [],
+    "receivedItems": [],
+    "inventoryItems": [
+      "手电筒",
+      "杏仁水",
+      "绷带",
+      "旧笔记本",
+      "短铅笔",
+      "备用电池"
+    ],
+    "sceneObjects": [
+      "房屋",
+      "街道"
+    ]
+  },
+  "drafts": [
+    {
+      "paragraphs": [
+        "刚从那片切换的混沌里脱身，我下意识屏住呼吸，站在街边原地，把眼前这方天地仔仔细细打量了一遍。",
+        "切进来之前，现实里我连着熬了一周的项目，下班挤进地铁站时，包里还塞着皱巴巴的排期表，满脑子都是截止日期，想着哪怕能找个安静地方缓一缓都好。这突兀的落脚，反倒把原先压在胸口的烦躁硬生生岔开了，我下意识站定，注意力彻底被眼前的街道拽了去。",
+        "这是一条热闹得有些过头的街道，一眼看不到头，两旁挨挨挤挤排满了摊位与低矮的房屋，人流顺着窄窄的路沿来回走动，嘈杂的声响一层叠着一层，把周遭衬得格外鲜活。",
+        "铺面与摊位的招牌颜色十分打眼，放眼望去，粉红和黄色的占了大多数，只零星混着灰白、红色的标牌。先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒热气的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮门面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨，蒸腾的白气从门缝里飘出来，混着焦香、酱香散在空气里。",
+        "兜兜转转的食客脚步轻快，大多围着热气腾腾的摊位，偶尔有人端着刚做好的食物，靠在摊边慢慢吃，整条街都浸在烟火气里，先前悬着的紧绷感也跟着松了半分。",
+        "零星几家招牌偏冷调的店铺模样不同，里面规整摆放着日用物件，还专门标出了杏仁水的售卖字样，只是密度远不如卖吃食的摊位高。想到在这类地方，备好基础用品与足量杏仁水向来是稳妥选择，我忍不住多看了那几家店两眼，心里盘算着，若是后面找不到更合适的落脚点，可以折回来先做足准备，不必临时乱撞。",
+        "街边的摊主大多低着头忙活，只安安静静守着自家的摊位，没有额外的喧哗与拉扯，整条街热闹却不杂乱。我就这么站在原地，视线顺着街道延伸了一小段，最终停在眼前一处摊位上，铁盘上的肉串烤得微微发焦，正滋滋冒着细白的油泡，甜咸的香气顺着风，直直飘到了我的鼻尖前。"
+      ]
+    },
+    {
+      "replacements": [
+        {
+          "sentence": "T6",
+          "text": "先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮门面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。"
+        },
+        {
+          "sentence": "T7",
+          "text": "兜兜转转的食客脚步轻快，大多围着售卖吃食的摊位，偶尔有人端着刚做好的食物，站在摊边慢慢吃，整条街都浸在忙碌的气息里，先前悬着的紧绷感也跟着松了半分。"
+        },
+        {
+          "sentence": "T9",
+          "text": "想到在这类地方，备好基础用品与足量杏仁水向来是稳妥选择，我忍不住多看了那几家店两眼，心里盘算着，若是后面需要补给，可以折回来先做足准备，不必临时乱撞。"
+        }
+      ]
+    },
+    {
+      "replacements": [
+        {
+          "sentence": "T6",
+          "text": "先前见过这类配色的经验让我下意识断定，绝大多数粉红、黄色招牌的摊位与小店，售卖的都是吃食，果然，就近的摊位上堆着冒香的烧烤，旁边卷饼摊的饼皮叠得整整齐齐，稍远的低矮店面里，隐约能看见汤锅里翻动的面条、浮在清汤里的馄饨。"
+        }
+      ]
+    }
+  ],
+  "reviewResponses": [
+    {
+      "attempt": 4,
+      "reviewStage": "source-semantic",
+      "response": {
+        "issues": [
+          {
+            "kind": "fact",
+            "sentence": "T6",
+            "reason": "原文仅说明大部分摊位销售烧烤、卷饼等前厅夜市常见食品，店铺主要销售面条、馄饨，并未声明该层级所有或绝大多数粉红、黄色招牌摊位与小店都售卖吃食；正文将局部列举扩大为绝大多数，与来源不符。"
+          },
+          {
+            "kind": "fact",
+            "sentence": "T8",
+            "reason": "原文将售卖日常用品与杏仁水的店铺描述为“极少量”，正文称其“密度远不如卖吃食的摊位高”，以密度比较替代极少量这一数量定性，缺乏原文依据。"
+          }
+        ]
+      },
+      "rawContent": "{\"issues\":[{\"kind\":\"fact\",\"sentence\":\"T6\",\"reason\":\"原文仅说明大部分摊位销售烧烤、卷饼等前厅夜市常见食品，店铺主要销售面条、馄饨，并未声明该层级所有或绝大多数粉红、黄色招牌摊位与小店都售卖吃食；正文将局部列举扩大为绝大多数，与来源不符。\"},{\"kind\":\"fact\",\"sentence\":\"T8\",\"reason\":\"原文将售卖日常用品与杏仁水的店铺描述为“极少量”，正文称其“密度远不如卖吃食的摊位高”，以密度比较替代极少量这一数量定性，缺乏原文依据。\"}]}",
+      "parseStatus": "parsed",
+      "termination": {
+        "finishReason": "unknown",
+        "tokenLimitReached": false,
+        "completionEvidence": {
+          "version": "spark-native-http-completion-v1",
+          "complete": true,
+          "basis": "official-native-nonstream",
+          "finishReason": "unknown",
+          "reasonCode": "complete-native-nonstream",
+          "flags": {
+            "httpSuccess": true,
+            "nonStreaming": true,
+            "officialEndpoint": true,
+            "singleAssistant": true,
+            "noErrorOrTool": true,
+            "providerStatusSafe": true,
+            "nativeSuccessStatus": true,
+            "absentFinishReason": true,
+            "usageConsistent": true,
+            "outputBelowLimit": true,
+            "reasonUnambiguous": true
+          },
+          "counts": {
+            "promptTokens": 3375,
+            "completionTokens": 136,
+            "totalTokens": 3511,
+            "requestedMaxTokens": 3000
+          }
+        }
+      }
+    }
+  ]
+}

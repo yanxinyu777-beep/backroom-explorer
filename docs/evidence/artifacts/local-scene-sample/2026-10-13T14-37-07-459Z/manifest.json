@@ -1,0 +1,156 @@
+{
+  "version": "offline-room-photography-v1",
+  "createdAt": "2026-10-13T14:37:07.472Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "source": {
+    "key": "level-c-770",
+    "canon": "wikidot-cn",
+    "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+    "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+    "entryIndices": [
+      9,
+      11
+    ],
+    "phase": "before-bathing",
+    "facts": [
+      "封闭约11平方米卫生间",
+      "光滑洁白的墙面瓷砖",
+      "瓷砖的稀薄水雾与凝结水珠",
+      "温和白光",
+      "洗手台和下方柜子",
+      "浴缸",
+      "无标签白色包装的洗护用品"
+    ]
+  },
+  "interpretation": {
+    "room": [
+      3.2,
+      2.7,
+      3.4375
+    ],
+    "disclosure": "器具尺寸、布局、地面材质、灯具造型及摄影均为美术解释，不是文档事实。",
+    "unsupportedExcluded": [
+      "windows",
+      "mirrors",
+      "shower",
+      "plants",
+      "people",
+      "decorations",
+      "printed-labels"
+    ]
+  },
+  "worldHash": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "croppedFromAnotherImage": false,
+  "generatedModelRequests": 0,
+  "paidRequests": 0,
+  "externalRequests": 0,
+  "saveWrites": 0,
+  "objects": 83,
+  "sourceExcerpt": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+  "samplesPerPixel": 512,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "camera": {
+        "id": "01-wide",
+        "label": "同场景全景",
+        "position": [
+          1.37,
+          1.88,
+          1.61
+        ],
+        "target": [
+          -0.08,
+          0.62,
+          -0.37
+        ],
+        "fov": 73
+      },
+      "worldHash": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade",
+      "sha256": "df418b982e741f11bf39c36d47315b5423bbff34d0d37cb98a80966fec8ebeb0",
+      "bytes": 1493685,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.6796065398157225,
+      "elapsedMs": 48535,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "02-tile-detail.png",
+      "camera": {
+        "id": "02-tile-detail",
+        "label": "同场景瓷砖凝露特写",
+        "position": [
+          -0.13,
+          1.12,
+          -0.91
+        ],
+        "target": [
+          0.02,
+          1.09,
+          -1.718
+        ],
+        "fov": 39
+      },
+      "worldHash": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade",
+      "sha256": "08dc74f3b6919b589d3ec9cebfe28a779495e118e8a1cc1aae42879e03ac8984",
+      "bytes": 1303853,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 4.01607217406854,
+      "elapsedMs": 47648,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "03-basin.png",
+      "camera": {
+        "id": "03-basin",
+        "label": "同场景洗手台近景",
+        "position": [
+          0.94,
+          1.61,
+          0
+        ],
+        "target": [
+          0.73,
+          0.88,
+          -1.1
+        ],
+        "fov": 49
+      },
+      "worldHash": "7cddb97a2f0717da33822fbf22da4438ca4dfb78c86b85204cbee678b427eade",
+      "sha256": "40878729fcf287000abf085f54792ebc56459abff48c4ca853e571245550b6a8",
+      "bytes": 1488679,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.858783737181511,
+      "elapsedMs": 46972,
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    }
+  ],
+  "errors": [],
+  "renderCode": {
+    "render.html": "ba78136bfac835810382b20ee0a32861cdd78f2df60f0f213e56c33d86db5626",
+    "scene.js": "c527ad8df03a96e26b1581ae206dd707b6fa01aec0074e32e47e2e1a75c8d7b9",
+    "renderer.js": "dae74f3f96067ce63be0188fe71381ef68042a5983d73e5756ceefec01e36460"
+  },
+  "postprocessing": {
+    "nativeResolution": true,
+    "geometryGuidedRadianceDenoising": true,
+    "resize": false,
+    "generativeRepaint": false
+  },
+  "device": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+    "maxFragmentUniformVectors": 1024
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "scope": "real app mechanics, stream, image assembly and native pixel gates, browser commit and recovery; injected text/gen/vision provider outcomes",
+  "realRemoteModels": 0,
+  "externalRequests": 0,
+  "productionIntegrated": false,
+  "trace": [
+    {
+      "event": "writer_fixture",
+      "turn": 0,
+      "level": "level-c-770"
+    },
+    {
+      "event": "image_route",
+      "turn": 0,
+      "id": "dc738e36-dfc3-4b12-9b13-d2e1e541dc2c"
+    },
+    {
+      "event": "writer_fixture",
+      "turn": 1,
+      "level": "level-c-770"
+    },
+    {
+      "event": "image_route",
+      "turn": 1,
+      "id": "3fcf426d-e05d-4065-878d-16f0a2010068"
+    },
+    {
+      "event": "writer_fixture",
+      "turn": 2,
+      "level": "level-c-770"
+    },
+    {
+      "event": "image_route",
+      "turn": 2,
+      "id": "8551b58c-8931-4a78-b53a-f35638ec1d8a"
+    },
+    {
+      "event": "http_error",
+      "scope": "[regenerate-scene]",
+      "code": null
+    },
+    {
+      "event": "image_route",
+      "turn": 2,
+      "id": "8551b58c-8931-4a78-b53a-f35638ec1d8a"
+    },
+    {
+      "event": "writer_fixture",
+      "turn": 0,
+      "level": "level-0"
+    },
+    {
+      "event": "image_route",
+      "turn": 0,
+      "id": "d21345df-9ae8-49f0-b2e3-007ae02c3949"
+    }
+  ],
+  "committed": [
+    {
+      "level": "level-c-770",
+      "turn": 0,
+      "id": "dc738e36-dfc3-4b12-9b13-d2e1e541dc2c",
+      "hash": "466b599f7add502d75bf181c81d363bfb2f1bba3899d90a746191f3859acd8f9",
+      "nativeOriginals": 3,
+      "energy": 78
+    },
+    {
+      "level": "level-c-770",
+      "turn": 1,
+      "id": "3fcf426d-e05d-4065-878d-16f0a2010068",
+      "hash": "9571943eb676a602006f5aab0db22944607dd9ed1f63c0197cf9e359b3e332c9",
+      "nativeOriginals": 3,
+      "energy": 77
+    },
+    {
+      "level": "level-c-770",
+      "turn": 2,
+      "id": "8551b58c-8931-4a78-b53a-f35638ec1d8a",
+      "hash": "169d298c7293abb0902af47188190299d93e33863393e7f34636a57f9a829494",
+      "nativeOriginals": 3,
+      "energy": 76
+    },
+    {
+      "level": "level-0",
+      "turn": 0,
+      "id": "d21345df-9ae8-49f0-b2e3-007ae02c3949",
+      "hash": "d33314674bc91a1798a176afa951719dbf4585aa182c04bb94dd366bb48755c5",
+      "nativeOriginals": 3,
+      "energy": 78
+    }
+  ],
+  "randomFixtureCatalog": [
+    "level-c-770",
+    "level-0"
+  ],
+  "sameOperationRetried": [
+    "8551b58c-8931-4a78-b53a-f35638ec1d8a"
+  ],
+  "fixedSimulatedBudgetPerRound": {
+    "textCalls": 1,
+    "textHttp": 1,
+    "imageHttp": 3,
+    "visionHttp": 1
+  },
+  "protectedFilesUnchanged": true,
+  "deniedExternalAttempts": []
+}

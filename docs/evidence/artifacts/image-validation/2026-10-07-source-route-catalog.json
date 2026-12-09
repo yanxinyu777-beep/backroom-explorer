@@ -1,0 +1,713 @@
+{
+  "clientDate": "2026-10-07",
+  "checkedAt": "2026-10-07T12:42:56.081Z",
+  "sampleScope": "isolated-development-only",
+  "sourceIdentity": {
+    "sourceId": "wikidot-cn",
+    "canon": "wikidot",
+    "levelSlug": "level-37",
+    "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+    "archiveVersion": "lore-v3-complete-dom-archive"
+  },
+  "modelHttpCalls": {
+    "text": 0,
+    "generation": 0,
+    "vision": 0
+  },
+  "actualFilesDecoded": 4,
+  "frames": [
+    {
+      "frameId": "level-37:Poolrooms-1.jpg",
+      "nodeId": "pictured-column-water-room",
+      "acquisition": {
+        "assetHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+        "bytes": 493369,
+        "width": 1748,
+        "height": 2185,
+        "format": "jpeg",
+        "pixelDecodeVerified": true
+      },
+      "coreFacts": [
+        {
+          "id": "pictured-column-water-room:observed-0",
+          "text": "圆柱形立柱下部位于水中",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        },
+        {
+          "id": "pictured-column-water-room:observed-3",
+          "text": "墙面与柱面有狭长矩形亮斑",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        }
+      ],
+      "localFacts": [
+        {
+          "id": "pictured-column-water-room:observed-0",
+          "text": "圆柱形立柱下部位于水中",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        },
+        {
+          "id": "pictured-column-water-room:observed-1",
+          "text": "墙面、柱面和顶面有规则方砖网格",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        },
+        {
+          "id": "pictured-column-water-room:observed-2",
+          "text": "水体呈蓝绿色并有细微波纹",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        },
+        {
+          "id": "pictured-column-water-room:observed-3",
+          "text": "墙面与柱面有狭长矩形亮斑",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        },
+        {
+          "id": "pictured-column-water-room:observed-4",
+          "text": "画面左侧空间明显较暗",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+          "regionId": "pictured-column-water-room"
+        }
+      ],
+      "unconfirmedProperties": [
+        "水深",
+        "真实比例尺",
+        "亮斑是否来自窗口",
+        "画面外柱体总数",
+        "可步行的干燥平台",
+        "与其他三图的直接相邻关系"
+      ],
+      "credit": {
+        "imageLicenseVerified": true,
+        "permissionScope": "this-image",
+        "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+        "creator": "u/AnarkyMusic",
+        "creatorLink": "https://www.instagram.com/anarky.3d/",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modifications": "未修改原始像素",
+        "reuseRequirements": [
+          "Credit the image creator",
+          "Link the original source and license",
+          "Indicate modifications",
+          "Share adapted images under the same license"
+        ]
+      },
+      "sceneQualified": false
+    },
+    {
+      "frameId": "level-37:Poolrooms-2.jpg",
+      "nodeId": "pictured-railed-water-corridor",
+      "acquisition": {
+        "assetHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+        "bytes": 366041,
+        "width": 1731,
+        "height": 2289,
+        "format": "jpeg",
+        "pixelDecodeVerified": true
+      },
+      "coreFacts": [
+        {
+          "id": "pictured-railed-water-corridor:observed-1",
+          "text": "左右都有细长深色扶手",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-2",
+          "text": "右侧墙体有大曲面",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        }
+      ],
+      "localFacts": [
+        {
+          "id": "pictured-railed-water-corridor:observed-0",
+          "text": "狭长水道两側墙面贴方砖",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-1",
+          "text": "左右都有细长深色扶手",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-2",
+          "text": "右侧墙体有大曲面",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-3",
+          "text": "顶面为方砖网格",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-4",
+          "text": "廊道延伸向更明亮的后部空间",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        },
+        {
+          "id": "pictured-railed-water-corridor:observed-5",
+          "text": "水中能看见被波纹扭曲的方砖纹样",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+          "regionId": "pictured-railed-water-corridor"
+        }
+      ],
+      "unconfirmedProperties": [
+        "水深",
+        "是否安全可步行",
+        "扶手材质与承载能力",
+        "后方空间是否属于图1/3/4",
+        "精确长度"
+      ],
+      "credit": {
+        "imageLicenseVerified": true,
+        "permissionScope": "this-image",
+        "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+        "creator": "u/AnarkyMusic",
+        "creatorLink": "https://www.instagram.com/anarky.3d/",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modifications": "未修改原始像素",
+        "reuseRequirements": [
+          "Credit the image creator",
+          "Link the original source and license",
+          "Indicate modifications",
+          "Share adapted images under the same license"
+        ]
+      },
+      "sceneQualified": false
+    },
+    {
+      "frameId": "level-37:Poolrooms-3.jpg",
+      "nodeId": "pictured-round-arch-water-passage",
+      "acquisition": {
+        "assetHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+        "bytes": 508351,
+        "width": 1748,
+        "height": 2480,
+        "format": "jpeg",
+        "pixelDecodeVerified": true
+      },
+      "coreFacts": [
+        {
+          "id": "pictured-round-arch-water-passage:observed-0",
+          "text": "一连串圆形拱洞沿水道延伸",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        },
+        {
+          "id": "pictured-round-arch-water-passage:observed-2",
+          "text": "左侧有露出水面的短台阶",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        }
+      ],
+      "localFacts": [
+        {
+          "id": "pictured-round-arch-water-passage:observed-0",
+          "text": "一连串圆形拱洞沿水道延伸",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        },
+        {
+          "id": "pictured-round-arch-water-passage:observed-1",
+          "text": "拱面、墙面、顶面可见方砖网格",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        },
+        {
+          "id": "pictured-round-arch-water-passage:observed-2",
+          "text": "左侧有露出水面的短台阶",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        },
+        {
+          "id": "pictured-round-arch-water-passage:observed-3",
+          "text": "蓝绿色水面有可见波纹与光的倒影",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        },
+        {
+          "id": "pictured-round-arch-water-passage:observed-4",
+          "text": "最远处圆拱后明显较暗",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+          "regionId": "pictured-round-arch-water-passage"
+        }
+      ],
+      "unconfirmedProperties": [
+        "远处通向哪个区域",
+        "水深",
+        "台阶是否可通往安全平台",
+        "是否连图2扶手廊道",
+        "拱洞画外总数量"
+      ],
+      "credit": {
+        "imageLicenseVerified": true,
+        "permissionScope": "this-image",
+        "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+        "creator": "u/AnarkyMusic",
+        "creatorLink": "https://www.instagram.com/anarky.3d/",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modifications": "未修改原始像素",
+        "reuseRequirements": [
+          "Credit the image creator",
+          "Link the original source and license",
+          "Indicate modifications",
+          "Share adapted images under the same license"
+        ]
+      },
+      "sceneQualified": false
+    },
+    {
+      "frameId": "level-37:Poolrooms-4.jpg",
+      "nodeId": "pictured-vaulted-pool-room",
+      "acquisition": {
+        "assetHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+        "bytes": 375251,
+        "width": 1748,
+        "height": 1996,
+        "format": "jpeg",
+        "pixelDecodeVerified": true
+      },
+      "coreFacts": [
+        {
+          "id": "pictured-vaulted-pool-room:observed-0",
+          "text": "前景为很暗的拱形开口",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-1",
+          "text": "后方水池边缘呈弧形",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-2",
+          "text": "顶面是弯曲的穹顶形方砖面",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-4",
+          "text": "前方有向水中延伸的下水扶梯和两条扶手",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        }
+      ],
+      "localFacts": [
+        {
+          "id": "pictured-vaulted-pool-room:observed-0",
+          "text": "前景为很暗的拱形开口",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-1",
+          "text": "后方水池边缘呈弧形",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-2",
+          "text": "顶面是弯曲的穹顶形方砖面",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-3",
+          "text": "对面有多个拱形开口和亮斑",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-4",
+          "text": "前方有向水中延伸的下水扶梯和两条扶手",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        },
+        {
+          "id": "pictured-vaulted-pool-room:observed-5",
+          "text": "蓝绿色水面反射亮处",
+          "authority": "source-image-observation",
+          "observationStatus": "confirmed",
+          "sourceIdentity": {
+            "sourceId": "wikidot-cn",
+            "canon": "wikidot",
+            "levelSlug": "level-37",
+            "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "archiveVersion": "lore-v3-complete-dom-archive"
+          },
+          "imageHash": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+          "regionId": "pictured-vaulted-pool-room"
+        }
+      ],
+      "unconfirmedProperties": [
+        "水池是否严格正圆",
+        "池深",
+        "扶梯是否通往深水",
+        "开口背后是否相邻其他三图",
+        "亮处是否为外部日光或窗口"
+      ],
+      "credit": {
+        "imageLicenseVerified": true,
+        "permissionScope": "this-image",
+        "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "sourceStatement": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。",
+        "creator": "u/AnarkyMusic",
+        "creatorLink": "https://www.instagram.com/anarky.3d/",
+        "license": "CC-BY-SA-4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "modifications": "未修改原始像素",
+        "reuseRequirements": [
+          "Credit the image creator",
+          "Link the original source and license",
+          "Indicate modifications",
+          "Share adapted images under the same license"
+        ]
+      },
+      "sceneQualified": false
+    }
+  ],
+  "connectivityRefs": [
+    {
+      "id": "level37:rooms-corridors-connected",
+      "text": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+      "textDigest": "a021a2292e054382b4d877d11f2015a9bcefd5137dbe39bb450a310c0f871676",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-37",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "archiveVersion": "lore-v3-complete-dom-archive"
+      },
+      "section": [
+        "描述"
+      ],
+      "authority": "source-text",
+      "scope": "general-layout",
+      "permitsLocalInstantiation": true
+    },
+    {
+      "id": "level37:regions-smoothly-connected",
+      "text": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+      "textDigest": "037c76ddaf56414739dd1561f9d65bac649d13a688d2a76f9fd46167024b6d05",
+      "sourceIdentity": {
+        "sourceId": "wikidot-cn",
+        "canon": "wikidot",
+        "levelSlug": "level-37",
+        "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "archiveVersion": "lore-v3-complete-dom-archive"
+      },
+      "section": [
+        "描述"
+      ],
+      "authority": "source-text",
+      "scope": "general-layout",
+      "permitsLocalInstantiation": true
+    }
+  ],
+  "catalogStatus": "candidate-catalog-only",
+  "directPhotoAdjacencyProved": false,
+  "programSettlementProvided": false,
+  "routePlan": null,
+  "sceneQualified": false,
+  "approvedSceneImageCount": 0
+}

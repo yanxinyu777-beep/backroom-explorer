@@ -1,0 +1,69 @@
+{
+  "clientDate": "2026-10-07",
+  "sourceId": "wikidot-cn",
+  "canon": "wikidot",
+  "level": "level-37",
+  "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-37",
+  "imageCreditManifest": "artifacts/source-validation/level-37-image-credit-2026-10-07.json",
+  "creator": "u/AnarkyMusic",
+  "license": "CC-BY-SA-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "reviewType": "Manual observation of existing original raster files, not a vision-provider HTTP call",
+  "notRuntimeSceneApproval": true,
+  "adjacencyVerified": false,
+  "generalConnectivityEvidence": {
+    "entryIndex": 7,
+    "section": ["描述"],
+    "excerpt": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+    "meaning": "General connected room/corridor architecture; does not identify the direct adjacency or order of these four pictured rooms"
+  },
+  "nodes": [
+    {
+      "nodeId": "pictured-column-water-room",
+      "descriptorIsNotSourceRegionName": true,
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+      "localFile": "<BACKROOM_ROOT>/.cache/source-images/0fb462b718354dcb70f47c4986182ceadbbac2b3edfd76629e10c2d6eb45cac6.img",
+      "sha256": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+      "width": 1748, "height": 2185,
+      "visibleProperties": ["圆柱形立柱下部位于水中", "墙面、柱面和顶面有规则方砖网格", "水体呈蓝绿色并有细微波纹", "墙面与柱面有狭长矩形亮斑", "画面左侧空间明显较暗"],
+      "unconfirmedProperties": ["水深", "真实比例尺", "亮斑是否来自窗口", "画面外柱体总数", "可步行的干燥平台", "与其他三图的直接相邻关系"]
+    },
+    {
+      "nodeId": "pictured-railed-water-corridor",
+      "descriptorIsNotSourceRegionName": true,
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+      "localFile": "<BACKROOM_ROOT>/.cache/source-images/0d45f885a22cd9d367e2f05eded0ea8216b2f4026796fbe96741d8412ae4346d.img",
+      "sha256": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+      "width": 1731, "height": 2289,
+      "visibleProperties": ["狭长水道两側墙面贴方砖", "左右都有细长深色扶手", "右侧墙体有大曲面", "顶面为方砖网格", "廊道延伸向更明亮的后部空间", "水中能看见被波纹扭曲的方砖纹样"],
+      "unconfirmedProperties": ["水深", "是否安全可步行", "扶手材质与承载能力", "后方空间是否属于图1/3/4", "精确长度"]
+    },
+    {
+      "nodeId": "pictured-round-arch-water-passage",
+      "descriptorIsNotSourceRegionName": true,
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+      "localFile": "<BACKROOM_ROOT>/.cache/source-images/402ff420db8df6bc036614b4ea5b9e673d8d77bb1c3b9e93840c21c67acc5f7b.img",
+      "sha256": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+      "width": 1748, "height": 2480,
+      "visibleProperties": ["一连串圆形拱洞沿水道延伸", "拱面、墙面、顶面可见方砖网格", "左侧有露出水面的短台阶", "蓝绿色水面有可见波纹与光的倒影", "最远处圆拱后明显较暗"],
+      "unconfirmedProperties": ["远处通向哪个区域", "水深", "台阶是否可通往安全平台", "是否连图2扶手廊道", "拱洞画外总数量"]
+    },
+    {
+      "nodeId": "pictured-vaulted-pool-room",
+      "descriptorIsNotSourceRegionName": true,
+      "imageUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+      "localFile": "<BACKROOM_ROOT>/.cache/source-images/6070605141cb9a23d22f9d041b0ac8004b0564e1c4004b4b6113a6ce5e4234d4.img",
+      "sha256": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+      "width": 1748, "height": 1996,
+      "visibleProperties": ["前景为很暗的拱形开口", "后方水池边缘呈弧形", "顶面是弯曲的穹顶形方砖面", "对面有多个拱形开口和亮斑", "前方有向水中延伸的下水扶梯和两条扶手", "蓝绿色水面反射亮处"],
+      "unconfirmedProperties": ["水池是否严格正圆", "池深", "扶梯是否通往深水", "开口背后是否相邻其他三图", "亮处是否为外部日光或窗口"]
+    }
+  ],
+  "routeUseConditions": [
+    "Stationary observation: select only media matching the one bound local scene; the four files are not same-scene camera angles",
+    "Exploration/movement: different-node pictures are possible only when program-settled itinerary contains those nodes and establishes a permitted connecting edge",
+    "Direct adjacency is not proved by image ordering; use the source's general connection rule only for explicit program instantiation, never claim the original page supplies a fixed map",
+    "A descent into deep water remains a separate conditioned transition with equipment/risk constraints; the existence of pictured stairs does not authorize it",
+    "Apply attribution/license obligations in the product before reuse; retain all resolution, pixel, person, watermark and text consistency checks"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "at": "2026-09-15T01:28:30.574Z",
+  "networkCalls": 0,
+  "modelCalls": 0,
+  "hydratedMs": 91,
+  "poolMs": 29,
+  "results": [
+    {
+      "slug": "level-189",
+      "elapsedMs": 72,
+      "chars": 7548,
+      "entities": [
+        "收银员",
+        "助手",
+        "未分类实体"
+      ]
+    },
+    {
+      "slug": "level-c-1235",
+      "elapsedMs": 80,
+      "chars": 3458,
+      "entities": []
+    },
+    {
+      "slug": "level-c-11",
+      "elapsedMs": 47,
+      "chars": 4045,
+      "entities": []
+    },
+    {
+      "slug": "level-37",
+      "elapsedMs": 37,
+      "chars": 3214,
+      "entities": []
+    }
+  ],
+  "coverage": {
+    "total": 200,
+    "archived": 194,
+    "missing": [
+      "level-c-396",
+      "level-296",
+      "level-c-1586",
+      "level-c-804",
+      "level-c-341",
+      "level-c-168"
+    ],
+    "chars": 681500,
+    "imageLinks": 605
+  },
+  "readyOpeningLevels": 135,
+  "shuffleBagUnique": 135
+}
