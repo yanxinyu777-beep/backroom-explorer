@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "reports": [
+    {
+      "scenario": "image-resume",
+      "passed": true,
+      "entryEndpointRequests": 1,
+      "writerServiceInvocations": 1,
+      "imageRequests": 2,
+      "sameOperation": true,
+      "oldSaveUnchangedDuringFailureAndReload": true,
+      "explorationTurnsAdded": 0,
+      "sourceModelsRequested": 0,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false,
+      "note": "Synthetic UI flow only; no real player profile or save was read."
+    },
+    {
+      "scenario": "lost-complete",
+      "passed": true,
+      "entryEndpointRequests": 2,
+      "writerServiceInvocations": 1,
+      "imageRequests": 1,
+      "sameOperation": true,
+      "oldSaveUnchangedDuringFailureAndReload": true,
+      "explorationTurnsAdded": 0,
+      "sourceModelsRequested": 0,
+      "realTextModelsRequested": 0,
+      "realImageModelsRequested": 0,
+      "realVisionModelsRequested": 0,
+      "externalRequests": 0,
+      "proseOrPixelAcceptance": false,
+      "note": "Synthetic UI flow only; no real player profile or save was read."
+    },
+    {
+      "scenario": "exhausted-image-review",
+      "passed": true,
+      "oldLevelAndSaveUnchanged": true,
+      "imageRequests": 2,
+      "canStayInOriginalLevel": true,
+      "resultReplayOnly": true,
+      "noExtraPostAfterClosure": true,
+      "modelCalls": 0,
+      "externalRequests": 0
+    }
+  ],
+  "protectedFilesUnchanged": true,
+  "protectedFiles": [
+    ".cache/generation-ledger.json",
+    ".cache/story-memory.json"
+  ]
+}

@@ -1,0 +1,1570 @@
+{
+  "at": "2026-10-04T12:44:16.567Z",
+  "requested": "level-37",
+  "stages": [
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 1,
+      "finishReason": "unknown",
+      "promptTokens": 630,
+      "completionTokens": 530,
+      "returnedHan": 653
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor"
+      ]
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 2,
+      "finishReason": "unknown",
+      "promptTokens": 361,
+      "completionTokens": 85,
+      "returnedHan": 106
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": true,
+      "reason": "quality_passed",
+      "improved": [
+        "narrative_under_literary_floor"
+      ],
+      "regressed": []
+    },
+    {
+      "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "enriching",
+      "message": "正在补充场景信息..."
+    }
+  ],
+  "imageAttempts": [],
+  "completed": true,
+  "error": null,
+  "textComplete": true,
+  "state": {
+    "turnId": "9910ac5c-1f9f-4af7-81eb-850c4d8c39bf",
+    "runId": "41c9d15a-d126-42a8-afdd-169875d8c7c9",
+    "player": {
+      "hp": 100,
+      "sanity": 86,
+      "energy": 78,
+      "hydration": 74
+    },
+    "inventory": [
+      {
+        "name": "手电筒",
+        "qty": 1,
+        "detail": "照亮局部黑暗区域。"
+      },
+      {
+        "name": "杏仁水",
+        "qty": 2,
+        "detail": "补充水分并稳定精神状态。"
+      },
+      {
+        "name": "绷带",
+        "qty": 1,
+        "detail": "处理轻度创伤。"
+      },
+      {
+        "name": "旧笔记本",
+        "qty": 1,
+        "detail": "记录路线、标记与异常规律。"
+      },
+      {
+        "name": "短铅笔",
+        "qty": 1,
+        "detail": "配合旧笔记本记录刻度、路线和异常变化。"
+      },
+      {
+        "name": "备用电池",
+        "qty": 2,
+        "detail": "为手电与小型设备供电。"
+      }
+    ],
+    "currentLevel": {
+      "slug": "level-37",
+      "label": "Level 37",
+      "alias": "崇高",
+      "title": "Level 37 - “崇高”",
+      "difficulty": "孤立水域 / 心理诱导",
+      "survivalDifficulty": "Class 2",
+      "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+      "summary": [
+        "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+        "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+        "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。"
+      ],
+      "summarySource": "wiki",
+      "blocks": [
+        "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+        "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备……",
+        "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+        "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+        "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+        "Level 37中似乎完全缺乏生命迹象。在该层级中，没有任何人报告称遇到了实体或其他流浪者；这有可能是因为Level 37中存在着一种未知的隔离属性，也有可能是因为该层级庞大得难以想象，导致两个生物在其内几乎不可能相遇。直到取得更多发现之前，该层级都将被划分为生命绝迹的区域。",
+        "该层级缺乏建立哨点的必要、存在可能的隔离属性，且其地形也难以建造长期的聚居点，因此Level 37中并不存在任何前哨站。且该层级的规模过于巨大，又难以维持生命，导致这里没有愿意搭设永久性居所的居民。此外，该层级内部的声音异常也会使建立社区十分困难。",
+        "据信，以下文本应为某个未知流浪者的日记，现已逐字转录。这段文本在流浪者之间广为流传，尤其是在那些以自由奔放著称的探索团体中：他们用这段文本抒发探索后室异常的欲望。因其知名度较高，现将之收录入档案中。"
+      ],
+      "loreSource": {
+        "version": "lore-v3-complete-dom-archive",
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "entries": [
+          {
+            "section": [],
+            "text": "你逐渐感到平静。"
+          },
+          {
+            "section": [],
+            "text": "生存难度："
+          },
+          {
+            "section": [],
+            "text": "等级 0"
+          },
+          {
+            "section": [],
+            "text": "安全"
+          },
+          {
+            "section": [],
+            "text": "不稳定"
+          },
+          {
+            "section": [],
+            "text": "实体绝迹"
+          },
+          {
+            "section": [],
+            "text": "一张Level 37的照片。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "Level 37的另一张照片。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "水波在走廊中荡漾。"
+          },
+          {
+            "section": [
+              "实体"
+            ],
+            "text": "Level 37中似乎完全缺乏生命迹象。在该层级中，没有任何人报告称遇到了实体或其他流浪者；这有可能是因为Level 37中存在着一种未知的隔离属性，也有可能是因为该层级庞大得难以想象，导致两个生物在其内几乎不可能相遇。直到取得更多发现之前，该层级都将被划分为生命绝迹的区域。"
+          },
+          {
+            "section": [
+              "基地、前哨与社区"
+            ],
+            "text": "该层级缺乏建立哨点的必要、存在可能的隔离属性，且其地形也难以建造长期的聚居点，因此Level 37中并不存在任何前哨站。且该层级的规模过于巨大，又难以维持生命，导致这里没有愿意搭设永久性居所的居民。此外，该层级内部的声音异常也会使建立社区十分困难。"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "据信，以下文本应为某个未知流浪者的日记，现已逐字转录。这段文本在流浪者之间广为流传，尤其是在那些以自由奔放著称的探索团体中：他们用这段文本抒发探索后室异常的欲望。因其知名度较高，现将之收录入档案中。"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "笔记复原："
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "我的冥思"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "在这场无穷无尽的探索之旅中，我走过了数不胜数的地方。而现在，我似乎终于抵达了一处孤僻之所。无尽的厅室、昏暗的长廊、空旷的建筑……这些我早就习以为常。然而，在这里，我在混沌与迷惘的风暴中发现了第一处落脚点——一片宁静之所，我终于能够在此歇息一会儿。我从未见过这般的建筑：明亮的房间，湛蓝的水池，轻柔地像是拥抱一般环绕在我的身边。墙上、地上，铺满了洁白的瓷砖。光线在其间折射，使得每一个角落都能够被光辉触及。"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "这些地方并不像现实一般界限分明——它们都是某人精神的宏观体现，是他们情绪的倒影；它们扭曲着、拙劣地模仿着现实，但其实不过是某个人意识中对现实概念的延伸，不过是在日复一日平凡生活中绝不会被提及的妄想。深入妄想，正如同游历梦境。我还不知道这里的探索是否永无止境，但我相信这些地方都是经历过它们之人脑中自成的臆念，正是他们的情感维持着这些空间的存在——情绪、思维，便是这方世界滋生、稳固的力量源泉。除了我们的想象，再也没有什么地方能出现这样的建筑；这正是为何穿梭其间时，我们总能感受到无边的孤独。它们是创造者抛诸脑后的遐想，无比熟悉，但又无比陌生。"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "我决定称它们为“景”。泡影般的世界接连划过，我沿着序列在其中穿行，如同是一场梦幻的旅程。只要做好了准备、放平了心态，任谁都能轻易退出这场旅程；然而想要沉浸其中却绝非易事，尤其是当你身处循环的回廊与破旧的办公室，却又不得不在荒谬的几何结构之间夺命狂奔之时。在忘却逻辑、拥抱异常之后，这些地方便成为了你的一切。那些你从未想象过的空间，如今却成为了你全部的现实——很讽刺，不是吗？然而就算你真正适应了生活其中，它们也终有一天会展现出光怪陆离、让你熟悉得作呕的一面，褪下梦境的伪装，露出梦魇的真容。我承认这里很危险——无论如何，我都曾直面过这些危险——也承认，它们比起幻梦倒更像是梦魇；但是，这却只能让我感到更加兴奋。每一个“景”都有可能成为我的终点。这样的想法并没有使我畏惧，比起警告它反而更像是一种鼓励；在我头顶上高悬终有一日要降临的劫难就随它去吧，我只会面带微笑脚步轻盈地体验每一次旅程。也许我永远也不会在这场漫长的旅途中取得胜利，但只要我到死仍在走向未知，那么在弥留之际我就只会因这艰苦之旅的结束心满意足。"
+          },
+          {
+            "section": [
+              "附加信息"
+            ],
+            "text": "我偏题了。简而言之，这片“景”真正地折服了我。这里的特殊效应简直引人入胜；当有些人沉浸于此享受平静与祥和之时，其他人却无时无刻不恐惧着自己被下一个转角淹没。“那里藏着什么？”他们也许会这样想，“是一片荒芜，还是一份恶意？”也许一位探索者会在此踌躇不前，但另一位却感到了宁静悠远。每个个体之间的差异，这对我而言一直都是一个令人迷恋的论题。这片“景”中，既无瑕疵，也无缺憾。“泳池房”只是在展示它那惊人的美——错综复杂的设计，一片没有尽头的图卷，但其中的每块拼图却又各有韵味——难以言说的奇异，难以言说的完美。鬼斧神工。"
+          },
+          {
+            "section": [
+              "入口与出口"
+            ],
+            "text": "光线渗入了黑暗的角落。"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "入口"
+            ],
+            "text": "沉没在Level 58或Level 119的水中，有可能会使人出现在该层级；"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "入口"
+            ],
+            "text": "Level 233中铺有瓷砖的区域有小概率通往该层级；"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "入口"
+            ],
+            "text": "在少数情况下，Level 130的水下区域可以成为该层级的入口。"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "浸入Level 37的水中可能会使人进入Level 130内的泳池；"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "该层级内封闭、阴暗的隧道可能通往Level 43；"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "Level 37的走廊有小概率连接到Level 233中相同的走廊。"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "作者"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "egglord"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "指导"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "Sariastuff"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "译者"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "Ambersight"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "更多译作。"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "图像"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "所有图片均由u/AnarkyMusic制作，符合CC-BY-SA 4.0协议。"
+          },
+          {
+            "section": [
+              "入口与出口",
+              "出口"
+            ],
+            "text": "« Level 36 | Level 37 | Level 38 »"
+          }
+        ],
+        "chars": 3214,
+        "truncated": false,
+        "links": [
+          {
+            "text": "Level 58",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-58"
+          },
+          {
+            "text": "Level 119",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-119"
+          },
+          {
+            "text": "Level 233",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-233"
+          },
+          {
+            "text": "Level 130",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-130"
+          },
+          {
+            "text": "Level 130",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-130"
+          },
+          {
+            "text": "Level 43",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-43"
+          },
+          {
+            "text": "Level 233",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-233"
+          },
+          {
+            "text": "",
+            "url": "http://www.wikidot.com/user:info/egglord"
+          },
+          {
+            "text": "egglord",
+            "url": "http://www.wikidot.com/user:info/egglord"
+          },
+          {
+            "text": "",
+            "url": "http://www.wikidot.com/user:info/sariastuff"
+          },
+          {
+            "text": "Sariastuff",
+            "url": "http://www.wikidot.com/user:info/sariastuff"
+          },
+          {
+            "text": "",
+            "url": "http://www.wikidot.com/user:info/ambersight"
+          },
+          {
+            "text": "Ambersight",
+            "url": "http://www.wikidot.com/user:info/ambersight"
+          },
+          {
+            "text": "更多译作。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/author:ambersight"
+          },
+          {
+            "text": "u/AnarkyMusic",
+            "url": "https://www.instagram.com/anarky.3d/"
+          },
+          {
+            "text": "Level 36",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-36"
+          },
+          {
+            "text": "Level 38",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-38"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+            "caption": "一张Level 37的照片。"
+          },
+          {
+            "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+            "caption": "Level 37的另一张照片。"
+          },
+          {
+            "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+            "caption": "水波在走廊中荡漾。"
+          },
+          {
+            "url": "http://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+            "caption": "光线渗入了黑暗的角落。"
+          }
+        ],
+        "license": "",
+        "transport": {
+          "canonicalUrl": "https://backrooms-wiki-cn.wikidot.com/level-37",
+          "fetchedUrl": "https://brcn.backroomswiki.cn/level-37",
+          "via": "cn-readonly-proxy",
+          "fetchedAt": "2026-10-04T12:17:48.243Z",
+          "elapsedMs": 1558,
+          "title": "Level 37 - “崇高”"
+        }
+      },
+      "sources": {
+        "primary": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "supplementary": []
+      },
+      "gallery": [
+        {
+          "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+          "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-1.jpg",
+          "caption": "一张Level 37的照片。",
+          "source": "wiki"
+        },
+        {
+          "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+          "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-3.jpg",
+          "caption": "Level 37的另一张照片。",
+          "source": "wiki"
+        },
+        {
+          "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+          "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-2.jpg",
+          "caption": "水波在走廊中荡漾。",
+          "source": "wiki"
+        },
+        {
+          "rawUrl": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+          "url": "https://backrooms-wiki.wdfiles.com/local--files/level-37/Poolrooms-4.jpg",
+          "caption": "光线渗入了黑暗的角落。",
+          "source": "wiki"
+        }
+      ],
+      "visualPrompt": "poolrooms, white ceramic tiles, turquoise water, reflected light, dreamlike liminal photography",
+      "openingActions": [
+        "核对相邻房间结构差异",
+        "核对走廊转折与固定参照",
+        "检查墙面留下的差异",
+        "观察天花板光线变化"
+      ],
+      "hazards": [
+        "深水风险"
+      ],
+      "entities": [],
+      "finds": [],
+      "groups": [],
+      "sourceContract": {
+        "version": "2026-10-04.source.v15-attributed-object-evidence",
+        "corpusHash": "e504910e683867d64c68c50888e949b634fb20c0",
+        "entities": [],
+        "portableItems": [],
+        "hazards": [
+          "深水风险"
+        ],
+        "organizations": [],
+        "operableObjects": [
+          "房间",
+          "走廊",
+          "墙面",
+          "天花板",
+          "地面",
+          "瓷砖",
+          "建筑",
+          "水池",
+          "平台",
+          "楼梯",
+          "入口",
+          "水面"
+        ],
+        "visualCues": [
+          "房间",
+          "走廊",
+          "墙面",
+          "天花板",
+          "地面",
+          "瓷砖",
+          "建筑",
+          "水池"
+        ],
+        "spatialAnchors": [
+          "房间",
+          "走廊",
+          "墙面",
+          "天花板",
+          "地面",
+          "瓷砖"
+        ],
+        "pathObjects": [
+          "房间",
+          "走廊",
+          "建筑",
+          "平台",
+          "楼梯",
+          "入口"
+        ],
+        "openingActions": [
+          "核对相邻房间结构差异",
+          "核对走廊转折与固定参照",
+          "检查墙面留下的差异",
+          "观察天花板光线变化"
+        ],
+        "evidence": [
+          {
+            "kind": "hazard",
+            "canonical": "深水风险",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。",
+            "charStart": 585,
+            "charEnd": 631,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "房间",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+            "charStart": 9,
+            "charEnd": 50,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "走廊",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+            "charStart": 9,
+            "charEnd": 50,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "墙面",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+            "charStart": 151,
+            "charEnd": 190,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "天花板",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+            "charStart": 151,
+            "charEnd": 190,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "地面",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+            "charStart": 151,
+            "charEnd": 190,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "瓷砖",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；",
+            "charStart": 151,
+            "charEnd": 190,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "建筑",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。",
+            "charStart": 301,
+            "charEnd": 341,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "水池",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。",
+            "charStart": 371,
+            "charEnd": 415,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "平台",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "而在更开阔的区域，则缺乏供人驻足的平台。",
+            "charStart": 475,
+            "charEnd": 495,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "楼梯",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。",
+            "charStart": 531,
+            "charEnd": 559,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "入口",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-37",
+            "excerpt": "通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。",
+            "charStart": 559,
+            "charEnd": 585,
+            "polarity": "positive"
+          }
+        ]
+      },
+      "semanticContract": {
+        "version": "2026-07-27.contract.v3",
+        "domain": "water",
+        "domainLabel": "水域未知",
+        "confidence": 99,
+        "evidence": [
+          "fixed:level-37"
+        ],
+        "anchorLines": [
+          "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调……",
+          "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入……",
+          "研究表明，Level 37的水体中存在泻盐（硫酸镁）的痕迹。当人体长期暴露于这种化合物时，会感到自然的放松感，包括肌肉的舒张与身体疼痛的减缓。除此以外，水体内还发现了数种未知的化合物。直到本档案撰写之时，研究者们依旧未能查明这些物质的来源与特性，但鉴于它们与上述的泻盐一同出现，可以推测这些物质皆可通过某种异常方法增强水体的放松效果。",
+          "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。"
+        ],
+        "domainRequiredCues": [],
+        "mustIncludeCues": [
+          "深水风险",
+          "房间",
+          "走廊",
+          "墙面",
+          "天花板"
+        ],
+        "forbiddenCues": [
+          "中庭",
+          "店铺",
+          "柜台",
+          "收银台",
+          "扶梯"
+        ],
+        "imageKeywords": [
+          "房间",
+          "走廊",
+          "墙面",
+          "天花板",
+          "地面",
+          "瓷砖",
+          "建筑",
+          "水池"
+        ],
+        "preferredActions": [
+          "核对相邻房间结构差异",
+          "核对走廊转折与固定参照",
+          "检查墙面留下的差异"
+        ],
+        "survivalDifficulty": "Class 2"
+      },
+      "levelIntro": [
+        "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。这里的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁。",
+        "主要材质包括瓷砖。这里的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。",
+        "在“异常”这一点上，每一个房间都是相同的。这里的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。"
+      ],
+      "levelIntroVersion": "facts-v11-unified-runtime-entry",
+      "playability": {
+        "playable": true,
+        "category": "safe-haven",
+        "reason": "安全层级，适合休息和探索",
+        "checks": {
+          "isTimeAnomalous": false,
+          "isObservationLimited": false,
+          "isPureNarrative": false,
+          "isInstantDeath": false,
+          "hasActionSpace": true
+        },
+        "source": "auto"
+      },
+      "levelIntroSections": [
+        {
+          "id": "space",
+          "label": "空间概貌",
+          "items": [
+            {
+              "text": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。",
+              "context": "",
+              "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "context": "",
+              "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "sensory",
+          "label": "环境与感官",
+          "items": [
+            {
+              "text": "所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+              "context": "",
+              "evidence": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 7,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。",
+              "context": "",
+              "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "Level 37中的声音会受到严重的干扰。",
+              "context": "",
+              "evidence": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 12,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "anomaly",
+          "label": "规则与特性",
+          "items": [
+            {
+              "text": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。",
+              "context": "",
+              "evidence": "Level 37由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。该层级内的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁；而其他房间则呈现出了怪诞的结构，要么缺乏明确的设计理念，要么宽阔无比。然而，在“异常”这一点上，每一个房间都是相同的。该层级内的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色；唯一的例外就是水体呈现出的蓝绿色调。所有瓷砖都诡异地光洁如新，每一块都毫无区别，闪亮的瓷面上没有哪怕一条裂纹。所有破坏这些瓷砖的尝试最终都证明，它们几乎坚不可摧；因此，以现有的技术，不可能通过钻开墙面来快捷地穿过该层级。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 7,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。",
+              "context": "",
+              "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+              "context": "",
+              "evidence": "有趣的是，整个Level 37内的液体表面均荡漾着轻微而永不停歇的涟漪，但却无法找到它们出现的原因。这些涟漪可能是从该层级内的某一点发出的，也可能是水体自身的特性——现有的理论提出，由于层级的规模过于庞大，其内部很可能存在着自己的潮汐力。这是在后室的其他层级中从未出现过的现象。值得注意的是，水体的温度恒定在不冷不热的程度，即使在光线无法触及的黑暗角落也是如此。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 11,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。",
+              "context": "",
+              "evidence": "Level 37中的声音会受到严重的干扰。例如，层级内部的环境噪音突然减小，水波不再发出应有的荡漾声，且人声也受到了“消音”，变得“十分沉闷”。据推测，这一异常很有可能是水声导致的。该层级内部的水声表现得极不寻常。在大部分探索中，流浪者都报告称这里的水波安静祥和，几乎能使人感到镇静；而在少数报告中，水声会突然变大，并淹没其他声音。出现这一效应的原因目前仍在调查中，但是至今为止都未取得可靠的结论。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 12,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "risk",
+          "label": "风险与生存",
+          "items": [
+            {
+              "text": "倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。",
+              "context": "",
+              "evidence": "Level 37的建筑结构多变，但却自有章法，使得其在混乱之中又表现出某种秩序。该层级内的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。尽管不同区域的作用难以确认，但显然，它们远大于标准尺寸的建筑规格绝非是普通泳池所需要的。Level 37内部异常的几何构造使得它难以拥有任何所谓的“作用”：在某些区域，会有柱子从水下伸出，其数量之多难以统计；而在更开阔的区域，则缺乏供人驻足的平台。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。有一些阶梯径直通向水底，似乎暗示着本层级曾一度未被淹没。通往水底深处的入口通常表现为螺旋阶梯、或是水下深井。强烈不建议任何流浪者尝试探索深水，微弱的照明条件与尚不清晰的环境性质都将带来难以避免的风险。倘若未佩戴相应装备，流浪者在该层级的深水中很容易迷失、甚至溺死。有许多理论和猜想试图解释这些古怪结构存在的原因，但没有一个能够自圆其说。目前为止，没有人能够说明为何该层级内的建筑风格如此混乱，也无人清楚这些房间为何会被这样设计。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "levelIntroContractVersion": 13,
+      "levelIntroSource": {
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-37",
+        "label": "中文后室 Wikidot",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "a58338e600b341538c6ba181a95d98ed8d5781add8b664cd024ff3ffe29995c9",
+        "partial": false,
+        "region": ""
+      },
+      "sceneScope": null
+    },
+    "turnCount": 0,
+    "levelTurn": 0,
+    "elapsedMinutes": 0,
+    "transitionWindow": {
+      "soft": 4,
+      "hard": 7
+    },
+    "visitedLevels": [
+      {
+        "slug": "level-37",
+        "title": "Level 37 - “崇高”",
+        "visits": 1
+      }
+    ],
+    "discovered": {
+      "entities": [],
+      "organizations": [],
+      "items": []
+    },
+    "narrativeState": {
+      "mode": "rule-driven-v3",
+      "styleLabel": "偏移探索",
+      "focus": "墙面",
+      "lastOutcome": "参照增强，窗口缩短",
+      "tension": 58,
+      "clueDensity": 62,
+      "riskPreference": 50,
+      "momentum": 64,
+      "seed": "41c9d15a-d126-42a8-afdd-169875d8c7c9|level-37|0|0|83140390|bab632a4-61f2-42e1-be38-5acd591aa1d3|ns"
+    },
+    "visualContinuity": {
+      "anchor": "房间",
+      "position": "房间",
+      "lastAction": "观察刚刚切入后的周围环境",
+      "mainEvent": "尚未确认主异常",
+      "camera": "eye-level",
+      "lightSource": "ambient practical lights",
+      "orientation": "keep previous retreat line"
+    },
+    "difficultyCurve": {
+      "stage": "medium",
+      "stageLabel": "污染层",
+      "deathRisk": 24
+    },
+    "entityDirector": {
+      "entity": "",
+      "mode": "none",
+      "modeLabel": "无已确认实体活动",
+      "threat": 0,
+      "distance": "none",
+      "event": "",
+      "cue": ""
+    },
+    "levelObjectives": [],
+    "history": [],
+    "logs": [],
+    "gameMeters": {
+      "noiseLevel": 0,
+      "exposure": 0,
+      "entityAwareness": 0,
+      "consecutiveQuiet": 1,
+      "consecutiveExposed": 0,
+      "unresolvedHooks": []
+    },
+    "currentScene": {
+      "sceneTitle": "崇高",
+      "textContractVersion": 13,
+      "levelIntro": [
+        "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。这里的每个区域都有着截然不同的尺寸与结构：一些较小的房间构造简单，设计平滑整洁。",
+        "主要材质包括瓷砖。这里的墙壁、天花板与地面皆铺有相同的白色瓷砖，除此之外再没有任何其他颜色。光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。",
+        "在“异常”这一点上，每一个房间都是相同的。这里的不同区域之间以平滑的过渡相连，缺乏显著的可识别性。"
+      ],
+      "levelIntroVersion": 13,
+      "narrative": "脚一落地，鞋底就咯吱作响，目光已落到那片蓝绿色的水体上。\n\n水面不冷不热，像温吞的隔夜水。表面轻微起伏，总像有人刚刚把手探进去又抽走。四周的来历不明，涟漪却没有停下的意思。这温吞的水让人不自觉想绕着走，我自嘲：命只有一条，再渴也不跳进去。白瓷砖反射着暗光，站立片刻，后颈发凉。\n\n除了水的蓝绿，全留作死板的白。我咽下怨气，手心贴在瓷砖上，起了一层潮意。我明白缺装备进深水不是冒险，是送死，只能稳住脚跟，顺着边缘循线。把脚探出去半寸，我就被那种空落落的感觉拽住：再往里一寸，身体就交给了深水，而我连个救急的东西都没有。缺装备入水，不是冒险，是拿命去赌那条看不见的路。我盯着涟漪，心里只冒出一句：我还想留着这条命回去。手指抠紧白瓷砖的缝，一步都不敢再往前挪。\n\n水面上一直荡着轻微涟漪，几乎无声，只在目光里铺开细碎波纹。明明没有风，底下好像有看不见的动静，真实得让人心虚。黑暗角落的水体依然保持一样的温吞。\n\n某些区域，难以统计的柱子从水下静静伸出，影子随涟漪微动，像乱插的竹林，又像探险小说里布满机关的迷宫。原本平稳的情绪被搅乱，我不敢走神，想看清它们的位置，心里却盼着别数完。那种未知带来压迫，让人只想把的心思用在找路，回家吹空调，心里更添几分焦躁。\n\n微弱的照明只能照亮眼前一小圈，无法穿透深水，水下的环境仍像藏在夜里。也不敢去翻物品，脑子乱成团，行动不需要啰嗦，我只管尽量分辨去路，一步步稳住脚步，不去碰那些水，也不轻易前进，把力气留给未知。\n\n我想起办公楼保洁间里，我把湿手套搭在电暖器旁的纸箱上，门外还有人抱怨空调太热。那点抱怨听来烦人，却证明整栋楼里还有许多活人。\n\n水声依旧微得几乎听不见，我盯着退路边缘，迟迟没有向前。",
+      "situation": "脚一落地，鞋底就咯吱作响，目光已落到那片蓝绿色的水体上；这温吞的水让人不自觉想绕着走，我自嘲：命只有一条，再渴也不跳进去。表面轻微起伏，总像有人刚刚把手探进去又抽走；白瓷砖反射着暗光，站立片刻，后颈发凉。四周的来历不明，涟漪却没有停下的意思；我咽下怨气，手心贴在瓷砖上，起了一层潮意。",
+      "statusText": "观察刚刚切入后的周围环境：已看清刚刚切入后的周围环境当前显露的样貌",
+      "primaryAnomaly": "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+      "secondaryAnomaly": "",
+      "temporaryAnchor": "已看清刚刚切入后的周围环境当前显露的样貌",
+      "changed": [
+        "已看清刚刚切入后的周围环境当前显露的样貌",
+        "花费了这段时间；未确认新的伤势或身体不适"
+      ],
+      "evidenceLoop": {
+        "fact": "已看清刚刚切入后的周围环境当前显露的样貌",
+        "sensation": "刚刚切入后的周围环境给出的可验证反馈",
+        "inference": "本回合没有新增未解问题",
+        "actionSpace": "搜索房间周边已有的路线与物件；穿过走廊确认另一侧空间；取出手电筒，留在原地"
+      },
+      "entityBehavior": {},
+      "stateDelta": {
+        "stamina": "消耗",
+        "risk": "按本回合结算更新",
+        "clues": "获得一条可利用事实"
+      },
+      "imagePromptText": "",
+      "imagePrompts": [
+        "Backrooms Level 37 崇高. Scene token kmmfy-a. Wide establishing frame after action \"观察刚刚切入后的周围环境\". Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. Keep the verified anchor \"房间\".",
+        "Backrooms Level 37. Scene token kmmfy-b. Medium view of the same verified scene after the resolved action. Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. Do not invent evidence of progression.",
+        "Backrooms Level 37. Scene token kmmfy-c. Alternate route perspective matching the narrative. Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. No unsourced clue, threat, footprint, marker, damage, or moved object."
+      ],
+      "sceneImages": [],
+      "suggestedActions": [
+        "搜索房间周边已有的路线与物件",
+        "穿过走廊确认另一侧空间",
+        "取出手电筒，留在原地"
+      ],
+      "effects": {
+        "hp": 0,
+        "sanity": 0,
+        "energy": -1,
+        "hydration": 0
+      },
+      "feedbackSummary": "已看清刚刚切入后的周围环境当前显露的样貌；花费了这段时间；未确认新的伤势或身体不适",
+      "unresolvedHook": "",
+      "inventoryChanges": [],
+      "discoveries": {
+        "entities": [],
+        "organizations": [],
+        "items": []
+      },
+      "danger": "medium",
+      "death": false,
+      "deathReason": "",
+      "recommendTransition": false,
+      "transitionHint": "",
+      "timeAdvanceMinutes": 20,
+      "impressionQuote": "水声依旧微得几乎听不见，我盯着退路边缘，迟迟没有向前",
+      "entityStatus": {
+        "entity": "",
+        "mode": "none",
+        "modeLabel": "无已确认实体活动",
+        "threat": 0,
+        "distance": "none",
+        "event": "",
+        "cue": ""
+      },
+      "actionFeedback": {
+        "summary": "已看清刚刚切入后的周围环境当前显露的样貌；花费了这段时间；未确认新的伤势或身体不适",
+        "noise": {
+          "label": "噪声",
+          "value": 0,
+          "state": "可控",
+          "detail": "本轮没有形成可累计的声音暴露。"
+        },
+        "exposure": {
+          "label": "暴露",
+          "value": 0,
+          "state": "中等",
+          "detail": "当前没有实体活动证据；此值只记录环境可见性。"
+        },
+        "gain": {
+          "label": "收效",
+          "value": 58,
+          "state": "有限",
+          "detail": "本轮只取得有限的现场信息。"
+        },
+        "time": {
+          "label": "时间",
+          "value": 56,
+          "state": "尚可",
+          "detail": "时间继续推进，但不预设环境一定发生变化。"
+        }
+      },
+      "narrativeState": {
+        "mode": "rule-driven-v3",
+        "styleLabel": "偏移探索",
+        "focus": "墙面",
+        "lastOutcome": "参照增强，窗口缩短",
+        "tension": 58,
+        "clueDensity": 62,
+        "riskPreference": 50,
+        "momentum": 64,
+        "seed": "41c9d15a-d126-42a8-afdd-169875d8c7c9|level-37|0|0|83140390|bab632a4-61f2-42e1-be38-5acd591aa1d3|ns"
+      },
+      "visualContinuity": {
+        "anchor": "已看清刚刚切入后的周围环境当前显露的样貌",
+        "position": "已看清刚刚切入后的周围环境当前显露的样貌",
+        "lastAction": "观察刚刚切入后的周围环境",
+        "mainEvent": "这里由无数广阔的房间与走廊相连而成，整个层级中均流淌着微波起伏的温水。",
+        "camera": "eye-level",
+        "lightSource": "ambient practical lights",
+        "orientation": "keep previous retreat line"
+      },
+      "difficultyCurve": {
+        "stage": "medium",
+        "stageLabel": "污染层",
+        "deathRisk": 24
+      },
+      "textQuality": {
+        "score": 93,
+        "passed": true,
+        "validatorVersion": "scene-source-role-repair-v10",
+        "errors": [],
+        "warnings": [
+          "narrative_below_target",
+          "simile_overuse"
+        ]
+      },
+      "gameMeters": {
+        "noiseLevel": 0,
+        "exposure": 0,
+        "entityAwareness": 0,
+        "consecutiveQuiet": 1,
+        "consecutiveExposed": 0,
+        "unresolvedHooks": []
+      },
+      "turnEvents": []
+    },
+    "turnEvents": []
+  },
+  "slug": "level-37",
+  "han": 625,
+  "continuation": {
+    "action": "观察水面与光线",
+    "state": {
+      "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+      "scene": {
+        "sceneTitle": "崇高",
+        "textContractVersion": 13,
+        "levelIntro": [],
+        "levelIntroVersion": 13,
+        "narrative": "我抬起眼，看着这片被温水铺满的广阔空间，光线从不规律的角度斜斜刺入。\n\n水面一直荡着来历不明的轻微涟漪，几乎无声。墙、顶与地面均铺着白瓷砖，水体是唯一的蓝绿色。感觉全身的力气都被这恒定的温度给化开了，没有汗，也不觉着冷，只是骨缝里透出一股无从发泄的酸乏。平时下班好歹能踩在地板上，现在却防着脚下打滑。\n\n顺着水流远望，一些阶梯径直通向水底，黑黢黢的看不到底。我盯着那些阶梯，胃里没来由地一阵紧缩。我就想按时回家，跟家里人吃顿普通的热乎饭，哪怕是简单下一碗挂面，撒点葱花也算是个交代。眼下投进眼里的却全是这样的未知数，每一级台阶都像是个能把人拽进死胡同的陷阱，连个可以踏实踩下去的落脚点都找不到。\n\n在更深处的幽暗处，会有柱子从水下伸出，其数量之多难以统计。它们毫无规律地戳在那里，像是些冷冰冰的暗桩。我的手在身侧不自觉地紧了紧，压根不敢往水里多探半寸。我顾不上自嘲胆子小，只盼着定下神慢慢找路，别在半道上出什么岔子。\n\n我放缓了呼吸，不去想水的深浅，只盼着早点离开这不着边际的所在。光线角度不一，某些区域大片黑暗，一丝光亮透不进去，连自己的手指头都看不清。缺少装备进入深水，容易迷路或溺亡，黑暗像把出路悄悄抹掉。\n\n温水顺着身体轮廓起伏，既不拖累，也谈不上温度。我不不去碰水面，手垂在身侧，只听见自己不稳当的呼吸。此刻喉咙发干，想喝口热茶，可毛巾已不知去向，连咽口水都得小心翼翼。我尽量稳住心神，不把这份干渴放大，只当是水中久站后的寻常反应。\n\n我想起雨夜的公交站里，廉价雨伞不断往鞋里漏水，车灯隔着雨幕一辆辆擦过去。那时候整个人冻得直哆嗦，却知道熬过这一阵就能钻进干爽被窝，死掉的心气儿还有处可安放，不像现在漫无边际找不到落脚处。\n\n在那片没光的地方，水面依旧安静地抖着波纹，将周围的白瓷砖隐约映成蓝绿。一根水下的柱子顶着水面，缓慢起伏的波谷间偶尔闪过微光，然后就暗下去了。",
+        "situation": "我抬起眼，看着这片被温水铺满的广阔空间，光线从不规律的角度斜斜刺入；感觉全身的力气都被这恒定的温度给化开了，没有汗，也不觉着冷，只是骨缝里透出一股无从发泄的酸乏。水面一直荡着来历不明的轻微涟漪，几乎无声；平时下班好歹能踩在地板上，现在却防着脚下打滑。墙、顶与地面均铺着白瓷砖，水体是唯一的蓝绿色。",
+        "statusText": "观察水面与光线：已看清水面与光线：光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中",
+        "primaryAnomaly": "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。",
+        "secondaryAnomaly": "",
+        "temporaryAnchor": "深水",
+        "changed": [
+          "已看清水面与光线：光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中",
+          "花费了这段时间；未确认新的伤势或身体不适"
+        ],
+        "evidenceLoop": {
+          "fact": "已看清水面与光线：光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中",
+          "sensation": "水面与光线给出的可验证反馈",
+          "inference": "本回合没有新增未解问题",
+          "actionSpace": "寻找房间周围明确存在的出口或资源；沿走廊移动到下一参照；取出手电筒，留在原地"
+        },
+        "entityBehavior": {},
+        "stateDelta": {
+          "stamina": "消耗",
+          "risk": "按本回合结算更新",
+          "clues": "获得一条可利用事实"
+        },
+        "imagePromptText": "",
+        "imagePrompts": [
+          "Backrooms Level 37 崇高. Scene token 1he3um0-a. Wide establishing frame after action \"观察水面与光线\". Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. Keep the verified anchor \"房间\".",
+          "Backrooms Level 37. Scene token 1he3um0-b. Medium view of the same verified scene after the resolved action. Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. Do not invent evidence of progression.",
+          "Backrooms Level 37. Scene token 1he3um0-c. Alternate route perspective matching the narrative. Only depict these source-backed visible objects: 房间, 走廊, 墙面, 天花板, 地面, 瓷砖, 建筑, 水池, 平台, 楼梯, 入口, 水面. No unsourced clue, threat, footprint, marker, damage, or moved object."
+        ],
+        "sceneImages": [],
+        "suggestedActions": [
+          "寻找房间周围明确存在的出口或资源",
+          "沿走廊移动到下一参照",
+          "取出手电筒，留在原地"
+        ],
+        "effects": {
+          "hp": 0,
+          "sanity": 0,
+          "energy": -1,
+          "hydration": 0
+        },
+        "feedbackSummary": "已看清水面与光线：光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中；花费了这段时间；未确认新的伤势或身体不适",
+        "unresolvedHook": "",
+        "inventoryChanges": [],
+        "discoveries": {
+          "entities": [],
+          "organizations": [],
+          "items": []
+        },
+        "danger": "medium",
+        "death": false,
+        "deathReason": "",
+        "recommendTransition": false,
+        "transitionHint": "",
+        "timeAdvanceMinutes": 20,
+        "impressionQuote": "一根水下的柱子顶着水面，缓慢起伏的波谷间偶尔闪过微光，然后就暗下去了",
+        "entityStatus": {
+          "entity": "",
+          "mode": "none",
+          "modeLabel": "无已确认实体活动",
+          "threat": 0,
+          "distance": "none",
+          "event": "",
+          "cue": ""
+        },
+        "actionFeedback": {
+          "summary": "已看清水面与光线：光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中；花费了这段时间；未确认新的伤势或身体不适",
+          "noise": {
+            "label": "噪声",
+            "value": 0,
+            "state": "可控",
+            "detail": "本轮没有形成可累计的声音暴露。"
+          },
+          "exposure": {
+            "label": "暴露",
+            "value": 0,
+            "state": "中等",
+            "detail": "当前没有实体活动证据；此值只记录环境可见性。"
+          },
+          "gain": {
+            "label": "收效",
+            "value": 58,
+            "state": "有限",
+            "detail": "本轮只取得有限的现场信息。"
+          },
+          "time": {
+            "label": "时间",
+            "value": 56,
+            "state": "尚可",
+            "detail": "时间继续推进，但不预设环境一定发生变化。"
+          }
+        },
+        "narrativeState": {
+          "mode": "rule-driven-v3",
+          "styleLabel": "偏移探索",
+          "focus": "当前落脚处",
+          "lastOutcome": "参照增强，窗口缩短",
+          "tension": 58,
+          "clueDensity": 62,
+          "riskPreference": 50,
+          "momentum": 64,
+          "seed": "41c9d15a-d126-42a8-afdd-169875d8c7c9|level-37|0|0|2346839282|396f5464-803b-4197-9e42-ea2d5f27ed1d|ns"
+        },
+        "visualContinuity": {
+          "anchor": "深水",
+          "position": "深水",
+          "lastAction": "观察水面与光线",
+          "mainEvent": "光线从不规律的角度射入，随意地切割着空间，导致某些区域完全处于黑暗之中。",
+          "camera": "eye-level",
+          "lightSource": "ambient practical lights",
+          "orientation": "keep previous retreat line"
+        },
+        "difficultyCurve": {
+          "stage": "medium",
+          "stageLabel": "污染层",
+          "deathRisk": 24
+        },
+        "textQuality": {
+          "score": 100,
+          "passed": true,
+          "validatorVersion": "scene-source-role-repair-v10",
+          "errors": [],
+          "warnings": []
+        },
+        "gameMeters": {
+          "noiseLevel": 0,
+          "exposure": 0,
+          "entityAwareness": 0,
+          "consecutiveQuiet": 2,
+          "consecutiveExposed": 0,
+          "unresolvedHooks": []
+        },
+        "turnEvents": []
+      },
+      "rawModelScene": null,
+      "nextLevel": null,
+      "nextTransitionWindow": {
+        "soft": 4,
+        "hard": 7
+      },
+      "narrativeState": {
+        "mode": "rule-driven-v3",
+        "styleLabel": "偏移探索",
+        "focus": "当前落脚处",
+        "lastOutcome": "参照增强，窗口缩短",
+        "tension": 58,
+        "clueDensity": 62,
+        "riskPreference": 50,
+        "momentum": 64,
+        "seed": "41c9d15a-d126-42a8-afdd-169875d8c7c9|level-37|0|0|2346839282|396f5464-803b-4197-9e42-ea2d5f27ed1d|ns"
+      },
+      "visualContinuity": {
+        "anchor": "房间",
+        "position": "房间",
+        "lastAction": "观察水面与光线",
+        "mainEvent": "尚未确认主异常",
+        "camera": "eye-level",
+        "lightSource": "ambient practical lights",
+        "orientation": "keep previous retreat line"
+      },
+      "difficultyCurve": {
+        "stage": "medium",
+        "stageLabel": "污染层",
+        "deathRisk": 24
+      },
+      "entityDirector": {
+        "entity": "",
+        "mode": "none",
+        "modeLabel": "无已确认实体活动",
+        "threat": 0,
+        "distance": "none",
+        "event": "",
+        "cue": ""
+      },
+      "levelObjectives": [],
+      "gameMeters": {
+        "noiseLevel": 0,
+        "exposure": 0,
+        "entityAwareness": 0,
+        "consecutiveQuiet": 2,
+        "consecutiveExposed": 0,
+        "unresolvedHooks": []
+      },
+      "turnEvents": []
+    },
+    "stages": [
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "building_scene_card",
+        "message": "正在构建场景设计..."
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "generating_narrative",
+        "attempt": 1,
+        "message": "正在生成正文..."
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_call",
+        "attempt": 1,
+        "creativeUsed": 0,
+        "creativeLimit": 4,
+        "message": "正在撰写完整初稿…"
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_response",
+        "attempt": 1,
+        "finishReason": "unknown",
+        "promptTokens": 698,
+        "completionTokens": 371,
+        "returnedHan": 447
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "polishing",
+        "attempt": 2,
+        "message": "正在修订事实与段落组织；保留此前有效改进。",
+        "issues": [
+          "narrative_too_short",
+          "unsupported_scene_assertion",
+          "semantic_fact_restatement",
+          "unauthorized_relocation"
+        ]
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_call",
+        "attempt": 2,
+        "creativeUsed": 1,
+        "creativeLimit": 4,
+        "message": "正在修订不合格段落（本场面已调用2/4次）…"
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_response",
+        "attempt": 2,
+        "finishReason": "unknown",
+        "promptTokens": 1416,
+        "completionTokens": 277,
+        "returnedHan": 316
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "revision_evaluated",
+        "attempt": 2,
+        "accepted": false,
+        "reason": "repeated_candidate",
+        "improved": [],
+        "regressed": []
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "polishing",
+        "attempt": 3,
+        "message": "正在定向修订表达；保留此前有效改进。",
+        "issues": [
+          "narrative_too_short",
+          "unsupported_scene_assertion",
+          "semantic_fact_restatement",
+          "unauthorized_relocation"
+        ]
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_call",
+        "attempt": 3,
+        "creativeUsed": 2,
+        "creativeLimit": 4,
+        "message": "正在修订不合格段落（本场面已调用3/4次）…"
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_response",
+        "attempt": 3,
+        "finishReason": "unknown",
+        "promptTokens": 851,
+        "completionTokens": 661,
+        "returnedHan": 856
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "revision_evaluated",
+        "attempt": 3,
+        "accepted": false,
+        "reason": "regression",
+        "improved": [
+          "narrative_too_short",
+          "unsupported_scene_assertion",
+          "semantic_fact_restatement",
+          "unauthorized_relocation"
+        ],
+        "regressed": [
+          "unauthorized_term",
+          "semantic_conclusion_repetition"
+        ]
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "polishing",
+        "attempt": 4,
+        "message": "正在完成最后的定向修订；保留此前有效改进。",
+        "issues": [
+          "unauthorized_term",
+          "semantic_conclusion_repetition"
+        ]
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_call",
+        "attempt": 4,
+        "creativeUsed": 3,
+        "creativeLimit": 4,
+        "message": "正在修订不合格段落（本场面已调用4/4次）…"
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "model_response",
+        "attempt": 4,
+        "finishReason": "unknown",
+        "promptTokens": 1367,
+        "completionTokens": 186,
+        "returnedHan": 215
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "revision_evaluated",
+        "attempt": 4,
+        "accepted": true,
+        "reason": "quality_passed",
+        "improved": [
+          "narrative_too_short",
+          "unsupported_scene_assertion",
+          "semantic_fact_restatement",
+          "unauthorized_relocation"
+        ],
+        "regressed": []
+      },
+      {
+        "turnId": "0de31737-c8be-4dff-8eae-9cb4a49d042b",
+        "levelSlug": "level-37",
+        "levelLabel": "Level 37",
+        "phase": "enriching",
+        "message": "正在补充场景信息..."
+      }
+    ],
+    "elapsedMs": 54331
+  },
+  "continuationComplete": true,
+  "elapsedMs": 77289,
+  "note": "Route success is not literary or manual image acceptance. No player save was changed."
+}

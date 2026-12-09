@@ -1,0 +1,317 @@
+{
+  "at": "2026-10-04T00:44:12.611Z",
+  "slug": "level-c-49",
+  "elapsedMs": 68878,
+  "completed": true,
+  "han": 695,
+  "stages": [
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "unsupported_scene_assertion",
+        "unauthorized_term",
+        "restraint_report_loop",
+        "simile_overuse"
+      ]
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "unsupported_scene_assertion",
+        "unauthorized_term",
+        "restraint_report_loop",
+        "simile_overuse"
+      ],
+      "regressed": [
+        "narrative_too_short",
+        "non_action_reassurance_loop",
+        "insufficient_paragraphs"
+      ]
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "polishing",
+      "attempt": 3,
+      "message": "正在定向修订表达；保留此前有效改进。",
+      "issues": [
+        "unsupported_scene_assertion",
+        "unauthorized_term",
+        "restraint_report_loop",
+        "simile_overuse"
+      ]
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用3/4次）…"
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "revision_evaluated",
+      "attempt": 3,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "unsupported_scene_assertion",
+        "unauthorized_term",
+        "restraint_report_loop",
+        "simile_overuse"
+      ],
+      "regressed": [
+        "narrative_under_literary_floor"
+      ]
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "polishing",
+      "attempt": 4,
+      "message": "正在完成最后的定向修订；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "unsupported_scene_assertion"
+      ]
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 4,
+      "creativeUsed": 3,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用4/4次）…"
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "revision_evaluated",
+      "attempt": 4,
+      "accepted": true,
+      "reason": "accepted_patch_subset_2_3",
+      "improved": [
+        "unsupported_scene_assertion",
+        "unauthorized_term",
+        "restraint_report_loop",
+        "simile_overuse"
+      ],
+      "regressed": []
+    },
+    {
+      "turnId": "bbaa3b6e-5b0b-468c-9f03-7e267783bd31",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "enriching",
+      "message": "正在补充场景信息..."
+    }
+  ],
+  "error": null,
+  "narrative": "我跃出残骸，落到岛缘沙砾上，位置和体力都在变。\n\n脚下的沙砾像松垮的骨料，岛屿向海一侧铺成半圆，唯一立着的是一株棕榈科棕榈属植物。我试过掰它的叶柄，指节施力却像打在不可撼动的硬壳上，同样剥离岛身的沙粒也全无效果，植物仍以固定弧度举着叶片，证明这片场地有其不可侵犯的秩序。这一整块主体由岛屿与海域构成，边界清晰得怪异。\n\n机械腕表仍以既定频率推送风向，这类机械结构设备不受异常影响，指针与表盘皆照常工作。我仰起视线，沙层下的岛基收束成一道柱状，表面竖生的沙砾纹路在充足阳光下透出坚硬底色，很远就能看清，可视范围内却空无一物，连可供参照的远影都不存在。海面平静得缺乏变化，阳光把水色照得亮堂，空气也像被过滤过，干净得近乎失真。我清楚这片场地不允许留下多余痕迹，任何扰动都得不到回应；我正需要一块能靠得住的事实，可这里连稳固的支点都不肯出现，只能承认自己缺一个可供判断的方向。\n\n站定之后，我并不把背包卸下，只隔着外套取出那台旧相机，屏幕随即暗掉，再按下开机键，设备彻底失联，电力像被无端抽走。我明白它不会因风吹日晒而损耗，只是绝对无法启动，这台用电设备的关机结果已成定局，无法靠反复按动改变。我收回手，没有再次掏出它，因为岛上只有一株植物，没有同类对象可测，重复无结果的尝试只会把仅存的耐心耗尽。我转而面向这片被圈定的海与空，想从空无中获得回应，却只能承认自己此刻被静止困住，找不到可以推进的余地。\n\n我想起下班回出租屋，拧开水龙头，玻璃杯接满静静澄着的水。冰箱在身后断续嗡鸣，楼上拖动椅子，我嫌那声响刺耳，却笃信杯里的水能放心饮尽；那种安稳空落，此刻正被脚底沙砾的粗粝一点点磨掉。\n\n这片表层空无一物，实在干净。我把一块碎石扔进海里，水面没泛起波纹，径直向下沉去，我熟悉那种恒定的下坠；若我自己跃入，也将以同样的速度下沉，游泳也改变不了方向，只能呼吸。",
+  "intro": [
+    {
+      "id": "space",
+      "label": "空间概貌",
+      "items": [
+        {
+          "text": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "目前可将海洋根据其深度划分为三个区域。",
+          "context": "",
+          "evidence": "目前可将海洋根据其深度划分为三个区域。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 8,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "在该区域，流浪者将观测到来自海洋深处的蓝光，且视野中开始出现其他物体，并随着海洋的深度增加逐渐变得密集，据流浪者报告，这些物体由自己童年时最喜爱的东西或是自己的随身物品组成。大多数流浪者在区域三表层时就因主动接触这些物体而被切出。但当深度抵达约 34300m 时，流浪者就会因物体过于密集不得不被切出。暂时没有观察到任何实体出现",
+          "context": "蓝光区：3430m 及更深",
+          "evidence": "在该区域，流浪者将观测到来自海洋深处的蓝光，且视野中开始出现其他物体，并随着海洋的深度增加逐渐变得密集，据流浪者报告，这些物体由自己童年时最喜爱的东西或是自己的随身物品组成。大多数流浪者在区域三表层时就因主动接触这些物体而被切出。但当深度抵达约 34300m 时，流浪者就会因物体过于密集不得不被切出。暂时没有观察到任何实体出现",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 11,
+            "section": [
+              "描述",
+              "蓝光区：3430m 及更深"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "label": "环境与感官",
+      "items": [
+        {
+          "text": "该区域阳光充足，能见度高，但是在可视范围内空无一物。",
+          "context": "表层区：0m ~ 343m",
+          "evidence": "该区域阳光充足，能见度高，但是在可视范围内空无一物。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 9,
+            "section": [
+              "描述",
+              "表层区：0m ~ 343m"
+            ]
+          }
+        },
+        {
+          "text": "该区域因阳光无法照射而逐渐变得黑暗。当流浪者在此区域下沉时会随机听到类似鲸鱼的鸣叫声。",
+          "context": "鲸鸣区：343m ~ 3430m",
+          "evidence": "该区域因阳光无法照射而逐渐变得黑暗。当流浪者在此区域下沉时会随机听到类似鲸鱼的鸣叫声。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 10,
+            "section": [
+              "描述",
+              "鲸鸣区：343m ~ 3430m"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anomaly",
+      "label": "规则与特性",
+      "items": [
+        {
+          "text": "任何试图破坏植物和岛屿本身的行为均告失败。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "海面始终保持平静，无论是将物体丢入海洋还是流浪者跳入海洋均无法激起任何波浪，周围视野可见范围内不存在其他物体，当流浪者跃入水中时，将以 0.343m/s 的恒定速度下沉，且无法通过游泳进行移动，但流浪者可以在海中呼吸。目前无法得知海洋的面积。",
+          "context": "",
+          "evidence": "海面始终保持平静，无论是将物体丢入海洋还是流浪者跳入海洋均无法激起任何波浪，周围视野可见范围内不存在其他物体，当流浪者跃入水中时，将以 0.343m/s 的恒定速度下沉，且无法通过游泳进行移动，但流浪者可以在海中呼吸。目前无法得知海洋的面积。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 7,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "此外，通过内外时间测量，已经初步确定 Level C-49 存在时间异常性，可用以下公式描述：",
+          "context": "蓝光区：3430m 及更深",
+          "evidence": "此外，通过内外时间测量，已经初步确定 Level C-49 存在时间异常性，可用以下公式描述：",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 13,
+            "section": [
+              "描述",
+              "蓝光区：3430m 及更深"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "风险与生存",
+      "items": []
+    }
+  ],
+  "imageGenerationRequests": 0
+}

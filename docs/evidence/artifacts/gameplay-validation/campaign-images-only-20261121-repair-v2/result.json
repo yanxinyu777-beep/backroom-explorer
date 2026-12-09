@@ -1,0 +1,141 @@
+{
+  "id": "campaign-images-only-20261121-repair-v2",
+  "startedAt": "2026-11-21T13:52:35.546Z",
+  "fullTextSha": "9330d65587d1fa19838be526daa1f0ea7cc6c264464547729b2e67a73aa41b5b",
+  "playerTurn": false,
+  "originalTextReapproved": false,
+  "automaticImageGate": false,
+  "manualReview": "not_performed",
+  "eligibleSourceOriginals": 0,
+  "attempts": [
+    {
+      "attempt": 0,
+      "code": "SCENE_IMAGES_INCOMPLETE",
+      "publicError": "scene_images_incomplete",
+      "retryable": true,
+      "verifiedCount": 2,
+      "detectorPhase": null,
+      "reason": null,
+      "providerCode": null,
+      "reviewStage": null,
+      "requiredRequests": null,
+      "remainingRequests": null,
+      "issues": []
+    },
+    {
+      "attempt": 1,
+      "code": "IMAGE_REVIEW_HOLD_STAGE_BUDGET",
+      "publicError": "image_review_stage_budget",
+      "retryable": false,
+      "verifiedCount": null,
+      "detectorPhase": null,
+      "reason": null,
+      "providerCode": null,
+      "reviewStage": "source-free-preflight",
+      "requiredRequests": 3,
+      "remainingRequests": 2,
+      "issues": []
+    }
+  ],
+  "originals": [
+    {
+      "slot": 2,
+      "id": "3197eff854469065572af4088b674fc76b617aa8",
+      "origin": "sealed-first-case",
+      "sha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-821e9f74c4cd.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 1,
+      "id": "20f125c25b9898153c5fd55cb9f4734f31340577",
+      "sha256": "c7d33b1ab03615ee0ee965e51f64ce9764c72e91202bf1b85f8a518ac7cf8fce",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-2-c7d33b1ab036.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 0,
+      "id": "5a3e4d51a26aec4f189b9a084b1ec06a160d4826",
+      "sha256": "e1cd4d7a1bba9a547e6083f18d669dcfbd39b286cee5d84504b8ad01e0673757",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-1-e1cd4d7a1bba.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 0,
+      "id": "72c784e62ede287b231d7dae8c83dc8ed1818a76",
+      "sha256": "a28d5b39ac2926ca1368917ed7f5b2c2d138b3717a6a3e46775bc6e4caea6d9f",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-1-a28d5b39ac29.jpeg",
+      "jointlyQualified": false
+    }
+  ],
+  "endError": {
+    "code": "IMAGE_REVIEW_HOLD_STAGE_BUDGET",
+    "kind": null,
+    "phase": "stage_budget",
+    "requiredRequests": 3,
+    "remainingRequests": 2
+  },
+  "completedAt": "2026-11-21T13:55:24.902Z",
+  "budget": {
+    "used": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 3,
+      "visionHttp": 2
+    },
+    "limits": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 12,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "profile": "legacy-v1",
+    "requests": [
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8327
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8034
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 4749
+      },
+      {
+        "kind": "visionHttp",
+        "status": 200,
+        "elapsedMs": 14178
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 8961
+      }
+    ],
+    "elapsedMs": 169356
+  },
+  "transport": {
+    "textPosts": 0,
+    "imagePosts": 3,
+    "visionPosts": 2,
+    "generatedGets": 3,
+    "deniedSourceOrDependencyRequests": 0,
+    "sourceHttp": 0
+  },
+  "protectedFilesUnchanged": true
+}

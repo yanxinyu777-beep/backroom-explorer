@@ -1,0 +1,303 @@
+{
+  "at": "2026-10-04T01:56:06.605Z",
+  "slug": "level-c-49",
+  "elapsedMs": 76107,
+  "completed": true,
+  "han": 696,
+  "stages": [
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_response",
+      "attempt": 1,
+      "finishReason": "unknown",
+      "promptTokens": 833,
+      "completionTokens": 585,
+      "returnedHan": 725
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "unauthorized_consumption_memory",
+        "simile_overuse"
+      ]
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_response",
+      "attempt": 2,
+      "finishReason": "unknown",
+      "promptTokens": 883,
+      "completionTokens": 720,
+      "returnedHan": 900
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": false,
+      "reason": "regression",
+      "improved": [
+        "unauthorized_consumption_memory"
+      ],
+      "regressed": [
+        "unsupported_scene_assertion",
+        "simile_overuse",
+        "unchosen_tool_action",
+        "unauthorized_relocation",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "polishing",
+      "attempt": 3,
+      "message": "正在定向修订表达；保留此前有效改进。",
+      "issues": [
+        "unauthorized_consumption_memory",
+        "simile_overuse"
+      ]
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用3/4次）…"
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "model_response",
+      "attempt": 3,
+      "finishReason": "unknown",
+      "promptTokens": 923,
+      "completionTokens": 794,
+      "returnedHan": 992
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "revision_evaluated",
+      "attempt": 3,
+      "accepted": true,
+      "reason": "quality_passed",
+      "improved": [
+        "unauthorized_consumption_memory",
+        "simile_overuse"
+      ],
+      "regressed": []
+    },
+    {
+      "turnId": "53a72a06-54de-4993-8213-14af35c0dfff",
+      "levelSlug": "level-c-49",
+      "levelLabel": "Level C-49",
+      "phase": "enriching",
+      "message": "正在补充场景信息..."
+    }
+  ],
+  "error": null,
+  "narrative": "我站在岛上。\n\n脚下是很细的沙砾，一脚踩下去会轻轻陷一下，再松开时边缘已经合拢，只留下一小处微凹的湿痕。海面平得像一面摆正的镜子，风停着，连翻卷的影子都没有。我把目光往左右扫了一圈，能看见的范围里只有岛和海，空得很干净。平日在窗口看远处，总盼着楼、树或者路灯能凑出一点参照，这里却什么参照也没有。人站在这种空旷里，像被轻轻放在一片白纸上，连方向都找不到锚点。我忍不住笑了一下，又不是来写游记的，偏偏只能拿眼睛当尺子。\n\n海面始终没有起伏，不管我站多久，它都很平静。我试着往水里看了一阵，蓝色的色调稳定得近乎固执，没有波纹，没有反光的变化，仿佛它根本就没打算回应任何人。平时往河里丢块小石子，总还能听见一声轻响，这里却连一声都没有，安静得让人有点不自在。\n\n沙色偏白，细得一捏就散，被阳光晒得有些干，指尖纹路压上去却留不住印子。平常踩沙滩，总盼着能挖出个小坑、捡到一枚贝壳，这里连一粒显眼的石子都没有。\n\n我想起公司茶水间里，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽。红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位。\n\n不足之处很快浮上来。我能看见海面很宽，知道海大得让人心里发沉，可它的面积到底有多大，我一点也估不出来。想靠太阳斜度估个大概，偏偏这里视野又干净得没有参照。我不由在心底叹了一句，知道的不够用，能做的又有限，想到这儿就只能把手插回口袋，继续拿眼睛量地。\n\n我抬头望向天空，太阳的位置清晰，光线直直铺下来，能照得见沙面泛白的颗粒，也照得见树皮上的细纹。这时候我忽然生出一种徒劳的感知：眼力再好，也量不出这片海的边界；岛就我立足这点大，树不枯不折，我却没能往它身上多添一分能被抓牢的实感。事实摆在那儿，只能看，不能改，人也就慢慢学会少说大话。\n\n沙地还留着我刚才站过的痕迹，被太阳烤得微热。海面依旧纹丝不动，那棵棕榈树的叶梢低垂着，只是偶尔映出一道细细的光。",
+  "intro": [
+    {
+      "id": "space",
+      "label": "空间概貌",
+      "items": [
+        {
+          "text": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "目前可将海洋根据其深度划分为三个区域。",
+          "context": "",
+          "evidence": "目前可将海洋根据其深度划分为三个区域。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 8,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "在该区域，流浪者将观测到来自海洋深处的蓝光，且视野中开始出现其他物体，并随着海洋的深度增加逐渐变得密集，据流浪者报告，这些物体由自己童年时最喜爱的东西或是自己的随身物品组成。大多数流浪者在区域三表层时就因主动接触这些物体而被切出。但当深度抵达约 34300m 时，流浪者就会因物体过于密集不得不被切出。暂时没有观察到任何实体出现",
+          "context": "蓝光区：3430m 及更深",
+          "evidence": "在该区域，流浪者将观测到来自海洋深处的蓝光，且视野中开始出现其他物体，并随着海洋的深度增加逐渐变得密集，据流浪者报告，这些物体由自己童年时最喜爱的东西或是自己的随身物品组成。大多数流浪者在区域三表层时就因主动接触这些物体而被切出。但当深度抵达约 34300m 时，流浪者就会因物体过于密集不得不被切出。暂时没有观察到任何实体出现",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 11,
+            "section": [
+              "描述",
+              "蓝光区：3430m 及更深"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sensory",
+      "label": "环境与感官",
+      "items": [
+        {
+          "text": "该区域阳光充足，能见度高，但是在可视范围内空无一物。",
+          "context": "表层区：0m ~ 343m",
+          "evidence": "该区域阳光充足，能见度高，但是在可视范围内空无一物。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 9,
+            "section": [
+              "描述",
+              "表层区：0m ~ 343m"
+            ]
+          }
+        },
+        {
+          "text": "该区域因阳光无法照射而逐渐变得黑暗。当流浪者在此区域下沉时会随机听到类似鲸鱼的鸣叫声。",
+          "context": "鲸鸣区：343m ~ 3430m",
+          "evidence": "该区域因阳光无法照射而逐渐变得黑暗。当流浪者在此区域下沉时会随机听到类似鲸鱼的鸣叫声。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 10,
+            "section": [
+              "描述",
+              "鲸鸣区：343m ~ 3430m"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "anomaly",
+      "label": "规则与特性",
+      "items": [
+        {
+          "text": "任何试图破坏植物和岛屿本身的行为均告失败。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "context": "",
+          "evidence": "Level C-49 的主体由一座岛与一片海域构成。岛屿的主要材质为沙砾，其海上部分呈现近似半圆形，并生长有一颗棕榈科棕榈属植物。任何试图破坏植物和岛屿本身的行为均告失败。岛屿的海底部分呈现柱状，其表面有竖直沙砾纹路。流浪者携带的用电设备将关机并无法启动，但是不会因自然因素损坏。机械结构设备不受到影响，可以正常工作。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 6,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "海面始终保持平静，无论是将物体丢入海洋还是流浪者跳入海洋均无法激起任何波浪，周围视野可见范围内不存在其他物体，当流浪者跃入水中时，将以 0.343m/s 的恒定速度下沉，且无法通过游泳进行移动，但流浪者可以在海中呼吸。目前无法得知海洋的面积。",
+          "context": "",
+          "evidence": "海面始终保持平静，无论是将物体丢入海洋还是流浪者跳入海洋均无法激起任何波浪，周围视野可见范围内不存在其他物体，当流浪者跃入水中时，将以 0.343m/s 的恒定速度下沉，且无法通过游泳进行移动，但流浪者可以在海中呼吸。目前无法得知海洋的面积。",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 7,
+            "section": [
+              "描述"
+            ]
+          }
+        },
+        {
+          "text": "此外，通过内外时间测量，已经初步确定 Level C-49 存在时间异常性，可用以下公式描述：",
+          "context": "蓝光区：3430m 及更深",
+          "evidence": "此外，通过内外时间测量，已经初步确定 Level C-49 存在时间异常性，可用以下公式描述：",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-49",
+            "entryIndex": 13,
+            "section": [
+              "描述",
+              "蓝光区：3430m 及更深"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "label": "风险与生存",
+      "items": []
+    }
+  ],
+  "imageGenerationRequests": 0
+}

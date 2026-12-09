@@ -1,0 +1,233 @@
+{
+  "createdAt": "2026-10-13T14:46:04.246Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "manifestHash": "3bb05fb0fa82984a3de0f9da61b6a9db3e2c79787254514cd167eda025dfd700",
+  "modelHttp": 0,
+  "generatedImageHttp": 0,
+  "saveWrites": 0,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "sha256": "df418b982e741f11bf39c36d47315b5423bbff34d0d37cb98a80966fec8ebeb0",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b4b6b4",
+          "dominantRgb": [
+            180,
+            182,
+            180
+          ],
+          "perceptualHash": "636363ab478f070f",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "df418b982e741f11bf39c36d47315b5423bbff34d0d37cb98a80966fec8ebeb0",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true
+        }
+      }
+    },
+    {
+      "file": "02-tile-detail.png",
+      "sha256": "08dc74f3b6919b589d3ec9cebfe28a779495e118e8a1cc1aae42879e03ac8984",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b8bab9",
+          "dominantRgb": [
+            184,
+            186,
+            185
+          ],
+          "perceptualHash": "544592074db9735f",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "08dc74f3b6919b589d3ec9cebfe28a779495e118e8a1cc1aae42879e03ac8984",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true,
+          "nearestHashDistance": 29
+        }
+      }
+    },
+    {
+      "file": "03-basin.png",
+      "sha256": "40878729fcf287000abf085f54792ebc56459abff48c4ca853e571245550b6a8",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b1b3b2",
+          "dominantRgb": [
+            177,
+            179,
+            178
+          ],
+          "perceptualHash": "6bffcc9b076bd99d",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "40878729fcf287000abf085f54792ebc56459abff48c4ca853e571245550b6a8",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true,
+          "nearestHashDistance": 27
+        }
+      }
+    }
+  ],
+  "independentlyQualityAccepted": false,
+  "limitation": "Native text/person/size/duplicate and colour checks only. Does not prove photorealism, fixture geometry or consistency with an actual game narrative.",
+  "whiteSurfaces": {
+    "applicable": true,
+    "points": [
+      {
+        "available": true,
+        "fraction": 0.90740966796875,
+        "chromaticity": [
+          0.33158813263525305,
+          0.3350970017636684,
+          0.3333333333333333
+        ]
+      },
+      {
+        "available": true,
+        "fraction": 0.948974609375,
+        "chromaticity": [
+          0.3315972222222222,
+          0.3350694444444444,
+          0.3333333333333333
+        ]
+      },
+      {
+        "available": true,
+        "fraction": 0.89794921875,
+        "chromaticity": [
+          0.33156028368794327,
+          0.3351449275362319,
+          0.3333333333333333
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "a": 0,
+        "b": 1,
+        "distance": 0.000029017691742846764
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "distance": 0.00005542962693422852
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "distance": 0.0000840366138089206
+      }
+    ],
+    "threshold": 0.055,
+    "outliers": [],
+    "issues": []
+  },
+  "elapsedMs": 12403
+}

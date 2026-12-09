@@ -1,0 +1,25 @@
+{
+  "at": "2026-10-09T09:56:02.800Z",
+  "levels": 200,
+  "sourceItems": 2421,
+  "evidenceMismatches": 0,
+  "fixedSectionOrder": true,
+  "missingIntroductions": [
+    "level-61",
+    "level-405-1",
+    "level-944",
+    "level-404"
+  ],
+  "partialArchives": [],
+  "levelsWithIndependentExcerpts": 196,
+  "unavailableSources": [],
+  "sourceLimitedIntroductions": [
+    "level-61",
+    "level-405-1",
+    "level-944",
+    "level-404"
+  ],
+  "modelCalls": 0,
+  "networkRequests": 0,
+  "limitations": "Verifies literal source evidence and schema, not semantic classification, source completeness or UI layout."
+}

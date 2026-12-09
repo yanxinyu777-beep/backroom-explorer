@@ -1,0 +1,13 @@
+{"at":"2026-11-21T13:52:35.577Z","phase":"image_slots","attempt":0}
+{"at":"2026-11-21T13:52:35.780Z","phase":"prior_original_reinspected","slot":2,"id":"3197eff854469065572af4088b674fc76b617aa8"}
+{"at":"2026-11-21T13:53:08.192Z","phase":"provider_response","kind":"imagePosts","status":200,"providerCode":null}
+{"at":"2026-11-21T13:53:08.693Z","phase":"original_stored","slot":1,"id":"20f125c25b9898153c5fd55cb9f4734f31340577"}
+{"at":"2026-11-21T13:53:16.255Z","phase":"provider_response","kind":"imagePosts","status":200,"providerCode":null}
+{"at":"2026-11-21T13:53:17.891Z","phase":"original_stored","slot":0,"id":"5a3e4d51a26aec4f189b9a084b1ec06a160d4826"}
+{"at":"2026-11-21T13:54:18.789Z","phase":"provider_response","kind":"visionPosts","status":200,"providerCode":null}
+{"at":"2026-11-21T13:54:33.243Z","phase":"provider_response","kind":"visionPosts","status":200,"providerCode":null}
+{"at":"2026-11-21T13:54:33.420Z","phase":"attempt_failed","attempt":0,"code":"SCENE_IMAGES_INCOMPLETE","publicError":"scene_images_incomplete","retryable":true,"verifiedCount":2,"detectorPhase":null,"reason":null,"providerCode":null,"reviewStage":null,"requiredRequests":null,"remainingRequests":null,"issues":[]}
+{"at":"2026-11-21T13:54:34.937Z","phase":"image_slots","attempt":1}
+{"at":"2026-11-21T13:54:44.218Z","phase":"provider_response","kind":"imagePosts","status":200,"providerCode":null}
+{"at":"2026-11-21T13:54:44.570Z","phase":"original_stored","slot":0,"id":"72c784e62ede287b231d7dae8c83dc8ed1818a76"}
+{"at":"2026-11-21T13:55:24.778Z","phase":"attempt_failed","attempt":1,"code":"IMAGE_REVIEW_HOLD_STAGE_BUDGET","publicError":"image_review_stage_budget","retryable":false,"verifiedCount":null,"detectorPhase":null,"reason":null,"providerCode":null,"reviewStage":"source-free-preflight","requiredRequests":3,"remainingRequests":2,"issues":[]}

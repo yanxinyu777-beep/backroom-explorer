@@ -1,0 +1,81 @@
+{
+  "name": "backroom",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yanxinyu777-beep/backroom-explorer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yanxinyu777-beep/backroom-explorer/issues"
+  },
+  "homepage": "https://github.com/yanxinyu777-beep/backroom-explorer#readme",
+  "main": "server/index.js",
+  "scripts": {
+    "prestart": "node scripts/ensure-web-build.js",
+    "prepreview": "node scripts/ensure-web-build.js",
+    "start": "node server/index.js",
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --watch-path=./server --watch-path=./src/stream-turn.js server/index.js --dev-api-only",
+    "dev:client": "vite",
+    "build": "vite build",
+    "preview": "node server/index.js",
+    "prepare:dossiers": "node scripts/build-source-dossiers.js",
+    "check:dossiers": "node --check server/source-dossier.js && node --check server/dossier-library.js && node --check server/source-level-intro.js && node --check src/level-intro.js && node --check scripts/build-source-dossiers.js && node --check scripts/check-dossier-product.js && node --check scripts/check-source-intro-product.js && node --check scripts/check-restart-live.js && node --check server/images/scene-visual-review.js && node --check server/images/provider-cooldown.js && node --check server/images/verified-candidates.js && node --check server/images/current-scene-evidence.js && node --check server/images/retry-feedback.js && node --check scripts/check-image-recovery.js",
+    "quality:dossiers": "node scripts/check-dossier-product.js",
+    "check": "node --check server/config.js && node --check server/index.js && node --check server/backrooms.js && node --check server/cogview.js && node --check server/events.js && node --check server/glm.js && node --check server/images.js && node --check server/item-grounding.js && node --check server/source-contract.js && node --check server/scene-prompt.js && node --check server/story.js && node --check server/story-quality.js && node --check server/domain/scene-card.js && node --check server/domain/visual-bible.js && node --check server/domain/level-pack.js && node --check server/adapters/scene-card-adapter.js && node --check server/narrative/simplified-quality.js && node --check server/narrative/scene-generator.js && node --check server/narrative/style-examples.js && node --check server/images/three-shot-system.js && node --check server/images/quality-filter.js && node --check server/images/semantic-gate.js && node --check src/stream-turn.js && node --check scripts/test-suite-selection.js && node --check scripts/run-test-suite.js",
+    "test": "node --test --test-concurrency=2 server/*.test.js server/domain/*.test.js server/adapters/*.test.js server/narrative/*.test.js server/images/*.test.js server/level/*.test.js test/*.test.js",
+    "test:public": "node scripts/run-test-suite.js --public",
+    "test:local-replays": "node scripts/run-test-suite.js --local-replays",
+    "check:sources": "node --check server/fandom.js && node --check server/lore-library.js && node --check server/lore-collector.js && node --check server/lore-import.js && node --check server/mediawiki-dump.js && node --check server/wikitext-material.js && node --check server/dump-material-cache.js && node --check scripts/acquire-fandom-dump.js && node --check scripts/audit-fandom-dump.js && node --check scripts/import-fandom-dump.js && node --check scripts/audit-dump-assets.js && node --check scripts/verify-dump-materials.js",
+    "check:repair": "node --check server/source-level-library.js && node --check server/images/source-host-policy.js && node --check server/images/source-asset-acquirer.js && node --check server/narrative/journey-repair-plan.js && node --check server/images/native-text-detector.js && node --check server/images/generation-label-policy.js && node --check server/images/retained-review-store.js && node --check scripts/probe-visual-provider.js && node --check scripts/review-retained-images.js && node --check scripts/acquire-source-assets.js && node --check scripts/check-source-redirect-live.js && node --check scripts/check-primary-source-product.js && node --check scripts/check-native-image-pipeline.js && node --check scripts/check-image-error-ui.js",
+    "quality:ocr": "node scripts/check-native-image-pipeline.js",
+    "check:review-recovery": "node --check scripts/replay-retained-review.js && node --check scripts/check-retained-review-recovery.js && node --check server/images/rebind-previous-scene.js && node --check server/images/pixel-observation-store.js && node --check server/images/detail-geometry-review.js && node --check src/pending-action.js && node --check scripts/check-action-stage-ui.js && node --check scripts/check-search-action-live.js && node --check scripts/probe-pixel-only-review.js && node --check scripts/probe-free-tile-control.js && node --check scripts/review-retained-detail.js && node --check scripts/hold-independent-image-inspection.js",
+    "quality:primary": "node scripts/check-primary-source-product.js",
+    "check:comprehensive": "node --check server/primary-source-archive.js && node --check scripts/archive-primary-sources.js && node --check test/fixtures/primary-source-fixture.js && node --check server/images/pixel-quality-holds.js && node --check server/images/pixel-inspection-views.js && node --check server/images/single-pixel-physical.js && node --check server/images/single-opening-observation.js && node --check server/images/photographic-focus.js && node --check server/images/white-surface-consistency.js && node --check server/images/pixel-observation-amendments.js && node --check scripts/archive-geometry-counterexample.js && node --check scripts/repair-retained-image-set.js && node --check scripts/check-current-retained-set.js && node --check scripts/record-pixel-presence-inspection.js && node --check scripts/check-free-pixel-presence-live.js && node --check scripts/check-native-label-disagreements.js",
+    "verify": "npm run check && npm run check:sources && npm run check:dossiers && npm run check:repair && npm run check:review-recovery && npm run check:comprehensive && npm run check:sentence-review && npm run check:writing-authority && npm run check:image-operation && npm run check:source-originals && npm run check:source-credits && npm run check:local-sample && npm run check:render-completion && npm run check:prototype-source && npm run check:transition-recovery && npm test && npm run build",
+    "check:writing-authority": "node --check server/narrative/writing-action-system.js && node --check server/narrative/protagonist-voice.js && node --check server/narrative/creative-detail-policy.js && node --check server/narrative/neutral-appearance.js && node --check server/narrative/review-protocol-correction.js && node --check server/narrative/iterative-source-reviewed-draft.js && node --check scripts/check-primary-archive-stage-ui.js",
+    "check:image-operation": "node --check server/images/image-operation-signal.js && node --check server/images/scene-image-approval-store.js && node --check server/images/provider-inflight.js && node --check server/images/joint-blind-physical-candidate.js && node --check scripts/check-joint-pixel-candidate-live.js",
+    "check:sentence-review": "node --check src/character-memory.js && node --check server/narrative/character-memory.js && node --check server/narrative/review-findings.js && node --check server/narrative/review-wire-envelope.js && node --check server/narrative/review-source-projection.js && node --check server/narrative/short-sentence-review.js && node --check server/narrative/source-semantic-review.js && node --check server/narrative/narrative-progress-review.js && node --check server/narrative/initial-draft-review.js && node --check server/narrative/source-reviewed-draft.js && node --check server/narrative/repair-packet.js && node --check server/narrative/check-short-sentence-live.js && node --check scripts/check-fresh-narrative-live.js && node --check scripts/audit-source-review-inputs.js && node --check scripts/freeze-rejected-narrative-v25.js && node --check scripts/freeze-realtime-case.js && node --check scripts/check-retained-expression-replay.js",
+    "check:source-originals": "node --check server/images/source-original-resolver.js && node --check server/images/source-transfer-budget.js && node --check server/images/source-scene-candidates.js && node --check scripts/check-source-scene-offline.js && node --check scripts/check-source-original-resolution.js && node --check scripts/check-source-original-assets-live.js && node --check scripts/freeze-source-original-fixtures.js",
+    "check:local-sample": "node --check experiments/local-scene-sample/scene.js && node --check experiments/local-scene-sample/room-blueprint.js && node --check experiments/local-scene-sample/room-builder.js && node --check experiments/local-scene-sample/glaze-profile.js && node --check experiments/local-scene-sample/rounded-box.js && node --check experiments/local-scene-sample/native-inspection.js && node --check experiments/local-scene-sample/renderer.js && node --check scripts/render-local-scene-sample.js && node --check scripts/local-render-wall-timing.js && node --check scripts/check-local-scene-sample.js && node --check scripts/check-local-scene-people.js && node --check scripts/check-local-scene-energy.js && node --check scripts/check-local-scene-bevel.js && node --check scripts/check-local-scene-bvh.js && node --check scripts/check-local-scene-vndf.js",
+    "check:render-completion": "node --check server/images/native-detection-queue.js && node --check experiments/local-scene-sample/completion-observer.js && node --check experiments/local-scene-sample/inspection-queue.js && node --check experiments/local-scene-sample/streaming-inspection.js && node --check experiments/local-scene-sample/streaming-native-checks.js",
+    "check:prototype-source": "node --check scripts/check-local-scene-inputs.js",
+    "check:transition-recovery": "node --check server/retained-story-completions.js && node --check src/pending-generation.js && node --check scripts/check-transition-entry-ui.js && node --check scripts/check-generation-reconnect-ui.js",
+    "check:source-credits": "node --check server/images/source-credit-table.js && node --check scripts/check-source-credit-originals.js && node --check scripts/inspect-cited-photo-metadata.js && node --check scripts/check-cited-photo-originals.js && node --check scripts/publish-reviewed-cited-photos.js && node --check scripts/report-offline-image-coverage.js",
+    "quality:text": "node server/text-quality-check.js",
+    "quality:roadmap": "node server/roadmap-quality-check.js"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "keywords": [
+    "backrooms",
+    "game",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "description": "A local Backrooms web adventure with branching AI-driven stories, scene imagery, and traceable source archives.",
+  "dependencies": {
+    "@huggingface/transformers": "4.2.0",
+    "cheerio": "^1.2.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "playwright": "^1.61.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "sharp": "0.35.4"
+  },
+  "overrides": {
+    "@huggingface/transformers": { "sharp": "$sharp" },
+    "onnxruntime-node": { "adm-zip": "0.6.1" }
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "concurrently": "^9.2.1",
+    "vite": "^8.0.8"
+  }
+}

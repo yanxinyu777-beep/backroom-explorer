@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "blankAndSavedVisitsOpenHomepage": true,
+  "reloadOpensHomepage": true,
+  "landingMakesNoGameRequestsOrStorageWrites": true,
+  "continueOnlyLoadsExistingSave": true,
+  "returnHomeLeavesProgressUntouched": true,
+  "newGameUsesRandomEntryWithoutReplacingSaveOnFailure": true,
+  "realProvidersCalled": 0,
+  "realPlayerSaveReadOrWritten": false
+}

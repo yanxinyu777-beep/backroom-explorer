@@ -1,0 +1,139 @@
+{
+  "works": 4,
+  "plannedGET": 9,
+  "limits": {
+    "maxRequests": 12,
+    "maxBytes": 31457280,
+    "maxResponseBytes": 5242880
+  },
+  "modelRequests": 0,
+  "planHash": "44beab4b49c8adf160cf69a27711148ea874271d6752c51a2a1a158245038c79",
+  "items": [
+    {
+      "id": "38b66bfce788cecea18d01ab5852e3672dd2abf2975718c9a2bcfd9dbde8f3f8",
+      "status": 429,
+      "hold": "not-native-image"
+    },
+    {
+      "id": "fba37d7a3324226283ba8071a96f059496640d393544ae098cc94c488ca327d1",
+      "status": 200,
+      "bytes": 197628,
+      "hash": "81ccfaf9e7bbd08a508ed405c9161dd709ae30a420e37c2a2a5247ba8c1a514d",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "ebba34dd2cdf857b7e65e64205f5a734a61e77b9c2830e8e7139c237b5490dda",
+      "status": 200,
+      "bytes": 2528676,
+      "hash": "16dd60e79b1c01c1bb70598f797f1357715d2d8581a04f0501538c53c2b9e83d",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "6a3946d6844da3c50f8f859e793e721949161a2e32676c6c6ca4e8f370cc24ac",
+      "status": 200,
+      "bytes": 298686,
+      "hash": "5e866d8269ea0c078a128651d310f7eec3d611e97cf5c17d015c784af061cd5a",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "3180557d9546fea27801201f27d752fbe4e3b80dd7b258b0197994cc15b60425",
+      "status": 200,
+      "bytes": 1958610,
+      "hash": "bff8c8c84a210fb285b92b1c92edad6ead56d8c732824ad2fa55d1e3f2915cb0",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "4e3a376aa357019b43dd682836dd05544362b121b6f5e93bf8e99d726683905e",
+      "status": 200,
+      "bytes": 3168947,
+      "hash": "ea2b09396489b03a932e09a1eaad6ad1c3dd6638f806974d157a86dd988db46d",
+      "decodedType": "image/png"
+    },
+    {
+      "id": "721daf498049ae737ec19d66a75e4f37d11d914ec692e4c0a548c90c497d7bae",
+      "status": 200,
+      "bytes": 604611,
+      "hash": "685ea8c6427806819a074d70b8fa833018c288ce36238bf28fe9e07671264a12",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "b7aa70bcf7df918643099b63638a71f509dd3de764997d1e8e69b8fb4213b889",
+      "status": 200,
+      "bytes": 425229,
+      "hash": "ccfcfdde83a50532b66e7302c9b1ab579264131cb349ec9fca8843181c634bb7",
+      "decodedType": "image/jpeg"
+    },
+    {
+      "id": "9c3c012bd6f12eda64e8c4f556c796b7413b7d6d0f337cd1c4a990b271caf4ad",
+      "status": 200,
+      "bytes": 2214092,
+      "hash": "b78dbbc749c64ffc8afceb181bc72f14e5165d1395be1afc532670c1ea88c12a",
+      "decodedType": "image/jpeg"
+    }
+  ],
+  "closedAt": "2026-11-23T01:07:30.829Z",
+  "transport": {
+    "maxRequests": 12,
+    "maxBytes": 31457280,
+    "maxResponseBytes": 5242880,
+    "requests": 9,
+    "receivedBytes": 11396479,
+    "receipts": [
+      {
+        "request": 1,
+        "host": "upload.wikimedia.org",
+        "status": 429,
+        "receivedBytes": 0
+      },
+      {
+        "request": 2,
+        "host": "brsandbox-pro.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 197628
+      },
+      {
+        "request": 3,
+        "host": "live.staticflickr.com",
+        "status": 200,
+        "receivedBytes": 2528676
+      },
+      {
+        "request": 4,
+        "host": "brsandbox-pro.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 298686
+      },
+      {
+        "request": 5,
+        "host": "images.unsplash.com",
+        "status": 200,
+        "receivedBytes": 1958610
+      },
+      {
+        "request": 6,
+        "host": "backrooms-wiki.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 3168947
+      },
+      {
+        "request": 7,
+        "host": "backrooms-wiki.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 604611
+      },
+      {
+        "request": 8,
+        "host": "backrooms-wiki.wdfiles.com",
+        "status": 200,
+        "receivedBytes": 425229
+      },
+      {
+        "request": 9,
+        "host": "images.unsplash.com",
+        "status": 200,
+        "receivedBytes": 2214092
+      }
+    ]
+  },
+  "protectedFilesUnchanged": true
+}

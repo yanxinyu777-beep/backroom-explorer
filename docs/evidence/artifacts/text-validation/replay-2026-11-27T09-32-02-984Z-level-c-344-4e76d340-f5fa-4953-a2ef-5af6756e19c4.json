@@ -1,0 +1,2961 @@
+{
+  "slug": "level-c-344",
+  "actionText": "观察刚刚切入后的周围环境",
+  "recordedAt": "2026-11-27T09:32:02.984Z",
+  "passed": false,
+  "rejectedNarrative": "切入前，现实里，我每天的生活都被死板的生物钟牢牢框死。\n\n每天早晨准点被闹钟从床上拽起来，胡乱套上熨烫平整却略显僵硬的衬衫，挤进早高峰像沙丁鱼罐头一样的地铁。在写字楼密闭的格子里对着发蓝光的屏幕敲打一天，把时间全部廉价换给微薄的薪水。我当时总抱怨日子像一条看不见出口的单调走廊，对所谓未知的冒险只停留在刷过的帖子里，压根没想过打破日常的代价会是直接脱离原有的一切。落地的瞬间，脚下踩到的是冰冷的金属格栅，发出一声闷响。我站在一条消防楼梯上。往两头望去，这道金属楼梯沿着两侧的墙壁向下、向上无限延伸，看不到尽头，视野被昏暗的光线切得又窄又长。墙面漆色剥落，裸露出大面积锈蚀的红铁，扶手摸不到半点常见的温润质感，只有冰凉粗糙的金属边缘，在昏沉光线里泛着冷硬的反光。\n\n耳畔只有我自己略显急促的呼吸声，在金属结构的回廊里荡出微弱的共鸣。远处似乎传来模糊的金属轻响，但分辨不清到底是结构自然震颤，还是别的动静，声音轻得刚够让人分神，没法断定来源，更没法据此判断周遭安全。\n\n我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里。心口莫名紧了一下，随之反倒生出一种久违的、彻底摆脱了打卡与汇报的轻快，这感觉谈不上全然的安心，却也让我能沉下心去仔细看眼前的境况。\n\n楼梯的间隙处装着感应式电灯，不过上下隔层都有损坏的灯座，不少区域完全陷入昏暗，仅剩的几盏亮灯，也只是把周遭照出一片窄小的亮斑，光晕边缘的黑暗层层叠叠，深不见底。楼梯沿墙安装着消防水管，管身是普通的金属色泽，接口处缠着已经发脆的密封条，看着和写字楼楼道里的设施没什么区别，只是眼前这条梯子没有尽头，带着说不出的压抑。\n\n我下意识抬了抬手腕，手电的光束刚亮起，光线就受着不知名的限制，在黑沉的空气里只能照出短短一小段范围，再往外便全被厚重的黑暗吞没，根本没有办法撑开更开阔的视野，连远处楼梯的转折都看不清。我试着往更深的黑暗里盯视，视野所及仍是被有限光线牢牢截断，光线照不到的地方全裹在一片沉暗里。\n\n往下几阶的楼梯转角处，两盏感应灯同时暗了下去，原本就狭窄的可见范围再度缩小。我站在原处，能清晰感觉到这处空间对光源的排斥，不管光有多强，都没法冲破这片区域固有的昏暗。\n\n除了眼前孤立的楼梯，这里没有任何参照，也看不到别的通路。我试着在意识里连一下网络，信号微弱又断续，基本上没法联系上别处，信号的不稳定让我彻底断了向外求援的指望，只能把视线收回眼前这道看不到头、又处处受限的金属楼梯。\n\n此时，我目光落在楼梯拐角处的消防水管上。管身沿着墙面固定，接口完好，在昏光下看不出任何异样，只安静地嵌在锈蚀的墙面里，成了这漫长又封闭的楼梯上，唯一清晰的固定物。",
+  "quality": {
+    "valid": false,
+    "errors": [
+      {
+        "code": "character_memory_scope",
+        "severity": "high",
+        "message": "这段往事有196汉字，超过最多140汉字的限制；只缩短这一段往事，不缩短当前场面。",
+        "details": [
+          "我当时总抱怨日子像一条看不见出口的单调走廊，对所谓未知的冒险只停留在刷过的帖子里，压根没想过打破日常的代价会是直接脱离原有的一切。落地的瞬间，脚下踩到的是冰冷的金属格栅，发出一声闷响。我站在一条消防楼梯上。往两头望去，这道金属楼梯沿着两侧的墙壁向下、向上无限延伸，看不到尽头，视野被昏暗的光线切得又窄又长。墙面漆色剥落，裸露出大面积锈蚀的红铁，扶手摸不到半点常见的温润质感，只有冰凉粗糙的金属边缘，在昏沉光线里泛着冷硬的反光。"
+        ]
+      },
+      {
+        "code": "unsupported_scene_assertion",
+        "severity": "high",
+        "message": "正文新增未获来源或结算支持的细节：没有现场存在依据的屏幕、正文否认实际库存、无依据的物件缺失结论",
+        "details": [
+          "在写字楼密闭的格子里对着发蓝光的屏幕敲打一天，把时间全部廉价换给微薄的薪水。",
+          "我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里",
+          "我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里"
+        ],
+        "unsupportedDetails": [
+          {
+            "identity": "没有现场存在依据的屏幕",
+            "evidence": "在写字楼密闭的格子里对着发蓝光的屏幕敲打一天，把时间全部廉价换给微薄的薪水。",
+            "fragment": "屏幕",
+            "pruneMode": "sentence"
+          },
+          {
+            "identity": "正文否认实际库存",
+            "evidence": "我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里",
+            "fragment": "口袋，指尖却只碰到空无一物",
+            "pruneMode": "sentence"
+          },
+          {
+            "identity": "无依据的物件缺失结论",
+            "evidence": "我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里",
+            "fragment": "空无一物",
+            "pruneMode": "clause",
+            "claim": {
+              "family": "object",
+              "target": "物件",
+              "predicate": "absent",
+              "scope": {
+                "domain": "current",
+                "carrier": "指尖却只碰到",
+                "side": "",
+                "allCarriers": false,
+                "temporal": "",
+                "exceptions": ""
+              },
+              "start": 450,
+              "end": 454,
+              "unresolved": false
+            }
+          }
+        ]
+      },
+      {
+        "code": "unchosen_contact_action",
+        "message": "纯观察回合擅自触摸、敲击或试探现场物体",
+        "severity": "high",
+        "details": [
+          "我下意识抬手摸向口袋"
+        ]
+      },
+      {
+        "code": "unauthorized_relocation",
+        "message": "非移动行动的正文擅自改变玩家位置",
+        "severity": "high",
+        "details": [
+          "没一件跟着我来到这里"
+        ]
+      }
+    ],
+    "warnings": [
+      {
+        "code": "single_negative_reaction",
+        "severity": "low",
+        "category": "editorial",
+        "message": "有一次退避或否定反应；它本身不是循环，仅检查是否服务此刻处境。"
+      },
+      {
+        "code": "lexical_repetition",
+        "severity": "low",
+        "category": "editorial",
+        "message": "对象名称出现较多，检查是否重复解释；单凭名词次数不能判定动作或内容复读。",
+        "details": [
+          {
+            "phrase": "楼梯",
+            "count": 10,
+            "paragraphCount": 6,
+            "repeatedContexts": 1
+          }
+        ]
+      }
+    ],
+    "score": 16
+  },
+  "revisions": [
+    {
+      "attempt": 1,
+      "stage": "draft",
+      "accepted": true,
+      "creativeCallsUsed": 1,
+      "metrics": {
+        "digest": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+        "han": 1025,
+        "defects": {
+          "character_memory_scope": 1,
+          "unsupported_scene_assertion": 3,
+          "unchosen_contact_action": 1,
+          "unauthorized_relocation": 1
+        },
+        "editorial": {
+          "lexical_repetition": 1
+        },
+        "passed": false
+      }
+    },
+    {
+      "attempt": "source-semantic-review",
+      "stage": "progress-repair-final-source-review",
+      "accepted": false,
+      "version": "draft-bound-four-drafts-v3-verified-working-base",
+      "sourceReviewVersion": "source-action-state-sentence-review-v17-explicit-live-memory",
+      "status": "edited_draft_failed_local_check",
+      "publicationReady": false,
+      "reviewCompleted": false,
+      "draftCount": 2,
+      "maxDrafts": 2,
+      "reviewCalls": 1,
+      "sourceReviewCalls": 1,
+      "progressReviewCalls": 0,
+      "repairCalls": 1,
+      "protocolCorrectionCalls": 0,
+      "workingBaseUses": 0,
+      "schedule": "first-review-then-edit-and-final",
+      "progressSharesFullReviewResponse": true,
+      "attempts": [
+        {
+          "stage": "source_semantic_review",
+          "reviewStage": "first_draft_diagnosis",
+          "draftAttempt": 1,
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "fcc084e218fa8b609c942de74462080aecd6b89df9249dd8088256c88201eae5",
+              "sourceSha256": "22ab49706aae13d8523505b8ebc512311c2e85d0fab02308d6aa527e77fc2b26",
+              "actionSha256": "d6254a9df9c1a695fe2852192cb5726963197e18c60386cadfde6819bc732d8f",
+              "stateSha256": "80a0c5ac44e2ca25c2a9629b78200633692a80bf93dda1ecdc8e30b725778130"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 19,
+              "submittedSourceUnits": 19,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "3a1ca1a90199119d14196c7c58dc956dc13b2e9ee6cc712db13d7c4cacb0870b",
+            "packetSha256": "22766445b4bedf185026408b06638a41e4eeff3427991b73a2e4afdde327e4a2",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": null,
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "a1a75ce09976b2da15a4049e37fe5f4625b7199c32f348cfd45d29c9eed78c7d"
+          },
+          "promptCharacters": 5023
+        },
+        {
+          "stage": "reviewed_revision_decision",
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false,
+          "metrics": {
+            "digest": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+            "han": 1025,
+            "defects": {
+              "character_memory_scope": 1,
+              "unsupported_scene_assertion": 3,
+              "unchosen_contact_action": 1,
+              "unauthorized_relocation": 1
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "consecutiveNoImprovement": 0,
+          "retainedBestNarrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+          "workingBase": {
+            "eligible": false,
+            "reason": "initial_or_changed_context"
+          }
+        },
+        {
+          "stage": "edited_draft_local_hold",
+          "draftAttempt": 2,
+          "defects": {
+            "character_memory_scope": 1,
+            "unauthorized_relocation": 1
+          }
+        }
+      ],
+      "drafts": [
+        {
+          "draft": 1,
+          "narrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+          "receipt": {
+            "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+            "binding": {
+              "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+              "findingsVersion": "bound-sentence-findings-v7-display-targets",
+              "sourceProjectionVersion": "review-source-projection-v1",
+              "narrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+              "appearancePolicyVersion": "visible-neutral-appearance-v1",
+              "appearancePolicySha256": "961c77b039907913f54880580897312d189d74292c1372c6769fdb64fe02e326",
+              "sourceClaimAuthoritySha256": "fcc084e218fa8b609c942de74462080aecd6b89df9249dd8088256c88201eae5",
+              "sourceSha256": "22ab49706aae13d8523505b8ebc512311c2e85d0fab02308d6aa527e77fc2b26",
+              "actionSha256": "d6254a9df9c1a695fe2852192cb5726963197e18c60386cadfde6819bc732d8f",
+              "stateSha256": "80a0c5ac44e2ca25c2a9629b78200633692a80bf93dda1ecdc8e30b725778130"
+            },
+            "sourceCoverage": {
+              "mode": "all-source-units",
+              "rawSourceUnits": 19,
+              "submittedSourceUnits": 19,
+              "fullSourceInPrompt": true,
+              "unboundWritingFacts": []
+            },
+            "bindingSha256": "3a1ca1a90199119d14196c7c58dc956dc13b2e9ee6cc712db13d7c4cacb0870b",
+            "packetSha256": "22766445b4bedf185026408b06638a41e4eeff3427991b73a2e4afdde327e4a2",
+            "status": "completed",
+            "protocolValid": true,
+            "reviewCompleted": true,
+            "memoryDecision": null,
+            "memoryHolds": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "protocolFaultHistory": [],
+            "reviewCorrections": [],
+            "protocolNormalizations": [],
+            "issues": [],
+            "suggestions": [],
+            "rejected": [],
+            "priorRejections": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "a1a75ce09976b2da15a4049e37fe5f4625b7199c32f348cfd45d29c9eed78c7d"
+          },
+          "progressReceipt": {
+            "version": "narrative-progress-v7-compact-assertion-findings",
+            "bindingSha256": "3a1ca1a90199119d14196c7c58dc956dc13b2e9ee6cc712db13d7c4cacb0870b",
+            "packetSha256": "22766445b4bedf185026408b06638a41e4eeff3427991b73a2e4afdde327e4a2",
+            "narrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+            "reviewCompleted": true,
+            "protocolValid": true,
+            "status": "completed",
+            "issues": [],
+            "rejected": [],
+            "protocolHolds": [],
+            "unboundFindings": [],
+            "literaryAcceptance": false,
+            "factualProof": false,
+            "receiptSha256": "0df4026555955608bc0b8a2328f8b63444fd5d00887b10fe1173ea798eeaf4e4"
+          },
+          "programPassed": false,
+          "unresolvedKnownIssues": [],
+          "metrics": {
+            "digest": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+            "han": 1025,
+            "defects": {
+              "character_memory_scope": 1,
+              "unsupported_scene_assertion": 3,
+              "unchosen_contact_action": 1,
+              "unauthorized_relocation": 1
+            },
+            "editorial": {
+              "lexical_repetition": 1
+            },
+            "passed": false
+          },
+          "decision": {
+            "draft": 1,
+            "accepted": true,
+            "reason": "initial_draft",
+            "improved": [],
+            "regressed": [],
+            "measuredOnly": true,
+            "literaryAcceptance": false
+          }
+        }
+      ],
+      "decisions": [
+        {
+          "draft": 1,
+          "accepted": true,
+          "reason": "initial_draft",
+          "improved": [],
+          "regressed": [],
+          "measuredOnly": true,
+          "literaryAcceptance": false
+        }
+      ],
+      "unresolvedKnownIssues": [],
+      "progressReview": {
+        "receipt": {
+          "version": "narrative-progress-v7-compact-assertion-findings",
+          "bindingSha256": "3a1ca1a90199119d14196c7c58dc956dc13b2e9ee6cc712db13d7c4cacb0870b",
+          "packetSha256": "22766445b4bedf185026408b06638a41e4eeff3427991b73a2e4afdde327e4a2",
+          "narrativeSha256": "9c81a08f9c1f8e4b0df8ef0ec76e3d7e69988216021dc2062b4b18d905516c99",
+          "reviewCompleted": true,
+          "protocolValid": true,
+          "status": "completed",
+          "issues": [],
+          "rejected": [],
+          "protocolHolds": [],
+          "unboundFindings": [],
+          "literaryAcceptance": false,
+          "factualProof": false,
+          "receiptSha256": "0df4026555955608bc0b8a2328f8b63444fd5d00887b10fe1173ea798eeaf4e4"
+        },
+        "postRepairStatus": "edited_draft_failed_local_check"
+      },
+      "literaryAcceptance": false,
+      "factualProof": false
+    }
+  ],
+  "inputFacts": {
+    "allowedFacts": [
+      "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+      "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+      "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+      "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+      "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+      "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+      "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+      "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+      "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+      "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+      "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+      "生存难度：生存難度："
+    ],
+    "validationFacts": [
+      "生存难度：生存難度：",
+      "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+      "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+      "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+      "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+      "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+      "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+      "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+      "其原因未知。",
+      "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+      "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+      "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+      "Level C-344中的所有楼梯口均无法打开。",
+      "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+      "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+      "以下内容未经确认！",
+      "该实体出现后，其后方的楼梯口将会被打开。"
+    ],
+    "validationSourceRecords": [
+      {
+        "section": [],
+        "text": "生存难度：生存難度：",
+        "entryIndex": 0,
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "0:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 10
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [],
+        "text": "等级等級 2",
+        "entryIndex": 1,
+        "sourceRef": {
+          "entryIndex": 1,
+          "text": "等级等級 2",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "{$one}",
+        "entryIndex": 2,
+        "sourceRef": {
+          "entryIndex": 2,
+          "text": "{$one}",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "{$two}",
+        "entryIndex": 3,
+        "sourceRef": {
+          "entryIndex": 3,
+          "text": "{$two}",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "{$three}",
+        "entryIndex": 4,
+        "sourceRef": {
+          "entryIndex": 4,
+          "text": "{$three}",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [],
+        "text": "Level C-344是后室C层群的第344层。",
+        "entryIndex": 5,
+        "sourceRef": {
+          "entryIndex": 5,
+          "text": "Level C-344是后室C层群的第344层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": []
+        },
+        "applicability": [
+          {
+            "unitId": "5:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 24
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "流浪者拍摄的图片",
+        "entryIndex": 6,
+        "sourceRef": {
+          "entryIndex": 6,
+          "text": "流浪者拍摄的图片",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "entryIndex": 7,
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "7:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 30
+          },
+          {
+            "unitId": "7:0:1",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 30,
+            "charEnd": 59
+          },
+          {
+            "unitId": "7:0:2",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 59,
+            "charEnd": 94
+          },
+          {
+            "unitId": "7:0:3",
+            "role": "conditional-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 94,
+            "charEnd": 124,
+            "conditions": "流浪者在进入Level C-344时，会随机出现在任意楼层。"
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "Level C-344中的所有楼梯口均无法打开。",
+        "entryIndex": 8,
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-344中的所有楼梯口均无法打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "8:0:0",
+            "role": "known-rule",
+            "disposition": "known-rule-not-action",
+            "charStart": 0,
+            "charEnd": 24
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+        "entryIndex": 9,
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "9:0:0",
+            "role": "reported",
+            "disposition": "epistemic-not-current",
+            "charStart": 0,
+            "charEnd": 44
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+        "entryIndex": 10,
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "10:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 95
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+        "entryIndex": 11,
+        "sourceRef": {
+          "entryIndex": 11,
+          "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "11:0:0",
+            "role": "reported",
+            "disposition": "epistemic-not-current",
+            "charStart": 0,
+            "charEnd": 83
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+        "entryIndex": 12,
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "12:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 38
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+        "entryIndex": 13,
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "13:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 42
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+        "entryIndex": 14,
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "14:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 59
+          },
+          {
+            "unitId": "14:0:1",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 59,
+            "charEnd": 65
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "警告！以下内容未经确认！",
+        "entryIndex": 15,
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "警告！以下内容未经确认！",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "15:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 3
+          },
+          {
+            "unitId": "15:0:1",
+            "role": "uncertain-knowledge",
+            "disposition": "epistemic-not-current",
+            "charStart": 3,
+            "charEnd": 12
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "描述"
+        ],
+        "text": "在一次M.E.G.对Level C-344的探索过程中，流浪者在向上探索第119层时，在楼梯口发现一具尸体，发现时尸体已经被烧焦成碳化，并穿着一套消防服，摆出向前跑的姿势。在其尸体旁边的墙上写有“谢谢你，我的英雄”。",
+        "entryIndex": 16,
+        "sourceRef": {
+          "entryIndex": 16,
+          "text": "在一次M.E.G.对Level C-344的探索过程中，流浪者在向上探索第119层时，在楼梯口发现一具尸体，发现时尸体已经被烧焦成碳化，并穿着一套消防服，摆出向前跑的姿势。在其尸体旁边的墙上写有“谢谢你，我的英雄”。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "实体"
+        ],
+        "text": "实体头部照片",
+        "entryIndex": 17,
+        "sourceRef": {
+          "entryIndex": 17,
+          "text": "实体头部照片",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "实体"
+        ],
+        "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+        "entryIndex": 18,
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "18:0:0",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 0,
+            "charEnd": 97
+          },
+          {
+            "unitId": "18:0:1",
+            "role": "observation",
+            "disposition": "unbound-source-description",
+            "charStart": 97,
+            "charEnd": 165
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "实体"
+        ],
+        "text": "该实体出现后，其后方的楼梯口将会被打开。",
+        "entryIndex": 19,
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "该实体出现后，其后方的楼梯口将会被打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ]
+        },
+        "applicability": [
+          {
+            "unitId": "19:0:0",
+            "role": "behavior-knowledge",
+            "disposition": "conditional-not-triggered",
+            "charStart": 0,
+            "charEnd": 20
+          }
+        ],
+        "archiveOnly": false
+      },
+      {
+        "section": [
+          "基地、前哨与社区"
+        ],
+        "text": "该层级不存在已知的基地、前哨和社区。",
+        "entryIndex": 20,
+        "sourceRef": {
+          "entryIndex": 20,
+          "text": "该层级不存在已知的基地、前哨和社区。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "基地、前哨与社区"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "在C层群内的任何层级，从该层级中的楼梯切出时，有极小的概率会被传送至Level C-344。",
+        "entryIndex": 21,
+        "sourceRef": {
+          "entryIndex": 21,
+          "text": "在C层群内的任何层级，从该层级中的楼梯切出时，有极小的概率会被传送至Level C-344。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "入口"
+        ],
+        "text": "在Level 0切出时，如果你携带任何材料的红色管子，极大概率会被传送至Level C-344。",
+        "entryIndex": 22,
+        "sourceRef": {
+          "entryIndex": 22,
+          "text": "在Level 0切出时，如果你携带任何材料的红色管子，极大概率会被传送至Level C-344。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "入口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "在出现的楼层向上爬3层再向下爬5层触碰楼梯门即可传送到Level C-102。",
+        "entryIndex": 23,
+        "sourceRef": {
+          "entryIndex": 23,
+          "text": "在出现的楼层向上爬3层再向下爬5层触碰楼梯门即可传送到Level C-102。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "当实体出现时通过实体后方打开的楼梯口即可传送到切入Level C-344之前的层级。",
+        "entryIndex": 24,
+        "sourceRef": {
+          "entryIndex": 24,
+          "text": "当实体出现时通过实体后方打开的楼梯口即可传送到切入Level C-344之前的层级。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "作者：zhi_cheng233",
+        "entryIndex": 25,
+        "sourceRef": {
+          "entryIndex": 25,
+          "text": "作者：zhi_cheng233",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "图片来源：由zhi_cheng233 拍摄并上传，遵循CC BY-SA 3.0。",
+        "entryIndex": 26,
+        "sourceRef": {
+          "entryIndex": 26,
+          "text": "图片来源：由zhi_cheng233 拍摄并上传，遵循CC BY-SA 3.0。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      },
+      {
+        "section": [
+          "入口与出口",
+          "出口"
+        ],
+        "text": "« Level C-343 | Level C-344 | Level C-345 »",
+        "entryIndex": 27,
+        "sourceRef": {
+          "entryIndex": 27,
+          "text": "« Level C-343 | Level C-344 | Level C-345 »",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "入口与出口",
+            "出口"
+          ]
+        },
+        "applicability": [],
+        "archiveOnly": true
+      }
+    ],
+    "validationSourceView": {
+      "version": "source-turn-v7-narrated-visit-boundaries",
+      "sourceEntries": [
+        {
+          "section": [],
+          "text": "生存难度：生存難度：",
+          "entryIndex": 0,
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "0:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 10
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [],
+          "text": "等级等級 2",
+          "entryIndex": 1,
+          "sourceRef": {
+            "entryIndex": 1,
+            "text": "等级等級 2",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "{$one}",
+          "entryIndex": 2,
+          "sourceRef": {
+            "entryIndex": 2,
+            "text": "{$one}",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "{$two}",
+          "entryIndex": 3,
+          "sourceRef": {
+            "entryIndex": 3,
+            "text": "{$two}",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "{$three}",
+          "entryIndex": 4,
+          "sourceRef": {
+            "entryIndex": 4,
+            "text": "{$three}",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [],
+          "text": "Level C-344是后室C层群的第344层。",
+          "entryIndex": 5,
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-344是后室C层群的第344层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": []
+          },
+          "applicability": [
+            {
+              "unitId": "5:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 24
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "流浪者拍摄的图片",
+          "entryIndex": 6,
+          "sourceRef": {
+            "entryIndex": 6,
+            "text": "流浪者拍摄的图片",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "entryIndex": 7,
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "7:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 30
+            },
+            {
+              "unitId": "7:0:1",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 30,
+              "charEnd": 59
+            },
+            {
+              "unitId": "7:0:2",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 59,
+              "charEnd": 94
+            },
+            {
+              "unitId": "7:0:3",
+              "role": "conditional-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 94,
+              "charEnd": 124,
+              "conditions": "流浪者在进入Level C-344时，会随机出现在任意楼层。"
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "Level C-344中的所有楼梯口均无法打开。",
+          "entryIndex": 8,
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-344中的所有楼梯口均无法打开。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "8:0:0",
+              "role": "known-rule",
+              "disposition": "known-rule-not-action",
+              "charStart": 0,
+              "charEnd": 24
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "entryIndex": 9,
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "9:0:0",
+              "role": "reported",
+              "disposition": "epistemic-not-current",
+              "charStart": 0,
+              "charEnd": 44
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+          "entryIndex": 10,
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "10:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 95
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "entryIndex": 11,
+          "sourceRef": {
+            "entryIndex": 11,
+            "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "11:0:0",
+              "role": "reported",
+              "disposition": "epistemic-not-current",
+              "charStart": 0,
+              "charEnd": 83
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+          "entryIndex": 12,
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "12:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 38
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+          "entryIndex": 13,
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "13:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 42
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+          "entryIndex": 14,
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "14:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 59
+            },
+            {
+              "unitId": "14:0:1",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 59,
+              "charEnd": 65
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "警告！以下内容未经确认！",
+          "entryIndex": 15,
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "警告！以下内容未经确认！",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "15:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 3
+            },
+            {
+              "unitId": "15:0:1",
+              "role": "uncertain-knowledge",
+              "disposition": "epistemic-not-current",
+              "charStart": 3,
+              "charEnd": 12
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "描述"
+          ],
+          "text": "在一次M.E.G.对Level C-344的探索过程中，流浪者在向上探索第119层时，在楼梯口发现一具尸体，发现时尸体已经被烧焦成碳化，并穿着一套消防服，摆出向前跑的姿势。在其尸体旁边的墙上写有“谢谢你，我的英雄”。",
+          "entryIndex": 16,
+          "sourceRef": {
+            "entryIndex": 16,
+            "text": "在一次M.E.G.对Level C-344的探索过程中，流浪者在向上探索第119层时，在楼梯口发现一具尸体，发现时尸体已经被烧焦成碳化，并穿着一套消防服，摆出向前跑的姿势。在其尸体旁边的墙上写有“谢谢你，我的英雄”。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "实体"
+          ],
+          "text": "实体头部照片",
+          "entryIndex": 17,
+          "sourceRef": {
+            "entryIndex": 17,
+            "text": "实体头部照片",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "实体"
+          ],
+          "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "entryIndex": 18,
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "18:0:0",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 0,
+              "charEnd": 97
+            },
+            {
+              "unitId": "18:0:1",
+              "role": "observation",
+              "disposition": "unbound-source-description",
+              "charStart": 97,
+              "charEnd": 165
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "实体"
+          ],
+          "text": "该实体出现后，其后方的楼梯口将会被打开。",
+          "entryIndex": 19,
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "该实体出现后，其后方的楼梯口将会被打开。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ]
+          },
+          "applicability": [
+            {
+              "unitId": "19:0:0",
+              "role": "behavior-knowledge",
+              "disposition": "conditional-not-triggered",
+              "charStart": 0,
+              "charEnd": 20
+            }
+          ],
+          "archiveOnly": false
+        },
+        {
+          "section": [
+            "基地、前哨与社区"
+          ],
+          "text": "该层级不存在已知的基地、前哨和社区。",
+          "entryIndex": 20,
+          "sourceRef": {
+            "entryIndex": 20,
+            "text": "该层级不存在已知的基地、前哨和社区。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "基地、前哨与社区"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "在C层群内的任何层级，从该层级中的楼梯切出时，有极小的概率会被传送至Level C-344。",
+          "entryIndex": 21,
+          "sourceRef": {
+            "entryIndex": 21,
+            "text": "在C层群内的任何层级，从该层级中的楼梯切出时，有极小的概率会被传送至Level C-344。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "入口"
+          ],
+          "text": "在Level 0切出时，如果你携带任何材料的红色管子，极大概率会被传送至Level C-344。",
+          "entryIndex": 22,
+          "sourceRef": {
+            "entryIndex": 22,
+            "text": "在Level 0切出时，如果你携带任何材料的红色管子，极大概率会被传送至Level C-344。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "入口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "在出现的楼层向上爬3层再向下爬5层触碰楼梯门即可传送到Level C-102。",
+          "entryIndex": 23,
+          "sourceRef": {
+            "entryIndex": 23,
+            "text": "在出现的楼层向上爬3层再向下爬5层触碰楼梯门即可传送到Level C-102。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "当实体出现时通过实体后方打开的楼梯口即可传送到切入Level C-344之前的层级。",
+          "entryIndex": 24,
+          "sourceRef": {
+            "entryIndex": 24,
+            "text": "当实体出现时通过实体后方打开的楼梯口即可传送到切入Level C-344之前的层级。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "作者：zhi_cheng233",
+          "entryIndex": 25,
+          "sourceRef": {
+            "entryIndex": 25,
+            "text": "作者：zhi_cheng233",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "图片来源：由zhi_cheng233 拍摄并上传，遵循CC BY-SA 3.0。",
+          "entryIndex": 26,
+          "sourceRef": {
+            "entryIndex": 26,
+            "text": "图片来源：由zhi_cheng233 拍摄并上传，遵循CC BY-SA 3.0。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        },
+        {
+          "section": [
+            "入口与出口",
+            "出口"
+          ],
+          "text": "« Level C-343 | Level C-344 | Level C-345 »",
+          "entryIndex": 27,
+          "sourceRef": {
+            "entryIndex": 27,
+            "text": "« Level C-343 | Level C-344 | Level C-345 »",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "入口与出口",
+              "出口"
+            ]
+          },
+          "applicability": [],
+          "archiveOnly": true
+        }
+      ],
+      "currentObservations": [],
+      "currentRules": [
+        {
+          "id": "8:0:0",
+          "text": "Level C-344中的所有楼梯口均无法打开。",
+          "originalText": "Level C-344中的所有楼梯口均无法打开。",
+          "sourceRef": {
+            "entryIndex": 8,
+            "text": "Level C-344中的所有楼梯口均无法打开。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 24
+          },
+          "entryIndex": 8,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "known-rule",
+          "validationDisposition": "known-rule-not-action"
+        }
+      ],
+      "conditionalRules": [
+        {
+          "id": "7:0:3",
+          "text": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "originalText": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 94,
+            "charEnd": 124
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 3,
+          "region": "",
+          "location": "",
+          "conditions": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "conditional-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        },
+        {
+          "id": "19:0:0",
+          "text": "该实体出现后，其后方的楼梯口将会被打开。",
+          "originalText": "该实体出现后，其后方的楼梯口将会被打开。",
+          "sourceRef": {
+            "entryIndex": 19,
+            "text": "该实体出现后，其后方的楼梯口将会被打开。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ],
+            "charStart": 0,
+            "charEnd": 20
+          },
+          "entryIndex": 19,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "behavior-knowledge",
+          "validationDisposition": "conditional-not-triggered"
+        }
+      ],
+      "phaseRules": [],
+      "otherPlace": [],
+      "epistemic": [
+        {
+          "id": "9:0:0",
+          "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "originalText": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "sourceRef": {
+            "entryIndex": 9,
+            "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 44
+          },
+          "entryIndex": 9,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "reported",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "11:0:0",
+          "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "originalText": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "sourceRef": {
+            "entryIndex": 11,
+            "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 83
+          },
+          "entryIndex": 11,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "reported",
+          "validationDisposition": "epistemic-not-current"
+        },
+        {
+          "id": "15:0:1",
+          "text": "以下内容未经确认！",
+          "originalText": "以下内容未经确认！",
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "警告！以下内容未经确认！",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 3,
+            "charEnd": 12
+          },
+          "entryIndex": 15,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "uncertain-knowledge",
+          "validationDisposition": "epistemic-not-current"
+        }
+      ],
+      "archiveOnly": [],
+      "unboundDescriptions": [
+        {
+          "id": "0:0:0",
+          "text": "生存难度：生存難度：",
+          "originalText": "生存难度：生存難度：",
+          "sourceRef": {
+            "entryIndex": 0,
+            "text": "生存难度：生存難度：",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 10
+          },
+          "entryIndex": 0,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "5:0:0",
+          "text": "Level C-344是后室C层群的第344层。",
+          "originalText": "Level C-344是后室C层群的第344层。",
+          "sourceRef": {
+            "entryIndex": 5,
+            "text": "Level C-344是后室C层群的第344层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [],
+            "charStart": 0,
+            "charEnd": 24
+          },
+          "entryIndex": 5,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "7:0:0",
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+          "originalText": "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 30
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "7:0:1",
+          "text": "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+          "originalText": "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 30,
+            "charEnd": 59
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "7:0:2",
+          "text": "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+          "originalText": "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+          "sourceRef": {
+            "entryIndex": 7,
+            "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 59,
+            "charEnd": 94
+          },
+          "entryIndex": 7,
+          "unitIndex": 0,
+          "sentenceIndex": 2,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "10:0:0",
+          "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+          "originalText": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+          "sourceRef": {
+            "entryIndex": 10,
+            "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 95
+          },
+          "entryIndex": 10,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "12:0:0",
+          "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+          "originalText": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+          "sourceRef": {
+            "entryIndex": 12,
+            "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 38
+          },
+          "entryIndex": 12,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "13:0:0",
+          "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+          "originalText": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+          "sourceRef": {
+            "entryIndex": 13,
+            "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 42
+          },
+          "entryIndex": 13,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "14:0:0",
+          "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+          "originalText": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 59
+          },
+          "entryIndex": 14,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "14:0:1",
+          "text": "其原因未知。",
+          "originalText": "其原因未知。",
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 59,
+            "charEnd": 65
+          },
+          "entryIndex": 14,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "epistemicQualifier": {
+            "scope": "cause-only",
+            "certainty": "unknown",
+            "sourceRef": {
+              "entryIndex": 14,
+              "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+              "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+              "section": [
+                "描述"
+              ],
+              "charStart": 59,
+              "charEnd": 65
+            }
+          },
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "15:0:0",
+          "text": "警告！",
+          "originalText": "警告！",
+          "sourceRef": {
+            "entryIndex": 15,
+            "text": "警告！以下内容未经确认！",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 0,
+            "charEnd": 3
+          },
+          "entryIndex": 15,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "18:0:0",
+          "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+          "originalText": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ],
+            "charStart": 0,
+            "charEnd": 97
+          },
+          "entryIndex": 18,
+          "unitIndex": 0,
+          "sentenceIndex": 0,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        },
+        {
+          "id": "18:0:1",
+          "text": "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "originalText": "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "sourceRef": {
+            "entryIndex": 18,
+            "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "实体"
+            ],
+            "charStart": 97,
+            "charEnd": 165
+          },
+          "entryIndex": 18,
+          "unitIndex": 0,
+          "sentenceIndex": 1,
+          "region": "",
+          "location": "",
+          "conditions": "",
+          "distanceMeters": null,
+          "remoteSubject": "",
+          "distanceScopeReached": false,
+          "role": "observation",
+          "validationDisposition": "unbound-source-description"
+        }
+      ]
+    },
+    "writingUnits": [
+      {
+        "id": "0:0:0",
+        "text": "生存难度：生存難度：",
+        "originalText": "生存难度：生存難度：",
+        "sourceRef": {
+          "entryIndex": 0,
+          "text": "生存难度：生存難度：",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [],
+          "charStart": 0,
+          "charEnd": 10
+        },
+        "entryIndex": 0,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "0:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:0",
+        "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+        "originalText": "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 30
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:1",
+        "text": "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+        "originalText": "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 30,
+          "charEnd": 59
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:2",
+        "text": "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+        "originalText": "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 59,
+          "charEnd": 94
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 2,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "7:0:2",
+        "derivedIndex": 0
+      },
+      {
+        "id": "10:0:0",
+        "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+        "originalText": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+        "sourceRef": {
+          "entryIndex": 10,
+          "text": "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 95
+        },
+        "entryIndex": 10,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "10:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "12:0:0",
+        "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+        "originalText": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+        "sourceRef": {
+          "entryIndex": 12,
+          "text": "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 38
+        },
+        "entryIndex": 12,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "12:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "13:0:0",
+        "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+        "originalText": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+        "sourceRef": {
+          "entryIndex": 13,
+          "text": "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 42
+        },
+        "entryIndex": 13,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "13:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "14:0:0",
+        "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+        "originalText": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 59
+        },
+        "entryIndex": 14,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "14:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "14:0:1",
+        "text": "其原因未知。",
+        "originalText": "其原因未知。",
+        "sourceRef": {
+          "entryIndex": 14,
+          "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 59,
+          "charEnd": 65
+        },
+        "entryIndex": 14,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "epistemicQualifier": {
+          "scope": "cause-only",
+          "certainty": "unknown",
+          "sourceRef": {
+            "entryIndex": 14,
+            "text": "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。其原因未知。",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+            "section": [
+              "描述"
+            ],
+            "charStart": 59,
+            "charEnd": 65
+          }
+        },
+        "role": "observation",
+        "parentUnitId": "14:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "18:0:0",
+        "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+        "originalText": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ],
+          "charStart": 0,
+          "charEnd": 97
+        },
+        "entryIndex": 18,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "18:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "18:0:1",
+        "text": "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+        "originalText": "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+        "sourceRef": {
+          "entryIndex": 18,
+          "text": "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ],
+          "charStart": 97,
+          "charEnd": 165
+        },
+        "entryIndex": 18,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "observation",
+        "parentUnitId": "18:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "7:0:3",
+        "text": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "originalText": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 94,
+          "charEnd": 124
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "conditional-knowledge",
+        "parentUnitId": "7:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:0",
+        "text": "Level C-344中的所有楼梯口均无法打开。",
+        "originalText": "Level C-344中的所有楼梯口均无法打开。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-344中的所有楼梯口均无法打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 24
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:0",
+        "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+        "originalText": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 44
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "reported",
+        "parentUnitId": "9:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "11:0:0",
+        "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+        "originalText": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+        "sourceRef": {
+          "entryIndex": 11,
+          "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 83
+        },
+        "entryIndex": 11,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "reported",
+        "parentUnitId": "11:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:1",
+        "text": "以下内容未经确认！",
+        "originalText": "以下内容未经确认！",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "警告！以下内容未经确认！",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 3,
+          "charEnd": 12
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "15:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:0",
+        "text": "该实体出现后，其后方的楼梯口将会被打开。",
+        "originalText": "该实体出现后，其后方的楼梯口将会被打开。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "该实体出现后，其后方的楼梯口将会被打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ],
+          "charStart": 0,
+          "charEnd": 20
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "19:0:0",
+        "derivedIndex": 0
+      }
+    ],
+    "writingSourceFacts": [
+      "生存难度：生存難度：",
+      "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+      "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+      "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+      "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+      "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+      "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+      "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+      "其原因未知。",
+      "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+      "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。",
+      "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+      "Level C-344中的所有楼梯口均无法打开。",
+      "该实体出现后，其后方的楼梯口将会被打开。"
+    ],
+    "observationFacts": [
+      "生存难度：生存難度：",
+      "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+      "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+      "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+      "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+      "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+      "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+      "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。",
+      "其原因未知。",
+      "Level C-344中的实体通常在流浪者逗留Level C-344超过15分钟后在阴暗地方（通常在楼梯门旁）出现，主要特征为深红色的眼瞳和白色头骨，该实体通常只被观察到头部，其他特征尚不明确。",
+      "该实体并不会主动靠近或攻击流浪者，但有足够的证据表明该实体与流浪者在Level C-344逗留超过15分钟后变得极具攻击性最终自杀有关。"
+    ],
+    "knowledgeFacts": [
+      {
+        "id": "7:0:3",
+        "text": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "originalText": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "sourceRef": {
+          "entryIndex": 7,
+          "text": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。流浪者在进入Level C-344时，会随机出现在任意楼层。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 94,
+          "charEnd": 124
+        },
+        "entryIndex": 7,
+        "unitIndex": 0,
+        "sentenceIndex": 3,
+        "region": "",
+        "location": "",
+        "conditions": "流浪者在进入Level C-344时，会随机出现在任意楼层。",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "conditional-knowledge",
+        "parentUnitId": "7:0:3",
+        "derivedIndex": 0
+      },
+      {
+        "id": "8:0:0",
+        "text": "Level C-344中的所有楼梯口均无法打开。",
+        "originalText": "Level C-344中的所有楼梯口均无法打开。",
+        "sourceRef": {
+          "entryIndex": 8,
+          "text": "Level C-344中的所有楼梯口均无法打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 24
+        },
+        "entryIndex": 8,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "known-rule",
+        "parentUnitId": "8:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "9:0:0",
+        "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+        "originalText": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+        "sourceRef": {
+          "entryIndex": 9,
+          "text": "大部分流浪者反映在Level C-344会感到一阵的窒息感，并随着时间的增加而变得强烈。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 44
+        },
+        "entryIndex": 9,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "reported",
+        "parentUnitId": "9:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "11:0:0",
+        "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+        "originalText": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+        "sourceRef": {
+          "entryIndex": 11,
+          "text": "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 0,
+          "charEnd": 83
+        },
+        "entryIndex": 11,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "reported",
+        "parentUnitId": "11:0:0",
+        "derivedIndex": 0
+      },
+      {
+        "id": "15:0:1",
+        "text": "以下内容未经确认！",
+        "originalText": "以下内容未经确认！",
+        "sourceRef": {
+          "entryIndex": 15,
+          "text": "警告！以下内容未经确认！",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "描述"
+          ],
+          "charStart": 3,
+          "charEnd": 12
+        },
+        "entryIndex": 15,
+        "unitIndex": 0,
+        "sentenceIndex": 1,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "uncertain-knowledge",
+        "parentUnitId": "15:0:1",
+        "derivedIndex": 0
+      },
+      {
+        "id": "19:0:0",
+        "text": "该实体出现后，其后方的楼梯口将会被打开。",
+        "originalText": "该实体出现后，其后方的楼梯口将会被打开。",
+        "sourceRef": {
+          "entryIndex": 19,
+          "text": "该实体出现后，其后方的楼梯口将会被打开。",
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+          "section": [
+            "实体"
+          ],
+          "charStart": 0,
+          "charEnd": 20
+        },
+        "entryIndex": 19,
+        "unitIndex": 0,
+        "sentenceIndex": 0,
+        "region": "",
+        "location": "",
+        "conditions": "",
+        "distanceMeters": null,
+        "remoteSubject": "",
+        "distanceScopeReached": false,
+        "role": "behavior-knowledge",
+        "parentUnitId": "19:0:0",
+        "derivedIndex": 0
+      }
+    ],
+    "sourceScope": {
+      "version": 1,
+      "levelSlug": "level-c-344",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-344",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "6e882b3bb9f7f41c76c8657a6f4e4568b8da067981a05d4b9d4418cfc3469e34",
+      "region": "",
+      "location": "",
+      "selectionReason": "unbound",
+      "sourceRefs": []
+    },
+    "sourceScopeAudit": {
+      "projectionVersion": "source-turn-v7-narrated-visit-boundaries",
+      "observationCount": 13,
+      "knowledgeCount": 6,
+      "withheldCount": 0,
+      "scopeValid": true,
+      "scopeBound": false,
+      "selectionReason": "unbound"
+    },
+    "selectionAudit": {
+      "candidates": 17,
+      "deduplicated": 17,
+      "selected": 12,
+      "chars": 630,
+      "categories": [
+        "space",
+        "rule"
+      ],
+      "limit": {
+        "count": 12,
+        "chars": 4800
+      }
+    },
+    "spaceDescription": "Level C-344的外观为一条消防楼梯，并上下无限延伸。在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+    "entityPolicy": "documented-only",
+    "documentedEntities": [
+      "未分类实体"
+    ],
+    "documentedHazards": [],
+    "documentedObjects": [
+      "门",
+      "楼梯"
+    ],
+    "documentedPaths": [
+      "楼梯",
+      "门"
+    ]
+  },
+  "developmentFacts": [
+    "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+    "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+    "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+    "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+    "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+    "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+    "根据目前大部分流浪者提供的证据来看Level C-344似乎对拍摄与记录行为会造成各种影响，主要表现为：拍摄内容噪点、锐化异常严重，或出现流浪者无法看到的文字的现象。",
+    "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。"
+  ],
+  "writingFacts": [
+    "Level C-344的外观为一条消防楼梯，并上下无限延伸。",
+    "任何流浪者在Level C-344不能逗留超过15分钟，任何超出其时间的冒险者在切出Level C-344一段时间后将表现得极具攻击性，并在一个月至两个月后死亡，多表现为自杀且手法极其残忍。",
+    "Level C-344已确认在其消防水管中含有大量的杏仁水，其含量尚不明确。",
+    "任何功率的发光工具在Level C-344仅能维持一米至三米的可见度。",
+    "在楼层与楼层之间均有感应式电灯，但部分楼层电灯为损坏状态。",
+    "该实体出现后，其后方的楼梯口将会被打开。",
+    "Level C-344的Wi-Fi信号表现得非常不稳定，几乎很难与其他层级取得联系。",
+    "M.E.G.曾对Level C-344进行过数次探索行动，但M.E.G.后期停止了对Level C-344的探索行动。"
+  ],
+  "memoryCue": "",
+  "actionAuthority": {
+    "actionKind": "observe",
+    "canRelocate": false,
+    "capabilityIds": [],
+    "activeItems": [],
+    "receivedItems": [],
+    "inventoryItems": [
+      "手电筒",
+      "杏仁水",
+      "绷带",
+      "旧笔记本",
+      "短铅笔",
+      "备用电池"
+    ],
+    "sceneObjects": [
+      "门",
+      "楼梯"
+    ]
+  },
+  "drafts": [
+    {
+      "paragraphs": [
+        "切入前，现实里，我每天的生活都被死板的生物钟牢牢框死。每天早晨准点被闹钟从床上拽起来，胡乱套上熨烫平整却略显僵硬的衬衫，挤进早高峰像沙丁鱼罐头一样的地铁。在写字楼密闭的格子里对着发蓝光的屏幕敲打一天，把时间全部廉价换给微薄的薪水。我当时总抱怨日子像一条看不见出口的单调走廊，对所谓未知的冒险只停留在刷过的帖子里，压根没想过打破日常的代价会是直接脱离原有的一切。",
+        "落地的瞬间，脚下踩到的是冰冷的金属格栅，发出一声闷响。我站在一条消防楼梯上。往两头望去，这道金属楼梯沿着两侧的墙壁向下、向上无限延伸，看不到尽头，视野被昏暗的光线切得又窄又长。墙面漆色剥落，裸露出大面积锈蚀的红铁，扶手摸不到半点常见的温润质感，只有冰凉粗糙的金属边缘，在昏沉光线里泛着冷硬的反光。",
+        "耳畔只有我自己略显急促的呼吸声，在金属结构的回廊里荡出微弱的共鸣。远处似乎传来模糊的金属轻响，但分辨不清到底是结构自然震颤，还是别的动静，声音轻得刚够让人分神，没法断定来源，更没法据此判断周遭安全。",
+        "我下意识抬手摸向口袋，指尖却只碰到空无一物的布料，这才彻底反应过来，那些伴随多年的通勤物件，没一件跟着我来到这里。心口莫名紧了一下，随之反倒生出一种久违的、彻底摆脱了打卡与汇报的轻快，这感觉谈不上全然的安心，却也让我能沉下心去仔细看眼前的境况。",
+        "楼梯的间隙处装着感应式电灯，不过上下隔层都有损坏的灯座，不少区域完全陷入昏暗，仅剩的几盏亮灯，也只是把周遭照出一片窄小的亮斑，光晕边缘的黑暗层层叠叠，深不见底。楼梯沿墙安装着消防水管，管身是普通的金属色泽，接口处缠着已经发脆的密封条，看着和写字楼楼道里的设施没什么区别，只是眼前这条梯子没有尽头，带着说不出的压抑。",
+        "我下意识抬了抬手腕，手电的光束刚亮起，光线就受着不知名的限制，在黑沉的空气里只能照出短短一小段范围，再往外便全被厚重的黑暗吞没，根本没有办法撑开更开阔的视野，连远处楼梯的转折都看不清。我试着往更深的黑暗里盯视，视野所及仍是被有限光线牢牢截断，光线照不到的地方全裹在一片沉暗里。",
+        "往下几阶的楼梯转角处，两盏感应灯同时暗了下去，原本就狭窄的可见范围再度缩小。我站在原处，能清晰感觉到这处空间对光源的排斥，不管光有多强，都没法冲破这片区域固有的昏暗。",
+        "除了眼前孤立的楼梯，这里没有任何参照，也看不到别的通路。我试着在意识里连一下网络，信号微弱又断续，基本上没法联系上别处，信号的不稳定让我彻底断了向外求援的指望，只能把视线收回眼前这道看不到头、又处处受限的金属楼梯。",
+        "此时，我目光落在楼梯拐角处的消防水管上。管身沿着墙面固定，接口完好，在昏光下看不出任何异样，只安静地嵌在锈蚀的墙面里，成了这漫长又封闭的楼梯上，唯一清晰的固定物。"
+      ]
+    },
+    {
+      "replacements": [
+        {
+          "paragraph": 2,
+          "text": "每天早晨准点被闹钟从床上拽起，胡乱套上熨烫平整却略显僵硬的衬衫，挤进早高峰像沙丁鱼罐头一样的地铁。在写字楼密闭的格子里敲打一天，把时间全部廉价换给微薄的薪水。我当时总抱怨日子像一条看不见出口的单调走廊，对所谓未知的冒险只停留在刷过的帖子里，压根没想过打破日常的代价会是直接脱离原有的一切。落地的瞬间，脚下踩到的是冰冷的金属格栅，发出一声闷响。我站在一条消防楼梯上。往两头望去，这道金属楼梯沿着两侧的墙壁向下、向上无限延伸，看不到尽头，视野被昏暗的光线切得又窄又长。墙面漆色剥落，裸露出大面积锈蚀的红铁，扶手摸不到半点常见的温润质感，只有冰凉粗糙的金属边缘，在昏沉光线里泛着冷硬的反光。"
+        },
+        {
+          "paragraph": 4,
+          "text": "切进来后，那些伴随多年的通勤物件并未跟着我来到这里，我一时辨不清它们到底落在了哪边，也来不及细想。心口莫名紧了一下，随之反倒生出一种久违的、彻底摆脱了打卡与汇报的轻快，这感觉谈不上全然的安心，却也让我能沉下心去仔细看眼前的境况。"
+        }
+      ]
+    }
+  ],
+  "reviewResponses": [
+    {
+      "attempt": 2,
+      "reviewStage": "source-semantic",
+      "response": {
+        "issues": []
+      },
+      "rawContent": "{\"issues\":[]}",
+      "parseStatus": "parsed",
+      "termination": {
+        "finishReason": "unknown",
+        "tokenLimitReached": false,
+        "completionEvidence": {
+          "version": "spark-native-http-completion-v1",
+          "complete": true,
+          "basis": "official-native-nonstream",
+          "finishReason": "unknown",
+          "reasonCode": "complete-native-nonstream",
+          "flags": {
+            "httpSuccess": true,
+            "nonStreaming": true,
+            "officialEndpoint": true,
+            "singleAssistant": true,
+            "noErrorOrTool": true,
+            "providerStatusSafe": true,
+            "nativeSuccessStatus": true,
+            "absentFinishReason": true,
+            "usageConsistent": true,
+            "outputBelowLimit": true,
+            "reasonUnambiguous": true
+          },
+          "counts": {
+            "promptTokens": 2681,
+            "completionTokens": 6,
+            "totalTokens": 2687,
+            "requestedMaxTokens": 3000
+          }
+        }
+      }
+    }
+  ]
+}

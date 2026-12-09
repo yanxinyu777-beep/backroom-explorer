@@ -1,0 +1,98 @@
+{
+  "scenarios": [
+    {
+      "name": "corrected",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "editTargets": [
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "editPromptChars": 2490,
+      "followupTarget": null,
+      "committedFixture": true,
+      "finalHan": 633,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6209
+    },
+    {
+      "name": "old-edit-leaves-facts",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "editTargets": [
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "editPromptChars": 2490,
+      "followupTarget": null,
+      "committedFixture": false,
+      "finalHan": 664,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6235
+    },
+    {
+      "name": "new-final-negative",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "editTargets": [
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "editPromptChars": 2490,
+      "followupTarget": null,
+      "committedFixture": false,
+      "finalHan": 633,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6209
+    },
+    {
+      "name": "adaptive-carried-fact",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "checked-improvement",
+        "targeted-followup",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "editTargets": [
+        "T6",
+        "T7",
+        "T8",
+        "T9"
+      ],
+      "editPromptChars": 2490,
+      "followupTarget": "T9",
+      "committedFixture": true,
+      "finalHan": 633,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6209
+    }
+  ],
+  "noRemoteRequests": true,
+  "originalFilesUnchanged": true,
+  "historicalCaseReopened": false,
+  "realProviderQualityAcceptance": false
+}

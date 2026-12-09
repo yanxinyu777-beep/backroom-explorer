@@ -1,0 +1,102 @@
+{
+  "id": "campaign-images-only-20261126-local-frame-v3",
+  "startedAt": "2026-11-26T06:23:07.698Z",
+  "fullTextSha": "9330d65587d1fa19838be526daa1f0ea7cc6c264464547729b2e67a73aa41b5b",
+  "playerTurn": false,
+  "originalTextReapproved": false,
+  "automaticImageGate": false,
+  "manualReview": "not_performed",
+  "eligibleSourceOriginals": 0,
+  "attempts": [
+    {
+      "attempt": 0,
+      "code": "IMAGE_GENERATION_UNAVAILABLE",
+      "publicError": "image_generation_unavailable",
+      "retryable": false,
+      "verifiedCount": null,
+      "detectorPhase": null,
+      "reason": "provider_rejected",
+      "providerCode": "1301",
+      "reviewStage": null,
+      "requiredRequests": null,
+      "remainingRequests": null,
+      "issues": []
+    }
+  ],
+  "originals": [
+    {
+      "slot": 2,
+      "id": "3197eff854469065572af4088b674fc76b617aa8",
+      "origin": "sealed-first-case",
+      "sha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-3-821e9f74c4cd.jpeg",
+      "jointlyQualified": false
+    },
+    {
+      "slot": 0,
+      "id": "0e2187e70fc8086c07eceb0404bb791aa20ed319",
+      "sha256": "19f75f812d82b3210b0c6de937e6bd1b4dbcc25feb0dc4aca08208c82889edc0",
+      "width": 1024,
+      "height": 1024,
+      "filename": "slot-1-19f75f812d82.jpeg",
+      "jointlyQualified": false
+    }
+  ],
+  "endError": {
+    "code": "IMAGE_GENERATION_UNAVAILABLE",
+    "kind": null,
+    "phase": null,
+    "requiredRequests": null,
+    "remainingRequests": null
+  },
+  "completedAt": "2026-11-26T06:23:54.781Z",
+  "budget": {
+    "used": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 2,
+      "visionHttp": 0
+    },
+    "limits": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 2,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "profile": "legacy-v1",
+    "requests": [
+      {
+        "kind": "imageHttp",
+        "status": 400,
+        "elapsedMs": 12236
+      },
+      {
+        "kind": "imageHttp",
+        "status": 200,
+        "elapsedMs": 9445
+      }
+    ],
+    "elapsedMs": 47084
+  },
+  "transport": {
+    "textPosts": 0,
+    "imagePosts": 2,
+    "visionPosts": 0,
+    "generatedGets": 1,
+    "deniedSourceOrDependencyRequests": 0,
+    "sourceHttp": 0
+  },
+  "authorizedPair": {
+    "newSlots": [
+      0,
+      1
+    ],
+    "reviewPosts": 0,
+    "originalTransfers": 1
+  },
+  "protectedFilesUnchanged": true
+}

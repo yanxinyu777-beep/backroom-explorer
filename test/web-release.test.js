@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { mkdtempSync, mkdirSync, writeFileSync, readFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { checkWebRelease, writeWebRelease, runtimeSourceId } from '../server/web-release.js';
+test('发布标识对实际源码、HTML入口和实际提供的脚本均敏感',()=>{
+  const root=mkdtempSync(path.join(tmpdir(),'backroom-release-'));
+  for(const d of ['src','server','dist/assets']) mkdirSync(path.join(root,d),{recursive:true});
+  const put=(n,v)=>writeFileSync(path.join(root,n),v);
+  for(const n of ['index.html','package.json','package-lock.json','vite.config.js','server/web-release.js','src/app.js']) put(n,n);
+  put('dist/index.html','<script type="module" src="/assets/index-a.js"></script>'); put('dist/assets/index-a.js','app');
+  assert.equal(checkWebRelease(root).ready,false); const stamp=writeWebRelease(root);
+  assert.equal(checkWebRelease(root).source,stamp.source);
+  put('src/app.js','change'); assert.equal(checkWebRelease(root).ready,false); put('src/app.js','src/app.js');
+  put('dist/assets/index-a.js','truncated'); assert.equal(checkWebRelease(root).ready,false); put('dist/assets/index-a.js','app');
+  const html=readFileSync(path.join(root,'dist/index.html'),'utf8'); put('dist/index.html',html.replace('index-a','index-b'));
+  assert.equal(checkWebRelease(root).ready,false);
+  const runtime=runtimeSourceId(root);
+  put('server/transport.js','updated');assert.notEqual(runtimeSourceId(root),runtime);
+});

@@ -1,0 +1,179 @@
+✔ 历史机器放行的625字稿用最新动作契约回放，三处接触不能再漏放 (580.0699ms)
+[scene-gen] level=level-37 action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 最终硬门拒绝详情
+质量分数：76/100
+
+错误：
+  1. [narrative_under_literary_floor] narrative 有 544 字，虽过最低字数但不足完整场面的展示线 620 字
+
+警告：
+  1. [single_negative_reaction] 有一次退避或否定反应；它本身不是循环，仅检查是否服务此刻处境。
+  2. [simile_overuse] 比喻词出现6次；检查是否重复或不准确，次数本身不判定文学质量
+
+✗ 质量检查未通过，需要修正
+✔ 正式单稿全管线回放旧625字坏稿，不因为旧标签已完成就发布或增加预算 (540.5066ms)
+[scene-gen] level=level-single-prose action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 最终硬门拒绝详情
+质量分数：60/100
+
+错误：
+  1. [narrative_too_short] narrative 只有 39 个中文字符，必须至少 500 字
+  2. [situation_too_short] situation 只有 0 字，必须至少 120 字
+  3. [situation_sentence_count] situation 必须由恰好 3 个完整句子组成，当前有 0 句
+
+✗ 质量检查未通过，需要修正
+[scene-gen] level=level-partial-block action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 初稿格式不可用：Spark returned non-JSON content
+[scene-gen] 当前最佳稿待修订：score=38 narrative=39 issues=narrative_too_short,first_person_missing
+[scene-gen] 当前最佳稿待修订：score=38 narrative=39 issues=narrative_too_short,first_person_missing
+[scene-gen] 最终硬门拒绝详情
+质量分数：38/100
+
+错误：
+  1. [narrative_too_short] narrative 只有 31 个中文字符，必须至少 500 字
+  2. [first_person_missing] 正文没有使用固定主人公的第一人称“我”
+  3. [situation_too_short] situation 只有 0 字，必须至少 120 字
+  4. [situation_sentence_count] situation 必须由恰好 3 个完整句子组成，当前有 0 句
+
+警告：
+  1. [insufficient_paragraphs] 正文有 3 段；可按场面转折自然分段，通常6至9段较易阅读。段数本身不是质量证明
+
+✗ 质量检查未通过，需要修正
+[scene-gen] level=level-budget-reconcile action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 当前最佳稿待修订：score=40 narrative=28 issues=narrative_too_short,first_person_missing
+[scene-gen] 最终硬门拒绝详情
+质量分数：40/100
+
+错误：
+  1. [narrative_too_short] narrative 只有 12 个中文字符，必须至少 500 字
+  2. [first_person_missing] 正文没有使用固定主人公的第一人称“我”
+  3. [situation_too_short] situation 只有 0 字，必须至少 120 字
+  4. [situation_sentence_count] situation 必须由恰好 3 个完整句子组成，当前有 0 句
+
+✗ 质量检查未通过，需要修正
+[scene-gen] level=level-budget-one action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 最终硬门拒绝详情
+质量分数：38/100
+
+错误：
+  1. [narrative_too_short] narrative 只有 16 个中文字符，必须至少 500 字
+  2. [first_person_missing] 正文没有使用固定主人公的第一人称“我”
+  3. [situation_too_short] situation 只有 0 字，必须至少 120 字
+  4. [situation_sentence_count] situation 必须由恰好 3 个完整句子组成，当前有 0 句
+
+警告：
+  1. [insufficient_paragraphs] 正文有 3 段；可按场面转折自然分段，通常6至9段较易阅读。段数本身不是质量证明
+
+✗ 质量检查未通过，需要修正
+[scene-gen] level=level-error-code-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 当前最佳稿待修订：score=60 narrative=32 issues=narrative_too_short
+✔ 三图返回过的旧坏稿仍拒绝平静玻璃水面和脚边触摸，不能以旧通过记录验收 (286.9444ms)
+✔ 观察与未授权行动沿用程序位置，不让正文远处或深处成为新位置 (1.1481ms)
+✔ 短而正确的修订可作未发布底稿，不能用错误总数下降交换任何新硬错 (1.147ms)
+✔ 确定性预清理也必须逐项不退步，不允许删十处事实错换三处新动作 (0.9819ms)
+✔ 全部无依据的段落可以从未发布底稿移除，不能因为保护段数把幻觉锁回正文 (1.1125ms)
+✔ 字数缺口不与幻觉次数相加：已修事实的短候选只能作为未发布编辑底稿 (1.8174ms)
+✔ 修掉报告口吻后略短且少量比喻待修的候选不再被丢弃 (1.3428ms)
+✔ 已过500字但未过展示线的稿子，修掉事实错误后也能作为未发布编辑底稿 (0.9446ms)
+✔ 单次完整初稿的纯文本不会被误当成缺字段而丢掉 (37.7469ms)
+✔ 重复的纯站位前缀可做确定性精简，不删除后面的现场描写 (1.5028ms)
+✔ 后半块格式坏掉时首块仍保留为未发布底稿，而非重置为空 (56.1839ms)
+✔ 修订按实际总账的剩余额度执行，不因局部计数不同请求第五次 (27.8412ms)
+✔ 仅剩一个实际额度时保留第一块用于最终验收，不丢弃它或请求第二块 (17.6545ms)
+✔ 预修订只为完整未发布稿删错句，可暂低于展示线但不低于500硬下限 (1.0949ms)
+✔ 临时缩短只有确实减少非篇幅缺陷且未新增错误时可成为修订底稿 (0.4089ms)
+✔ 模型明确返回的四段短稿不被机械重排成七段假完整场面 (0.2748ms)
+✔ 润色上游数值错误码原样传播，不被startsWith类型错误覆盖 (19.7317ms)
+✔ 全文编辑失败时可只采用有修改证据且不致缩水的单段改进 (2.4139ms)
+✔ 首回合长开头无损移入第二段，不删字也不增加段数 (0.4394ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 合格稿可选润色待修订：score=89 narrative=799 issues=narrative_below_target,lexical_repetition,insufficient_paragraphs
+✔ 已过硬门但低于目标线时只尝试一次可放弃的局部扩写 (251.1034ms)
+✔ 四次后只剩精确定位的虚构句时可只删整句，不改写其他内容 (0.7216ms)
+✔ 结构否定只删无依据的短语，不牺牲同句中有依据的内容 (0.7511ms)
+✔ 局部删句若切断既也关系则删整句，不制造不完整的合格稿 (0.2972ms)
+✔ 有明确段号的事实复读可枚举删除后段，但不越过六段和500字底线 (0.6818ms)
+✔ 超过420字的局部修订仍不能用字数增长交换新的事实错误 (0.2377ms)
+✔ 整批补丁虽有进步但仍有错时优先采用通过或负担更低的安全子集 (0.2449ms)
+✔ 唯一修订先修事实和未获物品，不能被四条文风建议挤掉 (0.7869ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 合格稿可选润色待修订：score=89 narrative=799 issues=narrative_below_target,lexical_repetition,insufficient_paragraphs
+✔ 可选局部扩写上游失败时保留已通过硬门的正文 (122.8814ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+✔ 正式单稿模式通过硬门立即停，不为可选提醒请求第二次 (106.7221ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+✔ 短句审校走真实生成入口的共享账，只占一个剩余名额，不再叠加可选整篇润色 (100.7995ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 最终硬门拒绝详情
+质量分数：89/100
+
+错误：
+  1. [diagnosed_sentence_error] 短句审校已发现明确语病，但指定原句尚未安全改正；保留正文，不按旧质量分发布。
+
+警告：
+  1. [narrative_below_target] narrative 有 712 字，已过硬下限但低于目标 1000 字
+  2. [embodied_stakes_missing] 未检测到身体或资源描写；不得为通过检查添加症状或盘点物品
+  3. [lexical_repetition] 对象名称出现较多，检查是否重复解释；单凭名词次数不能判定动作或内容复读。
+  4. [insufficient_paragraphs] 正文有 11 段；检查是否过度拆分，可按场面衔接合并。段数本身不拒绝完整正文
+
+✗ 质量检查未通过，需要修正
+✔ 生成入口已绑定明确问题而补丁擅自移动时，最后名额用完保留原稿并拒绝旧高分发布 (106.1988ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+✔ 第四次才形成完整稿时不追加第五次短审校，也不伪造已审证书 (89.9183ms)
+[scene-gen] level=level-repair-fixture action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] level=level-bounded-calls action=observe validator=scene-source-actor-scope-v18-bound-sentence-review
+[scene-gen] 当前最佳稿待修订：score=13 narrative=8 issues=narrative_too_short,action_not_executed,first_person_missing
+[scene-gen] 当前最佳稿待修订：score=13 narrative=8 issues=narrative_too_short,action_not_executed,first_person_missing
+[scene-gen] 最终硬门拒绝详情
+质量分数：13/100
+
+错误：
+  1. [narrative_too_short] narrative 只有 4 个中文字符，必须至少 500 字
+  2. [action_not_executed] 正文未兑现玩家行动
+  3. [first_person_missing] 正文没有使用固定主人公的第一人称“我”
+  4. [situation_too_short] situation 只有 2 字，必须至少 120 字
+  5. [situation_sentence_count] situation 必须由恰好 3 个完整句子组成，当前有 1 句
+
+警告：
+  1. [new_fact_weakly_grounded] 正文与本回合允许展开的来源事实关联较弱
+  2. [insufficient_paragraphs] 正文有 2 段；可按场面转折自然分段，通常6至9段较易阅读。段数本身不是质量证明
+
+✗ 质量检查未通过，需要修正
+✔ 生成入口用满六次文字HTTP时不再审校，即使仍有创作名额，历史也明确未接受审校 (123.6638ms)
+✔ 段落数组无损合并，错误结构不转成 object Object 或覆盖为短稿 (0.9075ms)
+✔ 结构性失败从服务端事实重建，不把重复旧稿作为续写锚点 (2.9814ms)
+✔ 最终清理不靠删除条件、身体动作或代词让文学计数通过 (0.6073ms)
+✔ 修订携带真正重复的完整短语，排除扫描器的子串碎片 (1.0478ms)
+✔ 模型不能修改服务器效果或候选行动 (0.8438ms)
+✔ 弱模型返回单段长文时只重排段落，不改写正文 (0.5813ms)
+✔ 服务器机械清理绝对化词并只拆开失控长句，不删减场景事实 (2.4262ms)
+✔ 定向修订提示覆盖真实高频失败而不扩成长规则清单 (0.6636ms)
+✔ 三句摘要略短时只复用正文现有事实补足 (1.2627ms)
+✔ 确定性收敛只保留四处比喻并打散段首代词 (2.4682ms)
+✔ 确定性收敛保留身体代价但删去同一部位的反复盘旋 (3.1561ms)
+✔ 四次是上限，连续坏稿仍把最后一次留给不同的重建策略 (46.0146ms)
+✔ 确定性清理和印象摘句都不会传播编辑指令 (1.5757ms)
+✔ 程序不再合成或移位回忆，不覆写原场面，回忆错误留给真实编辑与校验 (0.3003ms)
+✔ 固定真实703字语病短审校只需要正文和三字段，模型不承担SHA回传或自报评分 (32.0138ms)
+✔ 真实一次Spark答复回放：充饥霪雨属于明确语病，白光发散的用词偏好不硬判错误 (12.8365ms)
+✔ 普通语病改句不得靠缩短篇幅越过既有700文学/620展示保护，损坏补丁不能写入 (1.6568ms)
+✔ 取消仍返回原取消原因，不吞掉后改成审校成功或再次请求 (4.9863ms)
+✔ 重复句、子句、非原文、理由未指出原词、评分字段、超三项均不能成为补丁 (3.3119ms)
+✔ 本稿SHA与精确跨度双绑定，不能复用到改过的正文、篡改位置或另一句 (1.8047ms)
+✔ 错词未改、只改标点或漏给替换不丢弃已绑定的真实语病诊断 (1.6806ms)
+✔ 语病补丁不能借机搜索、移动、饮用、持有新物品，拥有物品不代表本句可新增动作 (15.337ms)
+✔ 完整复验新增事实错误时保留原稿，但不沿用旧91分合格发布；原预算不能第5次 (5.4915ms)
+✔ 安全精确替换经完整检查后才清除诊断，其他字节锁定，不能自报分取代复验 (2.31ms)
+✔ 无改进后只重试已绑定句子，不能把第二次请求变成全文重写或另加句子 (2.895ms)
+✔ 已发现问题时空回包不能清空旧诊断；协议失败不把未完成审校当成功 (2.5191ms)
+✔ 用满四次、HTTP用满、硬门未过均不额外请求；未审状态不能冒充审校通过 (0.6108ms)
+✔ 同一已授权物品名只删除诊断范围内一个相邻重字，动作与其他字节不变，不做模糊相似匹配 (9.0463ms)
+✔ 仅HTTP六次耗尽也记未审，创作名额仍有不能另开请求或文学通过证书 (0.5476ms)
+ℹ tests 64
+ℹ suites 0
+ℹ pass 64
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4371.9166

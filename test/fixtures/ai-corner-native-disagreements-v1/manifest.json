@@ -1,0 +1,400 @@
+{
+  "scope": "real-native-ocr-disagreement-candidate-evidence-not-image-approval",
+  "modelRequests": 0,
+  "playerSaveChanged": false,
+  "grantsQualityApproval": false,
+  "items": [
+    {
+      "id": "5742a60ffe5d56e301becf730be724f633e70a3f",
+      "assetHash": "5a411c3b4228334c808f28f1873302e1e1dcef40434971e1842666f9cb3b458b",
+      "result": {
+        "version": "windows-media-ocr-v1-full-corners3x",
+        "available": true,
+        "complete": true,
+        "assetHash": "5a411c3b4228334c808f28f1873302e1e1dcef40434971e1842666f9cb3b458b",
+        "width": 1024,
+        "height": 1024,
+        "language": "zh-Hans-CN",
+        "scannedRegions": [
+          "whole",
+          "top-left",
+          "top-right",
+          "bottom-left",
+          "bottom-right"
+        ],
+        "lines": [
+          {
+            "text": "《 AI 生 成",
+            "region": "whole",
+            "bounds": {
+              "x": 836,
+              "y": 959,
+              "width": 151,
+              "height": 41
+            },
+            "classification": "known-generation-watermark"
+          },
+          {
+            "text": "AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 863.6666666666666,
+              "y": 961.3333333333334,
+              "width": 121,
+              "height": 40
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "watermarkDetected": true,
+        "hasReadableText": true,
+        "watermarkLines": [
+          {
+            "text": "《 AI 生 成",
+            "region": "whole",
+            "bounds": {
+              "x": 836,
+              "y": 959,
+              "width": 151,
+              "height": 41
+            },
+            "classification": "known-generation-watermark"
+          },
+          {
+            "text": "AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 863.6666666666666,
+              "y": 961.3333333333334,
+              "width": 121,
+              "height": 40
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "sceneText": [],
+        "textAbsenceCertified": false,
+        "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+      },
+      "policy": {
+        "policyVersion": "original-small-corner-ai-label-v1",
+        "inspectionComplete": true,
+        "retainedAIAnnotations": [
+          {
+            "text": "AI生成",
+            "bounds": {
+              "x": 863.6666666666666,
+              "y": 961.3333333333334,
+              "width": 121,
+              "height": 40
+            },
+            "corner": "bottom-right"
+          }
+        ],
+        "rejectedKnownOverlays": [],
+        "pendingNativeDisagreements": [
+          {
+            "text": "《 AI 生 成",
+            "bounds": {
+              "x": 836,
+              "y": 959,
+              "width": 151,
+              "height": 41
+            },
+            "region": "whole",
+            "status": "requires-pixel-confirmation"
+          }
+        ],
+        "overlayRejected": false
+      },
+      "evidence": {
+        "policyVersion": "original-small-corner-ai-label-v1",
+        "assetHash": "5a411c3b4228334c808f28f1873302e1e1dcef40434971e1842666f9cb3b458b",
+        "width": 1024,
+        "height": 1024,
+        "detectorVersion": "windows-media-ocr-v1-full-corners3x",
+        "inspectionComplete": true,
+        "scannedRegions": [
+          "whole",
+          "top-left",
+          "top-right",
+          "bottom-left",
+          "bottom-right"
+        ],
+        "watermarkDetected": true,
+        "labels": [
+          {
+            "text": "AI生成",
+            "bounds": {
+              "x": 863.6666666666666,
+              "y": 961.3333333333334,
+              "width": 121,
+              "height": 40
+            },
+            "corner": "bottom-right"
+          }
+        ],
+        "nativeDisagreements": [
+          {
+            "text": "《 AI 生 成",
+            "bounds": {
+              "x": 836,
+              "y": 959,
+              "width": 151,
+              "height": 41
+            },
+            "region": "whole",
+            "status": "requires-pixel-confirmation"
+          }
+        ],
+        "evidenceDigest": "cafcd89bda1b7e322a0593a9810c1cc3823bf1a9a16d2fdd54c6e0f87627356b"
+      },
+      "expectedCandidateReviewRequired": true,
+      "pixelsUnchanged": true
+    },
+    {
+      "id": "530d57e46cdf3498f31c736ee8e27a03b1f5f79d",
+      "assetHash": "75ce620f0cdcc330642b37b5e33a65bc169cab06dc67914dfafcee737eb12c74",
+      "result": {
+        "version": "windows-media-ocr-v1-full-corners3x",
+        "available": true,
+        "complete": true,
+        "assetHash": "75ce620f0cdcc330642b37b5e33a65bc169cab06dc67914dfafcee737eb12c74",
+        "width": 1024,
+        "height": 1024,
+        "language": "zh-Hans-CN",
+        "scannedRegions": [
+          "whole",
+          "top-left",
+          "top-right",
+          "bottom-left",
+          "bottom-right"
+        ],
+        "lines": [
+          {
+            "text": "〔 A 庄 成",
+            "region": "whole",
+            "bounds": {
+              "x": 860,
+              "y": 932,
+              "width": 151,
+              "height": 58
+            },
+            "classification": "scene-text-needs-semantic-review"
+          },
+          {
+            "text": "《 AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 838,
+              "y": 955.3333333333334,
+              "width": 148.66666666666666,
+              "height": 45
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "watermarkDetected": true,
+        "hasReadableText": true,
+        "watermarkLines": [
+          {
+            "text": "《 AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 838,
+              "y": 955.3333333333334,
+              "width": 148.66666666666666,
+              "height": 45
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "sceneText": [
+          {
+            "text": "〔 A 庄 成",
+            "region": "whole",
+            "bounds": {
+              "x": 860,
+              "y": 932,
+              "width": 151,
+              "height": 58
+            },
+            "classification": "scene-text-needs-semantic-review"
+          }
+        ],
+        "textAbsenceCertified": false,
+        "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+      },
+      "policy": {
+        "policyVersion": "original-small-corner-ai-label-v1",
+        "inspectionComplete": true,
+        "retainedAIAnnotations": [],
+        "rejectedKnownOverlays": [
+          {
+            "text": "《 AI 生 成",
+            "bounds": {
+              "x": 838,
+              "y": 955.3333333333334,
+              "width": 148.66666666666666,
+              "height": 45
+            },
+            "reason": "not-pure-ai-attribution"
+          }
+        ],
+        "pendingNativeDisagreements": [],
+        "overlayRejected": true
+      },
+      "evidence": null,
+      "expectedCandidateReviewRequired": false,
+      "pixelsUnchanged": true
+    },
+    {
+      "id": "010060f5f855d5ce5d5f92a23fdefdf44c172121",
+      "assetHash": "ec66756de7a899b1ec504deed65fd87a427da5df07c2648120ea1c4a2e847ad7",
+      "result": {
+        "version": "windows-media-ocr-v1-full-corners3x",
+        "available": true,
+        "complete": true,
+        "assetHash": "ec66756de7a899b1ec504deed65fd87a427da5df07c2648120ea1c4a2e847ad7",
+        "width": 1024,
+        "height": 1024,
+        "language": "zh-Hans-CN",
+        "scannedRegions": [
+          "whole",
+          "top-left",
+          "top-right",
+          "bottom-left",
+          "bottom-right"
+        ],
+        "lines": [
+          {
+            "text": "， AI 生 成",
+            "region": "whole",
+            "bounds": {
+              "x": 828,
+              "y": 959,
+              "width": 158,
+              "height": 38
+            },
+            "classification": "known-generation-watermark"
+          },
+          {
+            "text": "AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 866.3333333333334,
+              "y": 958.6666666666666,
+              "width": 120.33333333333333,
+              "height": 38.666666666666664
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "watermarkDetected": true,
+        "hasReadableText": true,
+        "watermarkLines": [
+          {
+            "text": "， AI 生 成",
+            "region": "whole",
+            "bounds": {
+              "x": 828,
+              "y": 959,
+              "width": 158,
+              "height": 38
+            },
+            "classification": "known-generation-watermark"
+          },
+          {
+            "text": "AI 生 成",
+            "region": "bottom-right",
+            "bounds": {
+              "x": 866.3333333333334,
+              "y": 958.6666666666666,
+              "width": 120.33333333333333,
+              "height": 38.666666666666664
+            },
+            "classification": "known-generation-watermark"
+          }
+        ],
+        "sceneText": [],
+        "textAbsenceCertified": false,
+        "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+      },
+      "policy": {
+        "policyVersion": "original-small-corner-ai-label-v1",
+        "inspectionComplete": true,
+        "retainedAIAnnotations": [
+          {
+            "text": "AI生成",
+            "bounds": {
+              "x": 866.3333333333334,
+              "y": 958.6666666666666,
+              "width": 120.33333333333333,
+              "height": 38.666666666666664
+            },
+            "corner": "bottom-right"
+          }
+        ],
+        "rejectedKnownOverlays": [],
+        "pendingNativeDisagreements": [
+          {
+            "text": "， AI 生 成",
+            "bounds": {
+              "x": 828,
+              "y": 959,
+              "width": 158,
+              "height": 38
+            },
+            "region": "whole",
+            "status": "requires-pixel-confirmation"
+          }
+        ],
+        "overlayRejected": false
+      },
+      "evidence": {
+        "policyVersion": "original-small-corner-ai-label-v1",
+        "assetHash": "ec66756de7a899b1ec504deed65fd87a427da5df07c2648120ea1c4a2e847ad7",
+        "width": 1024,
+        "height": 1024,
+        "detectorVersion": "windows-media-ocr-v1-full-corners3x",
+        "inspectionComplete": true,
+        "scannedRegions": [
+          "whole",
+          "top-left",
+          "top-right",
+          "bottom-left",
+          "bottom-right"
+        ],
+        "watermarkDetected": true,
+        "labels": [
+          {
+            "text": "AI生成",
+            "bounds": {
+              "x": 866.3333333333334,
+              "y": 958.6666666666666,
+              "width": 120.33333333333333,
+              "height": 38.666666666666664
+            },
+            "corner": "bottom-right"
+          }
+        ],
+        "nativeDisagreements": [
+          {
+            "text": "， AI 生 成",
+            "bounds": {
+              "x": 828,
+              "y": 959,
+              "width": 158,
+              "height": 38
+            },
+            "region": "whole",
+            "status": "requires-pixel-confirmation"
+          }
+        ],
+        "evidenceDigest": "393794e12b519517643e6d7afa7a582dac95f529af426cc94f8635efee22850d"
+      },
+      "expectedCandidateReviewRequired": true,
+      "pixelsUnchanged": true
+    }
+  ]
+}

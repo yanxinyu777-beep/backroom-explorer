@@ -1,0 +1,484 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "server/action-route.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/adapters/scene-card-adapter.test.js",
+      "reasons": [
+        "cache"
+      ],
+      "note": "1项失败；缺 .cache/verified-levels-v1.json；缓存层将缺件吞为未命中后断言失败"
+    },
+    {
+      "path": "server/backrooms.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/images/generation-label-policy.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/image-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/images/retained-drawing-owner.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/images/water-surface-vantage.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/action-authority.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/action-contact-scope.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/actor-report-grounding.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/assertion-argument-scope.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/compact-grounded-prose-replay.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/development-quality.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "3项失败；历史 artifacts/source-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/entry-focus-priority.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/iterative-source-reviewed-draft.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/iterative-working-base.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/journey-polish-integration.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/journey-repair-plan.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/located-sentence-review-repair.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/material-authority-replay.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/material-evidence.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "3项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/memory-marker.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "6项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/memory-normalization-regression.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/narrated-visit-boundary.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/narrative-progress-review.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/negative-claim-authority.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/neutral-appearance-contract.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/neutral-appearance.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/observation-writer-material.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "3项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/opening-recovery.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "6项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/paragraph-editor.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/physical-grounding.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "6项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/presence-evidence.test.js",
+      "reasons": [
+        "artifacts",
+        "cache"
+      ],
+      "note": "1项失败；缺 verified-levels 缓存；继续回放还需要 Level 0 gameplay artifact"
+    },
+    {
+      "path": "server/narrative/prose-workshop.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/readable-draft.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "4项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/real-expression-v30.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/real-expression-v31.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/real-expression-v32-physical.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/real-v34-review-protocol.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/real-v35-review-protocol.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/real-v37-review-protocol.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/real-v38-review-protocol.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/referent-authority.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/repair-packet.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/review-boundary-audit.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "26项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/review-protocol-correction.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/review-source-projection.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/review-target-wire.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/review-wire-envelope.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/route-chapter-runtime.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/route-chapter-workshop.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/gameplay-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/runtime-grounding-replay.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/scene-blocks.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "8项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/scene-generator.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "16项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/short-travel-assertion.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "4项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/simplified-quality.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/gameplay-validation, artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/source-propositions.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/source-semantic-review.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/source-sentence-id.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "server/narrative/surface-property-evidence.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/writer-source-projection.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/text-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/narrative/writing-action-system.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "server/playable-story-http.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；模块顶层读取历史 artifacts/text-validation 输入，文件加载即 ENOENT"
+    },
+    {
+      "path": "test/absolute-language-authority.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "1项失败；历史 artifacts/gameplay-validation 回放输入未纳入干净导出"
+    },
+    {
+      "path": "test/existing-image-turn.test.js",
+      "reasons": [
+        "cache"
+      ],
+      "note": "1项失败；C-868 私有 story/review 缓存缺失，快照变成 null 后 SHA 断言失败"
+    },
+    {
+      "path": "test/free-critic-diagnostic.test.js",
+      "reasons": [
+        "artifacts",
+        "cache"
+      ],
+      "note": "3项失败；私有 ledger/story-memory 及受保护历史 text-validation artifacts 缺失"
+    },
+    {
+      "path": "test/generated-original-preservation.test.js",
+      "reasons": [
+        "cache"
+      ],
+      "note": "1项失败；真实 .cache/cogview 原始资产清单未纳入干净导出"
+    },
+    {
+      "path": "test/joint-pixel-candidate-diagnostic.test.js",
+      "reasons": [
+        "artifacts",
+        "cache"
+      ],
+      "note": "12项失败；私有 review job、ledger/story-memory 及历史图像验证 artifacts 缺失"
+    },
+    {
+      "path": "test/native-inspection-queue.test.js",
+      "reasons": [
+        "artifacts"
+      ],
+      "note": "2项失败；历史 artifacts/local-scene-sample 回放输入未纳入干净导出"
+    }
+  ]
+}

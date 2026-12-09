@@ -1,0 +1,52 @@
+{
+  "id": "campaign-images-only-20261121-v1",
+  "checkedSealedBody": true,
+  "verifiedOriginals": [
+    {
+      "file": "slot-1-e2504c1c9fcc.jpeg",
+      "vividFraction": 0.191,
+      "contradictionIfGreySurface": false,
+      "gateApplies": false
+    },
+    {
+      "file": "slot-2-a13d27338d56.jpeg",
+      "vividFraction": 0.39,
+      "contradictionIfGreySurface": true,
+      "gateApplies": true
+    },
+    {
+      "file": "slot-3-821e9f74c4cd.jpeg",
+      "vividFraction": 0.006,
+      "contradictionIfGreySurface": false,
+      "gateApplies": false
+    },
+    {
+      "file": "slot-3-05ab2df2af4f.jpeg",
+      "vividFraction": 0,
+      "contradictionIfGreySurface": false,
+      "gateApplies": false
+    },
+    {
+      "file": "slot-3-5e0578ba6830.jpeg",
+      "vividFraction": 0.01,
+      "contradictionIfGreySurface": false,
+      "gateApplies": false
+    }
+  ],
+  "actualWrongSurfaceRejectedBeforeOCR": true,
+  "actualNearSynonymConfirmed": true,
+  "negativeRoadControls": 6,
+  "repairCase": {
+    "id": "campaign-images-only-20261121-repair-v2",
+    "uniqueShots": 3,
+    "originals": 4,
+    "reusedUnapprovedNear": true,
+    "actualBlindWideMissingWhale": true,
+    "actualBlindDetailHasUnsupportedStreet": true,
+    "streetAllowedWhenGrounded": true,
+    "beforeReplacementReviewFloor": 3,
+    "remaining": 2
+  },
+  "additionalRequests": 0,
+  "approvedSets": 0
+}

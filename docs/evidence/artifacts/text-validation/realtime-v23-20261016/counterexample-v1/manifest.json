@@ -1,0 +1,350 @@
+{
+  "schemaVersion": "real-runtime-counterexample-v1",
+  "frozenAt": "2026-10-16T12:58:03.264Z",
+  "originalRuntimeResultSha256": "180277e317a61cc277ccbd93bf766290106363ac4afb65cc5c81b0a25db49e18",
+  "narrativeSha256": "935f83c51597c2fec5a2322614845d3e68aa61baa05a7b9d9611018256912aa8",
+  "implementationFingerprint": "b647e78b4d57e3f33528874958ecc8b2cb869285073228ef600e8822cd0a7acc",
+  "implementationFiles": [
+    {
+      "path": "scripts/check-fresh-narrative-live.js",
+      "sha256": "3c985a6a2efe5550656fd41735a847f299686633f47cd590777c5a5bd85763fe"
+    },
+    {
+      "path": "server/adapters/scene-card-adapter.js",
+      "sha256": "b40e2c2430f65035fe2745b3b4f1c441a3bfb9cf83a2fdfb0b49243401a0f4ae"
+    },
+    {
+      "path": "server/domain/entry-scene.js",
+      "sha256": "05744eb36b6ae4f200a6c624945d017a548b7fb794589187f37e1b003402dfe9"
+    },
+    {
+      "path": "server/domain/level-facts.js",
+      "sha256": "44a539f54a1028edef5038edbfd89c118bc40e06fb64e896e008925c72c729af"
+    },
+    {
+      "path": "server/domain/scene-card.js",
+      "sha256": "ed44a9220c250c638480f7c14734420051ff4e807feb2c57728f51cfdff61171"
+    },
+    {
+      "path": "server/generation-budget.js",
+      "sha256": "20e11363f3df0f75fc8784224eb009d28527c075520fcdd24aec1b7259da7ea0"
+    },
+    {
+      "path": "server/glm.js",
+      "sha256": "835083e4b4f53cdd30567419a1469739cf5136ce3a81737dcb069dd6fbe65908"
+    },
+    {
+      "path": "server/narrative/action-authority.js",
+      "sha256": "6c390a583904e008cd4b81b465b3b88a83dad0047416231b80b43d15c94c88a6"
+    },
+    {
+      "path": "server/narrative/beat-plan.js",
+      "sha256": "a649db802b26b33824a28d0838682968f0bb742aade6dd352047315759ad2f64"
+    },
+    {
+      "path": "server/narrative/check-short-sentence-live.js",
+      "sha256": "080e00a3cb9bf7628be8cdc89e6aca0a1a3471b48e9102b496de85c84639903a"
+    },
+    {
+      "path": "server/narrative/development-plan.js",
+      "sha256": "0b5a5cd806d2c4b2d2d9a4befdb09777a97c01df9149f5cbbf10099ce306ad54"
+    },
+    {
+      "path": "server/narrative/development-quality.js",
+      "sha256": "b0415e386ad1a0211b44e1f8b539b2d31ff1b644efc5bcbb2880573117473359"
+    },
+    {
+      "path": "server/narrative/editorial-policy.js",
+      "sha256": "7500e9afca4ff09c670739a8cae9cfa55be77352c131dbec07b31406c500f851"
+    },
+    {
+      "path": "server/narrative/fact-selection.js",
+      "sha256": "18a43d18e51583c089b953350738647751e2ed11d49851b61330f06eef703591"
+    },
+    {
+      "path": "server/narrative/failure-record.js",
+      "sha256": "a9ecb7a70b70ff939eac7635993192f80306b697f94ebe3e9e20028162a6b346"
+    },
+    {
+      "path": "server/narrative/journey-occurrence.js",
+      "sha256": "d3bde7e73c4d8b6ea44de444579fd2fb51371b359fdb81313a84a7730b89450d"
+    },
+    {
+      "path": "server/narrative/journey-repair-plan.js",
+      "sha256": "59913d238957fe5601815927ccd275a282a1383f17b3302c124f49c10d5117b3"
+    },
+    {
+      "path": "server/narrative/journey-writing.js",
+      "sha256": "0ef578c9e7bfe7ec6b4dc8d9cc03534eaa0837c6f8735d3b36d8640d5796af03"
+    },
+    {
+      "path": "server/narrative/knowledge-frame.js",
+      "sha256": "568f446158e8a004c3bcc32bf4ca50d2aee4ecd90c236eccf0f7cd699e0e06b9"
+    },
+    {
+      "path": "server/narrative/material-evidence.js",
+      "sha256": "139abb12260056b61196feab13c3154c9e71a9feebb31e693de63ec9d93c5eba"
+    },
+    {
+      "path": "server/narrative/measurement-evidence.js",
+      "sha256": "6083fdb27a37750814b4b375ddf027fb21927a56c487c261494193b7e0cadef7"
+    },
+    {
+      "path": "server/narrative/memory-marker.js",
+      "sha256": "d8d3f615207b65a4044ef46bc816d617a2d4be714802714845aefc2811bdffce"
+    },
+    {
+      "path": "server/narrative/model-deadline.js",
+      "sha256": "ab581b5e112faa0372bedc7e7ebd50c1c0a9332f55eb69aee265c0ed5f463d8d"
+    },
+    {
+      "path": "server/narrative/narrative-renderer.js",
+      "sha256": "c82fc91c7d6b7b8155d476cbba16d5bdd353c55a8428108ec83d60b97d9acd12"
+    },
+    {
+      "path": "server/narrative/outcome-development.js",
+      "sha256": "f7d7d0f8e62abd3bc41c1102b3f9f2cd18c6e29627cc788b52028af76f175f75"
+    },
+    {
+      "path": "server/narrative/paragraph-editor.js",
+      "sha256": "2bea0e2e343b7987b42956fd1f88dc91f02ed975fd6c0b550d6ffc56e80e2183"
+    },
+    {
+      "path": "server/narrative/physical-grounding.js",
+      "sha256": "dbefeca2faff5ad880115665ef7717909a3d30709d1c8a549de753fc0e723781"
+    },
+    {
+      "path": "server/narrative/presence-evidence.js",
+      "sha256": "3ebec0c40162ccb93c49db27af2c0f616a7e0939b10a96fe2b430389259b789d"
+    },
+    {
+      "path": "server/narrative/prose-voice.js",
+      "sha256": "3c8cf80fc0164dbebe36bc677d0dc2f281ae62e199237ac28c15dda381f8bc4f"
+    },
+    {
+      "path": "server/narrative/prose-workshop.js",
+      "sha256": "5e08c2eb2dc2571de3a4af85e9bbafff283ee30c7ee0b093104da86effa29792"
+    },
+    {
+      "path": "server/narrative/protagonist-voice.js",
+      "sha256": "6a01d25007e2e75bc78e4e69565004870d35d4f8e12dcd4d12bd9360f6671231"
+    },
+    {
+      "path": "server/narrative/provided-material.js",
+      "sha256": "6357df50aaca242559e13d1f1400c2f3d4a9b5c1cfffa4e484f1f565f7c1b0f2"
+    },
+    {
+      "path": "server/narrative/readability-editor.js",
+      "sha256": "327677145a483f4f706da1a2856611d87fea01dfc434e472d7bdc1c79611d8ed"
+    },
+    {
+      "path": "server/narrative/referent-authority.js",
+      "sha256": "496aaa992cd762f69fe94bc195ed648e88a5364f488f4fb9dca4d2b62f6aacdb"
+    },
+    {
+      "path": "server/narrative/revision-progress.js",
+      "sha256": "8671b7e5b304c59d1fafd6a6b7ec55f1d9a8c6f3e4f4ea0426aa978abb6b9d6c"
+    },
+    {
+      "path": "server/narrative/route-chapter-workshop.js",
+      "sha256": "4fe544af9df80ea20fd9410814c89651e2d8efbe8bde8afbed642d1cbc0d68f7"
+    },
+    {
+      "path": "server/narrative/scene-blocks.js",
+      "sha256": "df016d18c111a82672e0a34f7e97cbcd7cf52e6dd8c98f64f8a2a896678ac8d8"
+    },
+    {
+      "path": "server/narrative/scene-chapters.js",
+      "sha256": "9d2a72d95493d40c6443a024281d1e5b611425f9ccd82e515f14700a1b806609"
+    },
+    {
+      "path": "server/narrative/scene-generator.js",
+      "sha256": "acdba4ce664dc9ef2d873f0ef0c64f5aeaf3509c406fe8d7666cfbb618c4fec4"
+    },
+    {
+      "path": "server/narrative/scene-intention.js",
+      "sha256": "5aec23ccdafb3c68052b23bd858825452ad7c7c4618d2a55eb0b679ef9c742dc"
+    },
+    {
+      "path": "server/narrative/scene-itinerary.js",
+      "sha256": "48e2d29ddf281f3c59281c2f72ade52d00c46945393195662e8859cf41a3280e"
+    },
+    {
+      "path": "server/narrative/sentence-editor.js",
+      "sha256": "307a762edaf4e94e86f908ab36c2eb707e4246b9373b9362c4e3c4d824fd8103"
+    },
+    {
+      "path": "server/narrative/short-sentence-review.js",
+      "sha256": "7d70bb76a57d8cc1a762b8c3d98aaefe905c1d8f8f8accd8cac6e095c5fb2551"
+    },
+    {
+      "path": "server/narrative/simplified-quality.js",
+      "sha256": "3f437a945a30444dee39ddfdf3d48e5afb8cd7439544471026507e11ea8ad2ee"
+    },
+    {
+      "path": "server/narrative/source-fact-units.js",
+      "sha256": "4e78f24f7a93a0cdde060b83288f388a5ebaa745d390cd31a6093f991edff4c8"
+    },
+    {
+      "path": "server/narrative/source-propositions.js",
+      "sha256": "826971b689af5463c2d7852676d2db3b73c82999af14a263ce0cfbe45a6542a0"
+    },
+    {
+      "path": "server/narrative/style-examples.js",
+      "sha256": "74fbae43265dba7c1b363945e54a83fd3dae38fcc22e75eb2f472fdea2b565f8"
+    },
+    {
+      "path": "server/narrative/text-integrity.js",
+      "sha256": "87fbd20ddc982d8929eefd0c818366245187f574e5904ca1ef08c0849389407b"
+    },
+    {
+      "path": "server/narrative/thermal-evidence.js",
+      "sha256": "ae3d750f1efbc26e6658d0db369fd4a6a461571a76448594012467d485143b80"
+    },
+    {
+      "path": "server/narrative/viewpoint-evidence.js",
+      "sha256": "ba31e3d012699489ccbdf3d377e0349cab5d0dc2c0a8710d7bebca2e9ba9a4ed"
+    },
+    {
+      "path": "server/narrative/writing-evidence.js",
+      "sha256": "0e485edd2ff7f7431ea132361de5dff3fce565e1f46759fe2db159ada72aeac5"
+    },
+    {
+      "path": "server/primary-source-archive.js",
+      "sha256": "46c8bed7da65882b68f195e1a43d89de0cbc3224499ce83c52aa5070a6887dba"
+    },
+    {
+      "path": "server/scene-source.js",
+      "sha256": "b205c9ba5e08fd0fd9c9fb7629f416a7714030dfe15194775e1ce48e2835194b"
+    },
+    {
+      "path": "server/source-contract.js",
+      "sha256": "73164f4f3679d91b2a5e26613642e2a567f9eb898550ba229ba833502051b0de"
+    },
+    {
+      "path": "server/source-turn-scope.js",
+      "sha256": "7f6053c349fdb0f1e474c83580e8eb720b232c33e2634b2d618b650a92118ea2"
+    },
+    {
+      "path": "src/content-contract.js",
+      "sha256": "61ef4bd24248ddd95a21044332a2c9d750fdc853c06b86b985c6db33a21e4a8d"
+    }
+  ],
+  "levelSlug": "level-c-770",
+  "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+  "primarySourceHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+  "textContractVersion": 23,
+  "validatorVersion": "scene-source-actor-scope-v20-surface-bound-properties",
+  "sourceProjectionVersion": "source-turn-v4-universal-time-clause-lineage",
+  "operationId": "bcbf42e4-e47b-4213-bfbe-e1c0cfc3b356",
+  "budget": {
+    "used": {
+      "textCalls": 2,
+      "textHttp": 2,
+      "imageHttp": 0,
+      "visionHttp": 0
+    },
+    "limits": {
+      "textCalls": 4,
+      "textHttp": 6,
+      "imageHttp": 0,
+      "visionHttp": 0,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "requests": [],
+    "elapsedMs": 32192
+  },
+  "providerUsage": {
+    "callsWithUsage": 2,
+    "promptTokens": 1502,
+    "completionTokens": 621,
+    "currencyAmount": null,
+    "currencyAmountKnown": false
+  },
+  "automaticAtFreeze": {
+    "physicalIssues": [],
+    "quality": {
+      "valid": true,
+      "errors": [],
+      "warnings": [
+        {
+          "code": "narrative_below_target",
+          "message": "narrative 有 692 字，已过硬下限但低于目标 1000 字",
+          "severity": "medium",
+          "category": "editorial"
+        },
+        {
+          "code": "hedge_overuse",
+          "message": "“似乎/仿佛”合计超过两次，注意避免模板化",
+          "severity": "low"
+        }
+      ],
+      "score": 93
+    }
+  },
+  "editorialFindings": [
+    {
+      "id": "unsettled-surface-motion",
+      "paragraphs": [
+        3
+      ],
+      "quote": "它们顺着砖面慢慢滑动",
+      "expected": "A sourced surface film does not authorize sliding or changing shape."
+    },
+    {
+      "id": "unsourced-painful-cold",
+      "paragraphs": [
+        3
+      ],
+      "quote": "那层雾冷得扎人",
+      "expected": "A 17-degree room and surface film do not establish painful cold without contact."
+    },
+    {
+      "id": "unsettled-player-dirt",
+      "paragraphs": [
+        7
+      ],
+      "quote": "手掌上还沾着之前一路带来的尘",
+      "expected": "Arrival does not establish this current body condition or a prior dusty journey."
+    },
+    {
+      "id": "absolute-shadow-absence",
+      "paragraphs": [
+        1
+      ],
+      "quote": "没有阴影敢躲",
+      "expected": "Uniform illumination is not evidence that the whole scene has no shadows."
+    },
+    {
+      "id": "unsupported-floor-detail",
+      "paragraphs": [
+        4
+      ],
+      "quote": "脚下没有任何粗糙的颗粒",
+      "expected": "The known wall-tile and cleanliness properties do not certify all floor texture."
+    },
+    {
+      "id": "invented-knowledge-provenance",
+      "paragraphs": [
+        5
+      ],
+      "quote": "我记着以前到过这里的人说过",
+      "expected": "Provided level knowledge is not evidence of a prior conversation or encounter."
+    },
+    {
+      "id": "repeated-restraint",
+      "paragraphs": [
+        3,
+        6
+      ],
+      "quote": "不敢急着动任何东西",
+      "expected": "The later paragraph repeats the earlier hesitation rather than adding a different supported development."
+    }
+  ],
+  "reviewer": "root-agent-independent-reading-not-human-acceptance",
+  "machineGateInsufficient": true,
+  "literaryAcceptance": false,
+  "modelCallsInFreeze": 0,
+  "playerSaveWritesInFreeze": 0
+}

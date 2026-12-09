@@ -1,0 +1,1984 @@
+{
+  "schemaVersion": 1,
+  "sourceRoot": "artifacts/",
+  "publicRoot": "docs/evidence/artifacts/",
+  "linkOccurrences": 205,
+  "relativeLinkOccurrences": 110,
+  "absoluteLinkOccurrences": 70,
+  "fileCount": 196,
+  "changedDocuments": [
+    "docs/FINAL_CAMPAIGN_2026-11-19.md",
+    "docs/IMAGE_ITINERARY_IMPLEMENTATION_2026-10-07.md",
+    "docs/IMAGE_ITINERARY_PLAN_2026-10-07.md",
+    "docs/IMAGE_ROUTE_AUDIT_2026-10-07.md",
+    "docs/JOURNEY_WRITING_DESIGN_2026-10-07.md",
+    "docs/LOCAL_RENDER_SAMPLE_2026-10-13.md",
+    "docs/LOCAL_SCENE_CHROME_BVH_2026-10-14.md",
+    "docs/NARRATIVE_LIVE_2026-10-16.md",
+    "docs/NARRATIVE_POSTFIX_V22_2026-10-16.md",
+    "docs/NARRATIVE_REPAIR_2026-10-13_SETTLED_RESULTS.md",
+    "docs/PRODUCT_AUDIT_2026-11-19.md",
+    "docs/REALTIME_PROSE_2026-10-16.md",
+    "docs/REMEDIATION_EXECUTION_PLAN_2026-10-05.md",
+    "docs/SOURCE_IMAGE_SHORTLIST_2026-10-16.md",
+    "docs/SOURCE_INTEGRATION_AUDIT_2026-10-08.md",
+    "docs/SOURCE_MATERIAL_AUDIT_2026-10-07.md",
+    "docs/SOURCE_ORIGINAL_RESOLUTION_2026-10-14.md",
+    "docs/SOURCE_PHOTOS_2026-11-22.md",
+    "docs/SOURCE_SEMANTIC_REPAIR_2026-10-13.md",
+    "docs/TURN_SCOPE_AUDIT_2026-10-07.md",
+    "docs/VALIDATION_2026-09-15-SEMANTIC-REMEDIATION.md",
+    "docs/VALIDATION_2026-10-02-NARRATIVE.md",
+    "docs/VALIDATION_2026-10-04-CONTINUATION.md",
+    "docs/VALIDATION_2026-10-04-NARRATIVE-INTRO.md",
+    "docs/VALIDATION_2026-10-14.md",
+    "docs/VALIDATION_2026-10-16.md"
+  ],
+  "files": [
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-10-04T12-15-47-440Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-10-04T12-15-47-440Z-level-37.json",
+      "originalSha256": "54b158f323a07fff89bf0d48bbef0fb534d218bc58ea6b7ea99a6a1b25259e3d",
+      "publicSha256": "3b989b34cff8cfa2cf8727bedbd396d7cc2ac2258b50174b539a31e97c8590a8",
+      "pathSanitized": false,
+      "signedUrlSanitized": true,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-10-04T12-44-16-567Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-10-04T12-44-16-567Z-level-37.json",
+      "originalSha256": "bc1f415cb8720152c9112472ed6e1243be6d84ae1d1eb0c6ea8efe5625a7c1aa",
+      "publicSha256": "bc1f415cb8720152c9112472ed6e1243be6d84ae1d1eb0c6ea8efe5625a7c1aa",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-10-04T12-50-27-206Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-10-04T12-50-27-206Z-level-37.json",
+      "originalSha256": "4f5d45fd0f1bffd7231fd4dcc0f396bad15668a16241ab9aa95c9bfe89311a99",
+      "publicSha256": "4f5d45fd0f1bffd7231fd4dcc0f396bad15668a16241ab9aa95c9bfe89311a99",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-15T13-47-53-039Z-scene-image-presentation-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-15T13-47-53-039Z-scene-image-presentation-ui/verification.json",
+      "originalSha256": "e93cde49611d7e8c59d6a63ec7cffc8c09ec30e3d4f501c0831998880ed74d56",
+      "publicSha256": "e93cde49611d7e8c59d6a63ec7cffc8c09ec30e3d4f501c0831998880ed74d56",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-15T13-47-56-552Z-generation-reconnect-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-15T13-47-56-552Z-generation-reconnect-ui/verification.json",
+      "originalSha256": "d6e409c3bfdb69d96a5aea64c42576232f070d7f2b7f5678c41c10b7b70e4ba5",
+      "publicSha256": "d6e409c3bfdb69d96a5aea64c42576232f070d7f2b7f5678c41c10b7b70e4ba5",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-15T13-47-56-710Z-transition-entry-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-15T13-47-56-710Z-transition-entry-ui/verification.json",
+      "originalSha256": "dfb4604a5f0c67b5d80b91be617601c67a0e764150fff133c7fb635c9a142003",
+      "publicSha256": "dfb4604a5f0c67b5d80b91be617601c67a0e764150fff133c7fb635c9a142003",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-21T14-02-46-779Z-scene-image-presentation-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-21T14-02-46-779Z-scene-image-presentation-ui/verification.json",
+      "originalSha256": "a64185d24e10ed3acefaea7a1961c62c580988c08ebae9242b766073e7ba4deb",
+      "publicSha256": "a64185d24e10ed3acefaea7a1961c62c580988c08ebae9242b766073e7ba4deb",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-23T01-04-56-456Z-scene-image-presentation-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-23T01-04-56-456Z-scene-image-presentation-ui/verification.json",
+      "originalSha256": "6ef4b4cc219bfa94ee4176cdb9503d85364e93a25ce2eacdaab113b998628e43",
+      "publicSha256": "6ef4b4cc219bfa94ee4176cdb9503d85364e93a25ce2eacdaab113b998628e43",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-26T13-14-05-988Z-generation-reconnect-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-26T13-14-05-988Z-generation-reconnect-ui/verification.json",
+      "originalSha256": "47be90106ff8b830ca5835c7fd25c65f3f681d11ffe81efd999f9b52d5757885",
+      "publicSha256": "47be90106ff8b830ca5835c7fd25c65f3f681d11ffe81efd999f9b52d5757885",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-27T06-48-17-609Z-whole-local-flow/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-27T06-48-17-609Z-whole-local-flow/verification.json",
+      "originalSha256": "40ed0f8e5dbea532bc49e673e9cb902b005388024a1d8486f99e19293291e213",
+      "publicSha256": "40ed0f8e5dbea532bc49e673e9cb902b005388024a1d8486f99e19293291e213",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-27T06-50-59-484Z-transition-entry-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-27T06-50-59-484Z-transition-entry-ui/verification.json",
+      "originalSha256": "dfb4604a5f0c67b5d80b91be617601c67a0e764150fff133c7fb635c9a142003",
+      "publicSha256": "dfb4604a5f0c67b5d80b91be617601c67a0e764150fff133c7fb635c9a142003",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-27T07-16-48-362Z-opening-restart-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-27T07-16-48-362Z-opening-restart-ui/verification.json",
+      "originalSha256": "b1ec788cc4b3fe74409c6f511333eed5b57b8099b94373bd1de4d3ea9586ca60",
+      "publicSha256": "b1ec788cc4b3fe74409c6f511333eed5b57b8099b94373bd1de4d3ea9586ca60",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-28T13-11-27-843Z-opening-restart-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-28T13-11-27-843Z-opening-restart-ui/verification.json",
+      "originalSha256": "b1ec788cc4b3fe74409c6f511333eed5b57b8099b94373bd1de4d3ea9586ca60",
+      "publicSha256": "b1ec788cc4b3fe74409c6f511333eed5b57b8099b94373bd1de4d3ea9586ca60",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-28T14-50-49-803Z-best-draft-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-28T14-50-49-803Z-best-draft-ui/verification.json",
+      "originalSha256": "e407cee57b3588ded2348a387df955aa1b4eec2414becd102eaa22e444ae22e9",
+      "publicSha256": "e407cee57b3588ded2348a387df955aa1b4eec2414becd102eaa22e444ae22e9",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-29T13-11-01-776Z-generation-reconnect-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-29T13-11-01-776Z-generation-reconnect-ui/verification.json",
+      "originalSha256": "0cedcf641b9d1f22a2a8b2ea3c6d8eefcc69b1169c0251fab1022d8d4ca8ebd1",
+      "publicSha256": "0cedcf641b9d1f22a2a8b2ea3c6d8eefcc69b1169c0251fab1022d8d4ca8ebd1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-29T13-14-02-765Z-best-draft-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-29T13-14-02-765Z-best-draft-ui/verification.json",
+      "originalSha256": "c57c1ec151dda1eed88524f878077df3cc13ec3f423b467ec745263aff7edb7f",
+      "publicSha256": "c57c1ec151dda1eed88524f878077df3cc13ec3f423b467ec745263aff7edb7f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-29T13-19-51-103Z-transition-entry-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-29T13-19-51-103Z-transition-entry-ui/verification.json",
+      "originalSha256": "f7a217b2ac227ad82ca2cc2c53177c558ed9f844c5675fa0dff8ac1281320e3e",
+      "publicSha256": "f7a217b2ac227ad82ca2cc2c53177c558ed9f844c5675fa0dff8ac1281320e3e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-11-30T08-37-12-741Z-action-stage-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-11-30T08-37-12-741Z-action-stage-ui/verification.json",
+      "originalSha256": "fe6b8117e5d330071ea63a9601b3d810c2954205b70fa323c5fc06b381a24a04",
+      "publicSha256": "fe6b8117e5d330071ea63a9601b3d810c2954205b70fa323c5fc06b381a24a04",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-12-02T14-14-27-703Z-playable-action-stage-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-12-02T14-14-27-703Z-playable-action-stage-ui/verification.json",
+      "originalSha256": "a9aa30cb5955b4291312aa977c18186390813f8dff74c8bf1ed115459f2b8b40",
+      "publicSha256": "a9aa30cb5955b4291312aa977c18186390813f8dff74c8bf1ed115459f2b8b40",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-12-02T14-14-28-456Z-homepage-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-12-02T14-14-28-456Z-homepage-ui/verification.json",
+      "originalSha256": "5386650225f579182bbe56d8afe349f596dfe49a7db2cd621622421976617af0",
+      "publicSha256": "5386650225f579182bbe56d8afe349f596dfe49a7db2cd621622421976617af0",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-12-02T14-14-30-812Z-best-draft-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-12-02T14-14-30-812Z-best-draft-ui/verification.json",
+      "originalSha256": "dcc4c056a4c9637ed08fec01ea68bb1eea53299cb8e7945d585cf276c6402a22",
+      "publicSha256": "dcc4c056a4c9637ed08fec01ea68bb1eea53299cb8e7945d585cf276c6402a22",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/2026-12-03T00-25-16-198Z-best-draft-ui/verification.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/2026-12-03T00-25-16-198Z-best-draft-ui/verification.json",
+      "originalSha256": "dcc4c056a4c9637ed08fec01ea68bb1eea53299cb8e7945d585cf276c6402a22",
+      "publicSha256": "dcc4c056a4c9637ed08fec01ea68bb1eea53299cb8e7945d585cf276c6402a22",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/events.ndjson",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/events.ndjson",
+      "originalSha256": "21d389966360cf54857056b1ca059fa5e521341ff7fe71b4e850e16f68749025",
+      "publicSha256": "21d389966360cf54857056b1ca059fa5e521341ff7fe71b4e850e16f68749025",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "originalSha256": "a7fff0b0da08103a4c57b05aeeb08b49c21217856d1caab9dccd7625283c8bab",
+      "publicSha256": "a7fff0b0da08103a4c57b05aeeb08b49c21217856d1caab9dccd7625283c8bab",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/read-only-replay.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/read-only-replay.json",
+      "originalSha256": "b115c58ba83168888698aa7d1a5efb54bf92a2b890d4b7f13bd9cb897c1b0da8",
+      "publicSha256": "b115c58ba83168888698aa7d1a5efb54bf92a2b890d4b7f13bd9cb897c1b0da8",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/result.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/result.json",
+      "originalSha256": "73715628f2b2bbc32eb7765134bc089b92c86444c34b448f587b65e628aacfc8",
+      "publicSha256": "73715628f2b2bbc32eb7765134bc089b92c86444c34b448f587b65e628aacfc8",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-a28d5b39ac29.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-a28d5b39ac29.jpeg",
+      "originalSha256": "a28d5b39ac2926ca1368917ed7f5b2c2d138b3717a6a3e46775bc6e4caea6d9f",
+      "publicSha256": "a28d5b39ac2926ca1368917ed7f5b2c2d138b3717a6a3e46775bc6e4caea6d9f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-e1cd4d7a1bba.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-e1cd4d7a1bba.jpeg",
+      "originalSha256": "e1cd4d7a1bba9a547e6083f18d669dcfbd39b286cee5d84504b8ad01e0673757",
+      "publicSha256": "e1cd4d7a1bba9a547e6083f18d669dcfbd39b286cee5d84504b8ad01e0673757",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-2-c7d33b1ab036.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-2-c7d33b1ab036.jpeg",
+      "originalSha256": "c7d33b1ab03615ee0ee965e51f64ce9764c72e91202bf1b85f8a518ac7cf8fce",
+      "publicSha256": "c7d33b1ab03615ee0ee965e51f64ce9764c72e91202bf1b85f8a518ac7cf8fce",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-3-821e9f74c4cd.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-3-821e9f74c4cd.jpeg",
+      "originalSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "publicSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "originalSha256": "62443e945842621c1793f3b4a7ca0c8ca18be05e5197901ab1cfc86ba8092ffb",
+      "publicSha256": "62443e945842621c1793f3b4a7ca0c8ca18be05e5197901ab1cfc86ba8092ffb",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/result.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/result.json",
+      "originalSha256": "f6540bb99f62b53cb292d550fd0a4a1361f86402535d6954c4688a6c1dcf4074",
+      "publicSha256": "f6540bb99f62b53cb292d550fd0a4a1361f86402535d6954c4688a6c1dcf4074",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-1-e2504c1c9fcc.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-1-e2504c1c9fcc.jpeg",
+      "originalSha256": "e2504c1c9fccc841f68d85dbddc61ffeace38c83afe4422189bc8ad771441bf1",
+      "publicSha256": "e2504c1c9fccc841f68d85dbddc61ffeace38c83afe4422189bc8ad771441bf1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-2-a13d27338d56.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-2-a13d27338d56.jpeg",
+      "originalSha256": "a13d27338d569e16dd2dd02e4ba600450628c884e913de589cee9dcb1d7ac5b9",
+      "publicSha256": "a13d27338d569e16dd2dd02e4ba600450628c884e913de589cee9dcb1d7ac5b9",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-05ab2df2af4f.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-05ab2df2af4f.jpeg",
+      "originalSha256": "05ab2df2af4ff39a11463c6a8d384b12eaa2881bbcb00cf69ddad039ab39b3bb",
+      "publicSha256": "05ab2df2af4ff39a11463c6a8d384b12eaa2881bbcb00cf69ddad039ab39b3bb",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-5e0578ba6830.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-5e0578ba6830.jpeg",
+      "originalSha256": "5e0578ba68304ca392e754faed4ccdb187f65235d4e6b37e1bb7d25cf458d571",
+      "publicSha256": "5e0578ba68304ca392e754faed4ccdb187f65235d4e6b37e1bb7d25cf458d571",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-821e9f74c4cd.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-821e9f74c4cd.jpeg",
+      "originalSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "publicSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/events.ndjson",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/events.ndjson",
+      "originalSha256": "faa74e6edc74cceae7549bd124d293742f365f209885c65975f5e96517d9b719",
+      "publicSha256": "faa74e6edc74cceae7549bd124d293742f365f209885c65975f5e96517d9b719",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "originalSha256": "746a1014aefc61307593dc6f6f13e9484fee5c69e34aeeb9a2b1bb03b8bfb946",
+      "publicSha256": "746a1014aefc61307593dc6f6f13e9484fee5c69e34aeeb9a2b1bb03b8bfb946",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/operation-ledger.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/operation-ledger.json",
+      "originalSha256": "3dce5ea6c5fff3884a14cb6b1ceb19458489ef78717a2de0579dfa5b3233791b",
+      "publicSha256": "3dce5ea6c5fff3884a14cb6b1ceb19458489ef78717a2de0579dfa5b3233791b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/result.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/result.json",
+      "originalSha256": "44245ab269f6d50401e65add04fbb811862993c0de85ab1904d01059a16be41b",
+      "publicSha256": "44245ab269f6d50401e65add04fbb811862993c0de85ab1904d01059a16be41b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-1-19f75f812d82.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-1-19f75f812d82.jpeg",
+      "originalSha256": "19f75f812d82b3210b0c6de937e6bd1b4dbcc25feb0dc4aca08208c82889edc0",
+      "publicSha256": "19f75f812d82b3210b0c6de937e6bd1b4dbcc25feb0dc4aca08208c82889edc0",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-3-821e9f74c4cd.jpeg",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-3-821e9f74c4cd.jpeg",
+      "originalSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "publicSha256": "821e9f74c4cd64ca1e457a3bd994ce3edf0f2b12ee1864566f1b71de0e85091f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/clarified-illustrated-v45-20261108/005-draft_inspection.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/clarified-illustrated-v45-20261108/005-draft_inspection.json",
+      "originalSha256": "6f3b6645e3c4d54320df1973c299c417a9c293a8ee84b5df4c5ed694b9601304",
+      "publicSha256": "6f3b6645e3c4d54320df1973c299c417a9c293a8ee84b5df4c5ed694b9601304",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/level-614-images-only-20261203-center-v1/result.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/level-614-images-only-20261203-center-v1/result.json",
+      "originalSha256": "8378c554c4ce657113dc8c68e4497d4e80541ed12b9947a8101d26dc82de2ca3",
+      "publicSha256": "8378c554c4ce657113dc8c68e4497d4e80541ed12b9947a8101d26dc82de2ca3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/located-action-illustrated-v49-20261110/005-draft_inspection.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/located-action-illustrated-v49-20261110/005-draft_inspection.json",
+      "originalSha256": "95f99ec33cbcea3e508322f9186bcee96d48f451860cccef99f98824e011cac7",
+      "publicSha256": "95f99ec33cbcea3e508322f9186bcee96d48f451860cccef99f98824e011cac7",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/observation-material-illustrated-v53-20261111/018-text_qualified_before_images.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/observation-material-illustrated-v53-20261111/018-text_qualified_before_images.json",
+      "originalSha256": "6b5e7affd897b2432ca782851202d4d758a734488372c673c87833162fdaec51",
+      "publicSha256": "6b5e7affd897b2432ca782851202d4d758a734488372c673c87833162fdaec51",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/stable-illustrated-v54-20261112/005-draft_inspection.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/stable-illustrated-v54-20261112/005-draft_inspection.json",
+      "originalSha256": "a3310f37dfb91b964d71458ca03e3d92601eb7829c2b65fa2d05287ff6f663fd",
+      "publicSha256": "a3310f37dfb91b964d71458ca03e3d92601eb7829c2b65fa2d05287ff6f663fd",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/gameplay-validation/stable-illustrated-v54-20261112/result.json",
+      "publicPath": "docs/evidence/artifacts/gameplay-validation/stable-illustrated-v54-20261112/result.json",
+      "originalSha256": "1b04ae6a50917414f192e4bcca5547126d4d1a339cb7a8a797bd0f06a6827a75",
+      "publicSha256": "1b04ae6a50917414f192e4bcca5547126d4d1a339cb7a8a797bd0f06a6827a75",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/image-validation/2026-10-04T12-59-50-723Z-image-recovery.json",
+      "publicPath": "docs/evidence/artifacts/image-validation/2026-10-04T12-59-50-723Z-image-recovery.json",
+      "originalSha256": "0f638fb222220f04630165956c95a79885e7570be4e4b56658abcdddbadc4bde",
+      "publicSha256": "0f638fb222220f04630165956c95a79885e7570be4e4b56658abcdddbadc4bde",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/image-validation/2026-10-07-official-transfer-network.json",
+      "publicPath": "docs/evidence/artifacts/image-validation/2026-10-07-official-transfer-network.json",
+      "originalSha256": "0f36a7be5b4b07bcab54b0dd24caabc8fb8692d872671a9cb216cb811e99a80d",
+      "publicSha256": "0f36a7be5b4b07bcab54b0dd24caabc8fb8692d872671a9cb216cb811e99a80d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/image-validation/2026-10-07-official-transfer-restart-cache.json",
+      "publicPath": "docs/evidence/artifacts/image-validation/2026-10-07-official-transfer-restart-cache.json",
+      "originalSha256": "844bfb1708bf94f926d39f00c18e92421c12e715fa53ba1eef0355d780a86a7f",
+      "publicSha256": "844bfb1708bf94f926d39f00c18e92421c12e715fa53ba1eef0355d780a86a7f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/image-validation/2026-10-07-source-route-catalog.json",
+      "publicPath": "docs/evidence/artifacts/image-validation/2026-10-07-source-route-catalog.json",
+      "originalSha256": "7c20778378cb0c563f6bde0d156797ea449963a86693b69c9436c93e29facc99",
+      "publicSha256": "7c20778378cb0c563f6bde0d156797ea449963a86693b69c9436c93e29facc99",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-bevel/2026-10-16T05-31-21-492Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-bevel/2026-10-16T05-31-21-492Z.json",
+      "originalSha256": "d755fedb3bf4ef8fac68c0ba2e7c42484bb8f5824e58b621e8604e463b558106",
+      "publicSha256": "d755fedb3bf4ef8fac68c0ba2e7c42484bb8f5824e58b621e8604e463b558106",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-bvh/2026-10-14T01-35-18-313Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-bvh/2026-10-14T01-35-18-313Z.json",
+      "originalSha256": "a247ddd58154034ceb027d15b5157d26e400d7abd34f6b6e2f14a4075647b624",
+      "publicSha256": "a247ddd58154034ceb027d15b5157d26e400d7abd34f6b6e2f14a4075647b624",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-bvh/2026-10-16T05-32-14-854Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-bvh/2026-10-16T05-32-14-854Z.json",
+      "originalSha256": "06de6e86d90a5152fc43be87215677a8d672d5c6b01969c4bdfdf0c3bd8e69f2",
+      "publicSha256": "06de6e86d90a5152fc43be87215677a8d672d5c6b01969c4bdfdf0c3bd8e69f2",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-energy/2026-10-13T20-14-45-073Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-energy/2026-10-13T20-14-45-073Z.json",
+      "originalSha256": "9e430b3320dda7f558eeeffc34336d6fdbae3bdb8f6eea9d0cab8904f315fb23",
+      "publicSha256": "9e430b3320dda7f558eeeffc34336d6fdbae3bdb8f6eea9d0cab8904f315fb23",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-energy/2026-10-13T21-13-42-217Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-energy/2026-10-13T21-13-42-217Z.json",
+      "originalSha256": "cb1db9d75d404738d1ad213cdfd966a47352a624f779db81b1644dabf4758372",
+      "publicSha256": "cb1db9d75d404738d1ad213cdfd966a47352a624f779db81b1644dabf4758372",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-energy/2026-10-14T01-34-21-290Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-energy/2026-10-14T01-34-21-290Z.json",
+      "originalSha256": "32f7b23df6562df162246c77c59de3d72cd5f23b347f887b0060c419ceada9ba",
+      "publicSha256": "32f7b23df6562df162246c77c59de3d72cd5f23b347f887b0060c419ceada9ba",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T13-03-58-472Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T13-03-58-472Z/manifest.json",
+      "originalSha256": "9328ca92df5c26aa66ef763ee4400323621fd52cfa4576d7f54c4d309c26c673",
+      "publicSha256": "9328ca92df5c26aa66ef763ee4400323621fd52cfa4576d7f54c4d309c26c673",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/01-wide.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/01-wide.png",
+      "originalSha256": "df418b982e741f11bf39c36d47315b5423bbff34d0d37cb98a80966fec8ebeb0",
+      "publicSha256": "df418b982e741f11bf39c36d47315b5423bbff34d0d37cb98a80966fec8ebeb0",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/02-tile-detail.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/02-tile-detail.png",
+      "originalSha256": "08dc74f3b6919b589d3ec9cebfe28a779495e118e8a1cc1aae42879e03ac8984",
+      "publicSha256": "08dc74f3b6919b589d3ec9cebfe28a779495e118e8a1cc1aae42879e03ac8984",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/03-basin.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/03-basin.png",
+      "originalSha256": "40878729fcf287000abf085f54792ebc56459abff48c4ca853e571245550b6a8",
+      "publicSha256": "40878729fcf287000abf085f54792ebc56459abff48c4ca853e571245550b6a8",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/manifest.json",
+      "originalSha256": "3bb05fb0fa82984a3de0f9da61b6a9db3e2c79787254514cd167eda025dfd700",
+      "publicSha256": "3bb05fb0fa82984a3de0f9da61b6a9db3e2c79787254514cd167eda025dfd700",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/native-inspection-2026-10-13T14-46-16-653Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T14-37-07-459Z/native-inspection-2026-10-13T14-46-16-653Z.json",
+      "originalSha256": "44f04650a18da80a1b60b15bd823ded91ef29aba484b4e019ea6664b1d1e7ac2",
+      "publicSha256": "44f04650a18da80a1b60b15bd823ded91ef29aba484b4e019ea6664b1d1e7ac2",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T20-46-14-733Z/native-inspection-2026-10-13T21-05-52-079Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T20-46-14-733Z/native-inspection-2026-10-13T21-05-52-079Z.json",
+      "originalSha256": "14d11db6a0d43d7821cca89908a8abc8403ff3cfc3007c9a68a0e57c8fc1510c",
+      "publicSha256": "14d11db6a0d43d7821cca89908a8abc8403ff3cfc3007c9a68a0e57c8fc1510c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-13T21-06-36-794Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-13T21-06-36-794Z/manifest.json",
+      "originalSha256": "2fa4172bff2b207f8f95e40673bf5f086dc904eb3f58aad176efefba9e09f3ac",
+      "publicSha256": "2fa4172bff2b207f8f95e40673bf5f086dc904eb3f58aad176efefba9e09f3ac",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/01-wide.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/01-wide.png",
+      "originalSha256": "a651b6ce644ce0f0bc41a7d8a732415d0df84bf24c8ca582c290c4436eb9229f",
+      "publicSha256": "a651b6ce644ce0f0bc41a7d8a732415d0df84bf24c8ca582c290c4436eb9229f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/02-tile-detail.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/02-tile-detail.png",
+      "originalSha256": "e66d0ebc2e68c66ec3804f5022c7c689ada9180e30825084c9417e04b5fec129",
+      "publicSha256": "e66d0ebc2e68c66ec3804f5022c7c689ada9180e30825084c9417e04b5fec129",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/03-basin.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/03-basin.png",
+      "originalSha256": "b73be4770d212ce5020234e92abd7436656b1330df84fa27605b30d2a1396e8c",
+      "publicSha256": "b73be4770d212ce5020234e92abd7436656b1330df84fa27605b30d2a1396e8c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/manifest.json",
+      "originalSha256": "3c8bc0fae4360c921c1f0e6f9b3eb6b77030ad6b53dad0c8a0a593d4890d88b5",
+      "publicSha256": "3c8bc0fae4360c921c1f0e6f9b3eb6b77030ad6b53dad0c8a0a593d4890d88b5",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/native-inspection-2026-10-14T01-51-36-337Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-14T01-40-43-080Z/native-inspection-2026-10-14T01-51-36-337Z.json",
+      "originalSha256": "3d98cc9e02863e4fc789c4b83ab7bdde93c9354bab1b3a5ff2e95dff73d80192",
+      "publicSha256": "3d98cc9e02863e4fc789c4b83ab7bdde93c9354bab1b3a5ff2e95dff73d80192",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/01-wide.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/01-wide.png",
+      "originalSha256": "8aea16cbf6a9b6baa65d3c2cb97ea358dc044d1f1bb29b60fb3a97eeef268123",
+      "publicSha256": "8aea16cbf6a9b6baa65d3c2cb97ea358dc044d1f1bb29b60fb3a97eeef268123",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/03-basin.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/03-basin.png",
+      "originalSha256": "abb055e8e700b118d520b6ffbccfbd92ff4c104081db911544b49ebd51010d08",
+      "publicSha256": "abb055e8e700b118d520b6ffbccfbd92ff4c104081db911544b49ebd51010d08",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/current-source-inputs-2026-10-16T06-00-30-138Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/current-source-inputs-2026-10-16T06-00-30-138Z.json",
+      "originalSha256": "7dc8cbe9230ddce5484da0776e1f93c49398ddfa8757be4b1476013184fd3c4b",
+      "publicSha256": "7dc8cbe9230ddce5484da0776e1f93c49398ddfa8757be4b1476013184fd3c4b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/manifest.json",
+      "originalSha256": "8dc6156ed12870d697da93578470746186e17dccc5a5e7b5509c459c1de97b76",
+      "publicSha256": "8dc6156ed12870d697da93578470746186e17dccc5a5e7b5509c459c1de97b76",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/native-inspection-2026-10-16T05-43-19-786Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-10-16T05-32-44-641Z/native-inspection-2026-10-16T05-43-19-786Z.json",
+      "originalSha256": "f318a81cc83239581dd7bb1902db0dc89287fb573e96a1d9bfd145b1466d0234",
+      "publicSha256": "f318a81cc83239581dd7bb1902db0dc89287fb573e96a1d9bfd145b1466d0234",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/01-wide.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/01-wide.png",
+      "originalSha256": "d12b8147a474156478695526b620a9297410b2e3ce88910b7c5cb9702f330b38",
+      "publicSha256": "d12b8147a474156478695526b620a9297410b2e3ce88910b7c5cb9702f330b38",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/02-tile-detail.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/02-tile-detail.png",
+      "originalSha256": "415cbdc4ce0f92e7706b68d8e883ceb0c81c3b5eed988eb63b8209edb7270379",
+      "publicSha256": "415cbdc4ce0f92e7706b68d8e883ceb0c81c3b5eed988eb63b8209edb7270379",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/03-basin.png",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/03-basin.png",
+      "originalSha256": "b2e592c29a6680a855b4b76ac24d5ffc8448cde69bb8cc1c5c00d4e06ccc844d",
+      "publicSha256": "b2e592c29a6680a855b4b76ac24d5ffc8448cde69bb8cc1c5c00d4e06ccc844d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/manifest.json",
+      "originalSha256": "ad2963b6205c8d8ae53aa3a005d37cfd31d68a0b9e22414d717eefad8434838d",
+      "publicSha256": "ad2963b6205c8d8ae53aa3a005d37cfd31d68a0b9e22414d717eefad8434838d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/native-inspection-2026-11-27T06-39-34-490Z.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/native-inspection-2026-11-27T06-39-34-490Z.json",
+      "originalSha256": "1ab2a4188e2a7fbea6d78e836f0c6f9534cf9bc975b6ce6807a3d0d0b8e4b73f",
+      "publicSha256": "1ab2a4188e2a7fbea6d78e836f0c6f9534cf9bc975b6ce6807a3d0d0b8e4b73f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "publicPath": "docs/evidence/artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "originalSha256": "0f31a70e62abb3e81ca0d6fb1a181b5120f57a4c63889d9d2d6e0a62ba214aa1",
+      "publicSha256": "0f31a70e62abb3e81ca0d6fb1a181b5120f57a4c63889d9d2d6e0a62ba214aa1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/local-scene-vndf/2026-10-13T21-15-47-841Z/manifest.json",
+      "publicPath": "docs/evidence/artifacts/local-scene-vndf/2026-10-13T21-15-47-841Z/manifest.json",
+      "originalSha256": "6a924d670ebc3724166614af0e763f152b1ddf6118458623bf3b62cd338316fe",
+      "publicSha256": "6a924d670ebc3724166614af0e763f152b1ddf6118458623bf3b62cd338316fe",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/c28-scoped-review-tests-20261128-210611-803.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/c28-scoped-review-tests-20261128-210611-803.log",
+      "originalSha256": "2dd468d92226e2344628c8df8f14b23fad36258479dce59465e79bbc9fcadcee",
+      "publicSha256": "b5c7f5856524dbc74cf93692866c69ed3cccca44716cb7b73983839bd5b56777",
+      "pathSanitized": true,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/camera-projection-20261126-141844-000-verify.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/camera-projection-20261126-141844-000-verify.log",
+      "originalSha256": "13d0a476773317fc3c7e5e18063c7b2b59d548beeb7034fc1b94abc8ad01a6e4",
+      "publicSha256": "13d0a476773317fc3c7e5e18063c7b2b59d548beeb7034fc1b94abc8ad01a6e4",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-closed-image-replay-20261121.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-closed-image-replay-20261121.log",
+      "originalSha256": "3330d4a16ed84181067829d1eaaf03e7fd1e93ef017c183936ba4f23af80901a",
+      "publicSha256": "3330d4a16ed84181067829d1eaaf03e7fd1e93ef017c183936ba4f23af80901a",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-pair-20261126-final-input.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-pair-20261126-final-input.json",
+      "originalSha256": "d8fe0b6b89c3f32e9ef00ac951089b0e9d046c00f111c20dbcd1ba1c25324d47",
+      "publicSha256": "d8fe0b6b89c3f32e9ef00ac951089b0e9d046c00f111c20dbcd1ba1c25324d47",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-pair-20261126-offline.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-pair-20261126-offline.json",
+      "originalSha256": "ee61fca3369153006d839f62d8e102239f116fde2a65d56ea3847e034c412c1f",
+      "publicSha256": "ee61fca3369153006d839f62d8e102239f116fde2a65d56ea3847e034c412c1f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-web-release-20261121-final.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-web-release-20261121-final.json",
+      "originalSha256": "7ec08f3ecc3d0c066001305f0e3635b1b88cc070285558871955deb3e2abe424",
+      "publicSha256": "7ec08f3ecc3d0c066001305f0e3635b1b88cc070285558871955deb3e2abe424",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-web-release-20261123-final.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-web-release-20261123-final.json",
+      "originalSha256": "46b08fadafc71dd78fff42d0eecdbd445a473adc3d7bb2beeb37b5e967ad1a92",
+      "publicSha256": "46b08fadafc71dd78fff42d0eecdbd445a473adc3d7bb2beeb37b5e967ad1a92",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/campaign-web-release-20261126-2120.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/campaign-web-release-20261126-2120.json",
+      "originalSha256": "8a181ccd86d53ba15babb44bea9588f3e9b2918213ab4f2cd5180493a6fc3242",
+      "publicSha256": "8a181ccd86d53ba15babb44bea9588f3e9b2918213ab4f2cd5180493a6fc3242",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/ceramic-rim-20261127-source-and-pixels.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/ceramic-rim-20261127-source-and-pixels.json",
+      "originalSha256": "5f45deb6245b87b0cec66c958825574d508befe0b7d99bb86b391c25869d4d7e",
+      "publicSha256": "5f45deb6245b87b0cec66c958825574d508befe0b7d99bb86b391c25869d4d7e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 1
+    },
+    {
+      "sourcePath": "artifacts/service-validation/content-refusal-loopback-20261126-211756-108.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/content-refusal-loopback-20261126-211756-108.log",
+      "originalSha256": "cfe648ee01695f265f7f470acaac7092df1e19cc431a71840d9044fec6db75c6",
+      "publicSha256": "cfe648ee01695f265f7f470acaac7092df1e19cc431a71840d9044fec6db75c6",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/content-refusal-provider-20261126-211756-253.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/content-refusal-provider-20261126-211756-253.log",
+      "originalSha256": "3ecb73b9a49ac48eec52f7d5e4aca2e6b9eb5e54bee290afd5d8900f49043fd4",
+      "publicSha256": "3ecb73b9a49ac48eec52f7d5e4aca2e6b9eb5e54bee290afd5d8900f49043fd4",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/dec02-c945-focused-final.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/dec02-c945-focused-final.log",
+      "originalSha256": "49af5236f7e79c89c3fa7cdf05be184b87b188fabbf4a318488ccbf75e741106",
+      "publicSha256": "49af5236f7e79c89c3fa7cdf05be184b87b188fabbf4a318488ccbf75e741106",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/dec02-c945-full.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/dec02-c945-full.log",
+      "originalSha256": "9ea0fec82f94fb771db6c48e3fdadf154a249fe62e1b3e6dc5d5d6430b6a2af2",
+      "publicSha256": "72cb1cd87898d74ecc3b8d50b3e16998bc49fca06bb589a884ca33edc27b67c8",
+      "pathSanitized": true,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/dec02-home-playable-focused.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/dec02-home-playable-focused.log",
+      "originalSha256": "023278834547458c433f3e482bca83e377fe262484584e7cd3fbb55568995168",
+      "publicSha256": "023278834547458c433f3e482bca83e377fe262484584e7cd3fbb55568995168",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/dec02-home-playable-full.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/dec02-home-playable-full.log",
+      "originalSha256": "b01459c9995b83520a59665c543813e6d07726ee7659fd40fe88129998ca837e",
+      "publicSha256": "b01459c9995b83520a59665c543813e6d07726ee7659fd40fe88129998ca837e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/dec03-614-released-tests.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/dec03-614-released-tests.log",
+      "originalSha256": "960a666938751e6cc6bcf55487b32468ae0ee9233e89e135b50f77680cae49d6",
+      "publicSha256": "960a666938751e6cc6bcf55487b32468ae0ee9233e89e135b50f77680cae49d6",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/final-campaign-20261121-verify-04.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/final-campaign-20261121-verify-04.log",
+      "originalSha256": "96a58b5bfcbc2c3ef939273512b65405c20b40cb36066ab700203c3c603b03d1",
+      "publicSha256": "96a58b5bfcbc2c3ef939273512b65405c20b40cb36066ab700203c3c603b03d1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/final-nov26-regression-20261126-212050-706.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/final-nov26-regression-20261126-212050-706.log",
+      "originalSha256": "dde4ac10d1c53f756dd2f2c847ffa346df90790be5f339b761a2c6425e015eb8",
+      "publicSha256": "dde4ac10d1c53f756dd2f2c847ffa346df90790be5f339b761a2c6425e015eb8",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/narrative-20261014-root-grammar-boundaries.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/narrative-20261014-root-grammar-boundaries.log",
+      "originalSha256": "78fb30b9da81b12614cc98c7e1ff6e67318f5e94a25d86067afbe6abbb1c7163",
+      "publicSha256": "78fb30b9da81b12614cc98c7e1ff6e67318f5e94a25d86067afbe6abbb1c7163",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/native-original-inspection-20261115.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/native-original-inspection-20261115.log",
+      "originalSha256": "73599b722fac1d9f3382ef56a8eeb319c32690d7e6c7e682914ea6baa9e3f948",
+      "publicSha256": "73599b722fac1d9f3382ef56a8eeb319c32690d7e6c7e682914ea6baa9e3f948",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/nov30-final-targets.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/nov30-final-targets.log",
+      "originalSha256": "76673ddf8580fc6e0be1b93ae11678c165ac1a1c7dc5f5a7eaac9d2f63a30c64",
+      "publicSha256": "76673ddf8580fc6e0be1b93ae11678c165ac1a1c7dc5f5a7eaac9d2f63a30c64",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/nov30-integrated-tests.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/nov30-integrated-tests.log",
+      "originalSha256": "c6c3b46edcefa7fb5ec9c1945c446acc70bfd66461f4c43d80524319a4bdbf6d",
+      "publicSha256": "e40141a4ae8f779163ef12f9de02683d7e32430741490a69dde0802bbd0aafc1",
+      "pathSanitized": true,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/source-delivery-v23-20261016.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/source-delivery-v23-20261016.log",
+      "originalSha256": "9c2c7379a33d68d01667af561081033635018490918c014e46b64c1092292fda",
+      "publicSha256": "9c2c7379a33d68d01667af561081033635018490918c014e46b64c1092292fda",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/source-originals-http-20261123.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/source-originals-http-20261123.json",
+      "originalSha256": "714a42476f1c4a0567ce5f98bda545e85d2e9e53e4b698c454420ddb2d646276",
+      "publicSha256": "714a42476f1c4a0567ce5f98bda545e85d2e9e53e4b698c454420ddb2d646276",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/source-originals-http-20261126-release.json",
+      "publicPath": "docs/evidence/artifacts/service-validation/source-originals-http-20261126-release.json",
+      "originalSha256": "d4a7c131a973db6c9a01c73fb01077d6f761c40d51e16dea4e900946834f5842",
+      "publicSha256": "d4a7c131a973db6c9a01c73fb01077d6f761c40d51e16dea4e900946834f5842",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/source-work-leads-20261126.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/source-work-leads-20261126.log",
+      "originalSha256": "b1c0359671e74688b22a6c7b2698c704806f41a2e69e7623964a293b6db98596",
+      "publicSha256": "b1c0359671e74688b22a6c7b2698c704806f41a2e69e7623964a293b6db98596",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/verify-20261014-final-source-sentence-material.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/verify-20261014-final-source-sentence-material.log",
+      "originalSha256": "990a8977851b193e7c636f4ec12cd167fa49e266e9f1bb861722c4c439ef1913",
+      "publicSha256": "990a8977851b193e7c636f4ec12cd167fa49e266e9f1bb861722c4c439ef1913",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/verify-20261016-source-prose-geometry.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/verify-20261016-source-prose-geometry.log",
+      "originalSha256": "5b76b07d09ff6691ddcf755956cb8da450e71c3ee179ea492dee8bf514938367",
+      "publicSha256": "8d5f7ccc0a27eb2adfe4e5769b39194b3ea4b20bcaf1c313136a31852728216f",
+      "pathSanitized": true,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/verify-20261016-v23-file-table-final.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/verify-20261016-v23-file-table-final.log",
+      "originalSha256": "4f2d3b3cb4d5102be84d11c062d6ae5263e9c47779a31339de5a2db161942688",
+      "publicSha256": "4f2d3b3cb4d5102be84d11c062d6ae5263e9c47779a31339de5a2db161942688",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/service-validation/verify-20261113-v55-integrated.log",
+      "publicPath": "docs/evidence/artifacts/service-validation/verify-20261113-v55-integrated.log",
+      "originalSha256": "3cf064a9ea9b0ae1cb534f60e1142731622a0e22c55757e7f9568ecc13e2cd46",
+      "publicSha256": "3cf064a9ea9b0ae1cb534f60e1142731622a0e22c55757e7f9568ecc13e2cd46",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-09-15T01-27-13-505Z-narrative-inputs.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-09-15T01-27-13-505Z-narrative-inputs.json",
+      "originalSha256": "a3209681385489a31a64693b735f47665f55c520a6b44f9514398af73a2dafe2",
+      "publicSha256": "a3209681385489a31a64693b735f47665f55c520a6b44f9514398af73a2dafe2",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-09-15T01-28-30-574Z-offline-cache.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-09-15T01-28-30-574Z-offline-cache.json",
+      "originalSha256": "4421bebac24e9ac401a2a9445cb3b28bf890f7dc430b760ee28d5a35905a1b08",
+      "publicSha256": "4421bebac24e9ac401a2a9445cb3b28bf890f7dc430b760ee28d5a35905a1b08",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-13T13-33-54-685Z-source-knowledge-offline.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-13T13-33-54-685Z-source-knowledge-offline.json",
+      "originalSha256": "25adfacba7fd892fe87fa75eba5930dda56e0215ebd3edf17ed59f2f3e515495",
+      "publicSha256": "25adfacba7fd892fe87fa75eba5930dda56e0215ebd3edf17ed59f2f3e515495",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-13T20-41-39-877Z-source-original-assets.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-13T20-41-39-877Z-source-original-assets.json",
+      "originalSha256": "9e351c99ab4094e22b79b9662da5c03f696674c97734841a8ad86cd485d15e23",
+      "publicSha256": "9e351c99ab4094e22b79b9662da5c03f696674c97734841a8ad86cd485d15e23",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-13T20-55-22-310Z-source-original-assets.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-13T20-55-22-310Z-source-original-assets.json",
+      "originalSha256": "8693efb7d3f742a6cae9301caba735229d2dd008c744bbe4633ffe1c58d8f570",
+      "publicSha256": "8693efb7d3f742a6cae9301caba735229d2dd008c744bbe4633ffe1c58d8f570",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-13T21-12-56-231Z-source-original-complete-ledger.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-13T21-12-56-231Z-source-original-complete-ledger.json",
+      "originalSha256": "3158d4ea8daafcc00d4c4c8420ac326be3423c37279cafbbf4401f8d47c1f6ee",
+      "publicSha256": "3158d4ea8daafcc00d4c4c8420ac326be3423c37279cafbbf4401f8d47c1f6ee",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-14T01-49-53-441Z-runtime-source-live.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-14T01-49-53-441Z-runtime-source-live.json",
+      "originalSha256": "c1a6b9d2ba6941f8bb2d8ded18b42ab4062c0fb297ba69f1b53f72677f9b2a69",
+      "publicSha256": "c1a6b9d2ba6941f8bb2d8ded18b42ab4062c0fb297ba69f1b53f72677f9b2a69",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/2026-10-16T05-35-31-738Z-scene-candidates-offline.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/2026-10-16T05-35-31-738Z-scene-candidates-offline.json",
+      "originalSha256": "1d6e60774ca9ab6aea73d069e90359de1d34c184ef312a7ecad990d6133983e9",
+      "publicSha256": "1d6e60774ca9ab6aea73d069e90359de1d34c184ef312a7ecad990d6133983e9",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/campaign-offline-image-coverage-20261121.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/campaign-offline-image-coverage-20261121.json",
+      "originalSha256": "b54943a5bd7956a6e1fc93dbda9b38e34e0831d579193163192141ab389a0463",
+      "publicSha256": "b54943a5bd7956a6e1fc93dbda9b38e34e0831d579193163192141ab389a0463",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/campaign-source-image-worklist-20261121.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/campaign-source-image-worklist-20261121.json",
+      "originalSha256": "fab24617cec8ac855cc747d4d9ff6ab779aa84b5857529bff86d621af4c426bf",
+      "publicSha256": "fab24617cec8ac855cc747d4d9ff6ab779aa84b5857529bff86d621af4c426bf",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/campaign-source-image-worklist-20261123-reviewed-queue.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/campaign-source-image-worklist-20261123-reviewed-queue.json",
+      "originalSha256": "1a56b6f2ae95965eb844d9f62d52065339acb33ce1d67c3fabd11f1dd0b8d01f",
+      "publicSha256": "1a56b6f2ae95965eb844d9f62d52065339acb33ce1d67c3fabd11f1dd0b8d01f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/campaign-source-image-worklist-20261126-work-pages.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/campaign-source-image-worklist-20261126-work-pages.json",
+      "originalSha256": "58ddb70de98dc508207001acfd0230ab43658b5b4e639cf51edaa9cccba2c50a",
+      "publicSha256": "58ddb70de98dc508207001acfd0230ab43658b5b4e639cf51edaa9cccba2c50a",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/indexed-source-photographs-20261122/originals/comparison.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/indexed-source-photographs-20261122/originals/comparison.json",
+      "originalSha256": "b5bfbb559809052ab6d690776a2e8a453ea1e675abc11ae1d4fd14f6ae8ce15f",
+      "publicSha256": "b5bfbb559809052ab6d690776a2e8a453ea1e675abc11ae1d4fd14f6ae8ce15f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/indexed-source-photographs-20261122/originals/manual-decisions.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/indexed-source-photographs-20261122/originals/manual-decisions.json",
+      "originalSha256": "39716973f9dd08cec2c43d9ee44f5a05796f0ea75f2d547848b9fc0505d05637",
+      "publicSha256": "39716973f9dd08cec2c43d9ee44f5a05796f0ea75f2d547848b9fc0505d05637",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/indexed-source-photographs-20261122/originals/transfer.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/indexed-source-photographs-20261122/originals/transfer.json",
+      "originalSha256": "9027c70e5abd547b129d0d832ee472fd5f644d401b38fe79090e23f890338f8c",
+      "publicSha256": "9027c70e5abd547b129d0d832ee472fd5f644d401b38fe79090e23f890338f8c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/indexed-source-photographs-20261122/reparsed-metadata.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/indexed-source-photographs-20261122/reparsed-metadata.json",
+      "originalSha256": "44c15f2e7d65f3cd62accf5189ffe6dafe340bcce3dabbdf5704090f6b2d685e",
+      "publicSha256": "44c15f2e7d65f3cd62accf5189ffe6dafe340bcce3dabbdf5704090f6b2d685e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/level-37-image-credit-2026-10-07.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/level-37-image-credit-2026-10-07.json",
+      "originalSha256": "0918cde717f7a9c0bbf3bd9d316442b7e8a9448f85e181b2e29a4a757d3a2da3",
+      "publicSha256": "0918cde717f7a9c0bbf3bd9d316442b7e8a9448f85e181b2e29a4a757d3a2da3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/level-37-route-media-observations-2026-10-07.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/level-37-route-media-observations-2026-10-07.json",
+      "originalSha256": "e52ce3b6aa1f6d600cf0ad774f6c81815f7e288f20b3e4677452f1d8aaf9a33b",
+      "publicSha256": "aca360ba8ee6f85fdd56b02f8e49b0001052149bed79dd9c3d3a8c6f3e1d4632",
+      "pathSanitized": true,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/primary-source-product-live-2026-10-14T01-46-44-437Z/validation.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/primary-source-product-live-2026-10-14T01-46-44-437Z/validation.json",
+      "originalSha256": "2bec934c7a4e560ace9c4bc1601cc391e563548142efe1caa5ee2adbfe30a0a0",
+      "publicSha256": "2bec934c7a4e560ace9c4bc1601cc391e563548142efe1caa5ee2adbfe30a0a0",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04-c49-optional-calls.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04-c49-optional-calls.json",
+      "originalSha256": "ebff01bfd1485764208fb263b27dfd0a03fc5abc74715d7afc2530adb1a27bd9",
+      "publicSha256": "ebff01bfd1485764208fb263b27dfd0a03fc5abc74715d7afc2530adb1a27bd9",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T00-39-51-601Z-level-c-49.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T00-39-51-601Z-level-c-49.json",
+      "originalSha256": "ef73885e17e5f10eaebe320d7d942db1a6090ac06fb2cf3369777b76998c4c8c",
+      "publicSha256": "ef73885e17e5f10eaebe320d7d942db1a6090ac06fb2cf3369777b76998c4c8c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T00-40-17-205Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T00-40-17-205Z-level-c-1712.json",
+      "originalSha256": "d147f2545261c8b3eed908e566158897202be39b10e19fb35a1aac2b0307bffb",
+      "publicSha256": "d147f2545261c8b3eed908e566158897202be39b10e19fb35a1aac2b0307bffb",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T00-44-03-060Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T00-44-03-060Z-level-c-1712.json",
+      "originalSha256": "bdb5ea1b8a5f4c054d2acc3bc1b7880d12624b05fecfdf53108b19261d21959d",
+      "publicSha256": "bdb5ea1b8a5f4c054d2acc3bc1b7880d12624b05fecfdf53108b19261d21959d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T00-44-12-611Z-level-c-49.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T00-44-12-611Z-level-c-49.json",
+      "originalSha256": "34b080281a740781c3e7cb74bfd58fa18879528eea755db6255b77b88c36c896",
+      "publicSha256": "34b080281a740781c3e7cb74bfd58fa18879528eea755db6255b77b88c36c896",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T00-50-46-498Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T00-50-46-498Z-level-c-1712.json",
+      "originalSha256": "e617a88b1334e16385272d2def3f1a1e94b138cefe377fcc3acae2bd3f80c4a1",
+      "publicSha256": "e617a88b1334e16385272d2def3f1a1e94b138cefe377fcc3acae2bd3f80c4a1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-04-00-440Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-04-00-440Z-level-c-1712.json",
+      "originalSha256": "f98581d6c5c1755528c71662747a6b905056ca62704ad16088cfb67571743bde",
+      "publicSha256": "f98581d6c5c1755528c71662747a6b905056ca62704ad16088cfb67571743bde",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-08-06-552Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-08-06-552Z-level-c-1712.json",
+      "originalSha256": "b1c5b2e782a4bf6f3812dc3ec3a884a7f52d2c43c43d0aee4181c05a548762c1",
+      "publicSha256": "b1c5b2e782a4bf6f3812dc3ec3a884a7f52d2c43c43d0aee4181c05a548762c1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-14-01-526Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-14-01-526Z-level-c-1712.json",
+      "originalSha256": "1bb566a74630a175d31cdd8ae98894f3901dd6211a21fc0f84927f8851b08c76",
+      "publicSha256": "1bb566a74630a175d31cdd8ae98894f3901dd6211a21fc0f84927f8851b08c76",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-25-39-209Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-25-39-209Z-level-c-1712.json",
+      "originalSha256": "ce66e1dacda437a5aa6a94e3565bd4d8b7f9bea546e4548f28c8e7bcb2e0018d",
+      "publicSha256": "ce66e1dacda437a5aa6a94e3565bd4d8b7f9bea546e4548f28c8e7bcb2e0018d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-32-55-819Z-level-c-49.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-32-55-819Z-level-c-49.json",
+      "originalSha256": "552af4cf6a930eeffe29f3c02ef778631eada16be2f4b7f061b00b3b997346de",
+      "publicSha256": "552af4cf6a930eeffe29f3c02ef778631eada16be2f4b7f061b00b3b997346de",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-37-26-839Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-37-26-839Z-level-c-1712.json",
+      "originalSha256": "4b91a6425ff64bcb7287fedcac408f91ec624f6e1ff2ddaab9f0c4551c59e239",
+      "publicSha256": "4b91a6425ff64bcb7287fedcac408f91ec624f6e1ff2ddaab9f0c4551c59e239",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-44-03-896Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-44-03-896Z-level-c-1712.json",
+      "originalSha256": "6982c55f861a33fae385c7a74efce11ee12de302adeb6fb7a63706f30775145e",
+      "publicSha256": "6982c55f861a33fae385c7a74efce11ee12de302adeb6fb7a63706f30775145e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-52-42-362Z-level-c-1712.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-52-42-362Z-level-c-1712.json",
+      "originalSha256": "b81b9c7e6deaac7f04cb6d56c8a173c5ed9c845580b72f6503daa5d23d2d92b2",
+      "publicSha256": "b81b9c7e6deaac7f04cb6d56c8a173c5ed9c845580b72f6503daa5d23d2d92b2",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/2026-10-04T01-56-06-605Z-level-c-49.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/2026-10-04T01-56-06-605Z-level-c-49.json",
+      "originalSha256": "7f0bc6263b50f01219d9eb35580fd3825bc15f7cd5c75f2d2f074cadbe082d2f",
+      "publicSha256": "7f0bc6263b50f01219d9eb35580fd3825bc15f7cd5c75f2d2f074cadbe082d2f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/source-intro-audit.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/source-intro-audit.json",
+      "originalSha256": "d7cdee733f30dce81972b43e4b98d61ef9dca8c0350ae2d27333bfaecd0c2184",
+      "publicSha256": "d7cdee733f30dce81972b43e4b98d61ef9dca8c0350ae2d27333bfaecd0c2184",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/restart-intro/source-intro-ui.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/restart-intro/source-intro-ui.json",
+      "originalSha256": "39a024cba170d007550ed30caa8920c5993d84c59ce378c97165d32d9f10c377",
+      "publicSha256": "39a024cba170d007550ed30caa8920c5993d84c59ce378c97165d32d9f10c377",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-credit-originals-20261016/result.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-credit-originals-20261016/result.json",
+      "originalSha256": "626ade0784353804144e365e0aa00e3fc15037515c7283c36668eaf7d9b9d57d",
+      "publicSha256": "626ade0784353804144e365e0aa00e3fc15037515c7283c36668eaf7d9b9d57d",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-image-shortlist-offline-20261016.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-image-shortlist-offline-20261016.json",
+      "originalSha256": "1bd944ac34ccbb845e3cdc00bb2fb78c361c87be68b4f0e34b584fcedf237456",
+      "publicSha256": "1bd944ac34ccbb845e3cdc00bb2fb78c361c87be68b4f0e34b584fcedf237456",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-knowledge-regressions-20261013.log",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-knowledge-regressions-20261013.log",
+      "originalSha256": "a8aba2ac6fd74d90a6a01fda931ef5e0473d6ecee6b286f71ac4b683a90c2e54",
+      "publicSha256": "a8aba2ac6fd74d90a6a01fda931ef5e0473d6ecee6b286f71ac4b683a90c2e54",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-materials-200-2026-10-08-final.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-materials-200-2026-10-08-final.json",
+      "originalSha256": "5ba786fea34b0ed909353d625bc46bde412cb5a3dc126539b4b37e414eebacff",
+      "publicSha256": "5ba786fea34b0ed909353d625bc46bde412cb5a3dc126539b4b37e414eebacff",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-media-20-2026-10-07.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-media-20-2026-10-07.json",
+      "originalSha256": "5d2a1820c59f6c98ca9c22244252d77d65db9e0306931d04821a346733781614",
+      "publicSha256": "5d2a1820c59f6c98ca9c22244252d77d65db9e0306931d04821a346733781614",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/source-original-regressions-20261014.log",
+      "publicPath": "docs/evidence/artifacts/source-validation/source-original-regressions-20261014.log",
+      "originalSha256": "b24f6c15a24cf4fc9c29ddc6bfea06ba61faae749f0e57a58abeeb06587e2d33",
+      "publicSha256": "b24f6c15a24cf4fc9c29ddc6bfea06ba61faae749f0e57a58abeeb06587e2d33",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/stationary-source-handoff-20261123.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/stationary-source-handoff-20261123.json",
+      "originalSha256": "3c24c025607323120dc1b2d20279abf4ee150aabe88b7c527a1270941f0dfee3",
+      "publicSha256": "3c24c025607323120dc1b2d20279abf4ee150aabe88b7c527a1270941f0dfee3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/stationary-source-handoff-20261126-release.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/stationary-source-handoff-20261126-release.json",
+      "originalSha256": "3c24c025607323120dc1b2d20279abf4ee150aabe88b7c527a1270941f0dfee3",
+      "publicSha256": "3c24c025607323120dc1b2d20279abf4ee150aabe88b7c527a1270941f0dfee3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/turn-scope-200-2026-10-07.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/turn-scope-200-2026-10-07.json",
+      "originalSha256": "89960264f4a17e285d6f141d9d8989e77cb26a0538c89b84982a03d5d74bf91c",
+      "publicSha256": "89960264f4a17e285d6f141d9d8989e77cb26a0538c89b84982a03d5d74bf91c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/source-validation/turn-scope-200-2026-10-08-final.json",
+      "publicPath": "docs/evidence/artifacts/source-validation/turn-scope-200-2026-10-08-final.json",
+      "originalSha256": "f0f74c675d16057d0632dbc55b80f38a983c33be3e6eef64f808533d81060b9b",
+      "publicSha256": "f0f74c675d16057d0632dbc55b80f38a983c33be3e6eef64f808533d81060b9b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-11-26-038Z-level-c-1235.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-11-26-038Z-level-c-1235.json",
+      "originalSha256": "5db4abba40888e61780b88367cafb411aa51d65c285916dee07a34ddaab455fb",
+      "publicSha256": "5db4abba40888e61780b88367cafb411aa51d65c285916dee07a34ddaab455fb",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-11-57-796Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-11-57-796Z-level-37.json",
+      "originalSha256": "e0a0a8ae7fb40ad935541571727e43998ef522968f37c39544c0f819bb32ad3b",
+      "publicSha256": "e0a0a8ae7fb40ad935541571727e43998ef522968f37c39544c0f819bb32ad3b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-23-05-523Z-level-c-1235.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-23-05-523Z-level-c-1235.json",
+      "originalSha256": "858f95a1d1beb1a8ac56317b261aabce24fded11eccc49a8d27b06fac4eac6d3",
+      "publicSha256": "858f95a1d1beb1a8ac56317b261aabce24fded11eccc49a8d27b06fac4eac6d3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-23-16-718Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-23-16-718Z-level-37.json",
+      "originalSha256": "adb3a30496c54af4728902b7b407933d04591e2bc37c542f3459e35731ace948",
+      "publicSha256": "adb3a30496c54af4728902b7b407933d04591e2bc37c542f3459e35731ace948",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-23-29-960Z-level-189.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-23-29-960Z-level-189.json",
+      "originalSha256": "3065509de52bc3b897525a5c81a9eb69900e830dac39dfd2fbcef8f15982651e",
+      "publicSha256": "3065509de52bc3b897525a5c81a9eb69900e830dac39dfd2fbcef8f15982651e",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-09-15T01-28-04-179Z-level-189.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-09-15T01-28-04-179Z-level-189.json",
+      "originalSha256": "cc38ae41e355d3b37c10231cb27d988c6bff3b213669fe8cbb9466eb3249ed64",
+      "publicSha256": "cc38ae41e355d3b37c10231cb27d988c6bff3b213669fe8cbb9466eb3249ed64",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-02T13-59-26-557Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-02T13-59-26-557Z-level-37.json",
+      "originalSha256": "552f09ea625660437d618d458bddf60ecc6f4a5cd3ce64d1d4589239b64834cf",
+      "publicSha256": "552f09ea625660437d618d458bddf60ecc6f4a5cd3ce64d1d4589239b64834cf",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-02T14-05-48-948Z-level-37-capability-probe.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-02T14-05-48-948Z-level-37-capability-probe.json",
+      "originalSha256": "aaf9a57d0d7af8f2f0016417f38d1f0d7c06ffce5583cb781a3cf416e0ab9b95",
+      "publicSha256": "aaf9a57d0d7af8f2f0016417f38d1f0d7c06ffce5583cb781a3cf416e0ab9b95",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-02T14-14-43-169Z-level-189.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-02T14-14-43-169Z-level-189.json",
+      "originalSha256": "bf5c58740faeb89423859a614e5b94c3484bb0004d4da00b76aea760a67a4d27",
+      "publicSha256": "bf5c58740faeb89423859a614e5b94c3484bb0004d4da00b76aea760a67a4d27",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-02T14-21-06-268Z-level-37.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-02T14-21-06-268Z-level-37.json",
+      "originalSha256": "dffaf51c1c0d8eb6fcce8dbb3afdd4a9b96289396eeade33dc455daa17d30f4c",
+      "publicSha256": "dffaf51c1c0d8eb6fcce8dbb3afdd4a9b96289396eeade33dc455daa17d30f4c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-02T14-24-45-524Z-level-189.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-02T14-24-45-524Z-level-189.json",
+      "originalSha256": "9fec7206aa6bd341252dc970f05c9f85a74cc15110bca3ebb6ae213a59192d5f",
+      "publicSha256": "9fec7206aa6bd341252dc970f05c9f85a74cc15110bca3ebb6ae213a59192d5f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-10-04-c49-before-repair.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-10-04-c49-before-repair.json",
+      "originalSha256": "c7b8d6393f591bcb3dbf1abd3a6a3a92286aad8d72e0794fc66be8c28de07bd1",
+      "publicSha256": "c7b8d6393f591bcb3dbf1abd3a6a3a92286aad8d72e0794fc66be8c28de07bd1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-11-27T07-14-06-002Z-opening-restart-replay.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-11-27T07-14-06-002Z-opening-restart-replay.json",
+      "originalSha256": "4e9a6dcc431a2b2dce713aba3a1a337268fff389d65d500eb2b5f46cf21a31a4",
+      "publicSha256": "4e9a6dcc431a2b2dce713aba3a1a337268fff389d65d500eb2b5f46cf21a31a4",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-11-27T07-48-59-972Z-c1244-automatic-review.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-11-27T07-48-59-972Z-c1244-automatic-review.json",
+      "originalSha256": "e21d5d623372d0df3552072e87cb9928b2a3a113ffb95d644579ba2ffa20c1a6",
+      "publicSha256": "e21d5d623372d0df3552072e87cb9928b2a3a113ffb95d644579ba2ffa20c1a6",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-11-27T09-57-28-904Z-c1244-automatic-review.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-11-27T09-57-28-904Z-c1244-automatic-review.json",
+      "originalSha256": "901a06be3d98612011328951e6e57ea6104be45a414dd0a7ca37d4aa678e3539",
+      "publicSha256": "901a06be3d98612011328951e6e57ea6104be45a414dd0a7ca37d4aa678e3539",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/2026-11-29T13-10-42-150Z-c1244-automatic-review.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/2026-11-29T13-10-42-150Z-c1244-automatic-review.json",
+      "originalSha256": "6a8e7b2e28d8f0003b12c15ce958523920c293c541f5f03addf0a7c3f2c3fdef",
+      "publicSha256": "6a8e7b2e28d8f0003b12c15ce958523920c293c541f5f03addf0a7c3f2c3fdef",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/fresh-source-20261016/best-narrative.txt",
+      "publicPath": "docs/evidence/artifacts/text-validation/fresh-source-20261016/best-narrative.txt",
+      "originalSha256": "2a9bca8aac889b15a37beeb26a082b1f7926243b86193e24b6236ad5533be4d9",
+      "publicSha256": "2a9bca8aac889b15a37beeb26a082b1f7926243b86193e24b6236ad5533be4d9",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/fresh-source-20261016/final-grounding-regression.log",
+      "publicPath": "docs/evidence/artifacts/text-validation/fresh-source-20261016/final-grounding-regression.log",
+      "originalSha256": "cd3dd3966b9b3e2c34f7bbc2f439650f78490d92a30191851707e58d072fb115",
+      "publicSha256": "cd3dd3966b9b3e2c34f7bbc2f439650f78490d92a30191851707e58d072fb115",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/fresh-source-20261016/regression.log",
+      "publicPath": "docs/evidence/artifacts/text-validation/fresh-source-20261016/regression.log",
+      "originalSha256": "84c22f48bd9304a73d892d31080184b790fb6b4605e5cc202c3ac3bf3c1a6974",
+      "publicSha256": "84c22f48bd9304a73d892d31080184b790fb6b4605e5cc202c3ac3bf3c1a6974",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/fresh-source-20261016/result.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/fresh-source-20261016/result.json",
+      "originalSha256": "0f8ef416214c3e3810da910dba3d8a0ab9fca8435c9ef2644f7a4bf1c9ce4fe1",
+      "publicSha256": "0f8ef416214c3e3810da910dba3d8a0ab9fca8435c9ef2644f7a4bf1c9ce4fe1",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/fresh-source-20261016/source-regression.log",
+      "publicPath": "docs/evidence/artifacts/text-validation/fresh-source-20261016/source-regression.log",
+      "originalSha256": "abe531250d9ced49fed3a0a9641b1f04a60ab3441db4f1b650ec1f27add766d3",
+      "publicSha256": "abe531250d9ced49fed3a0a9641b1f04a60ab3441db4f1b650ec1f27add766d3",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/post-fix-v22-20261016/best-narrative.txt",
+      "publicPath": "docs/evidence/artifacts/text-validation/post-fix-v22-20261016/best-narrative.txt",
+      "originalSha256": "a73cdc08536004bf78761dac68c1e8742ef20fd3f9f04de8df3b70c63f93867b",
+      "publicSha256": "a73cdc08536004bf78761dac68c1e8742ef20fd3f9f04de8df3b70c63f93867b",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/post-fix-v22-20261016/counterexample-v1/manifest.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/post-fix-v22-20261016/counterexample-v1/manifest.json",
+      "originalSha256": "bdc4db7c51a692ac6398aed280a50e714a4f2d12502e837752781eae86628267",
+      "publicSha256": "bdc4db7c51a692ac6398aed280a50e714a4f2d12502e837752781eae86628267",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/post-fix-v22-20261016/result.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/post-fix-v22-20261016/result.json",
+      "originalSha256": "1be9f7441e46131b3760c4da8c652535ef317cfeb627ef48f933d23b8471ffab",
+      "publicSha256": "1be9f7441e46131b3760c4da8c652535ef317cfeb627ef48f933d23b8471ffab",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/post-fix-v22-20261016/surface-binding-final-compatibility-v20.log",
+      "publicPath": "docs/evidence/artifacts/text-validation/post-fix-v22-20261016/surface-binding-final-compatibility-v20.log",
+      "originalSha256": "435161cf49643ce682c1b305c96274701f92bf37dc025e885dfe05368e34b2fd",
+      "publicSha256": "435161cf49643ce682c1b305c96274701f92bf37dc025e885dfe05368e34b2fd",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/realtime-v23-20261016/counterexample-v1/manifest.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/realtime-v23-20261016/counterexample-v1/manifest.json",
+      "originalSha256": "a7b355b1b49286a7dd21d0ec730a4062f1ff90080ab0fbd1ca18bac327cd253c",
+      "publicSha256": "a7b355b1b49286a7dd21d0ec730a4062f1ff90080ab0fbd1ca18bac327cd253c",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/realtime-v23-20261016/result.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/realtime-v23-20261016/result.json",
+      "originalSha256": "180277e317a61cc277ccbd93bf766290106363ac4afb65cc5c81b0a25db49e18",
+      "publicSha256": "180277e317a61cc277ccbd93bf766290106363ac4afb65cc5c81b0a25db49e18",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-27T07-23-29-508Z-level-c-1244-e88f13df-4e92-4acb-957a-defaf302063b.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-27T07-23-29-508Z-level-c-1244-e88f13df-4e92-4acb-957a-defaf302063b.json",
+      "originalSha256": "48a71a9cc28b1ec8be300ae4b8cc32a688a165e488c01e0a83f20da57d20ed89",
+      "publicSha256": "48a71a9cc28b1ec8be300ae4b8cc32a688a165e488c01e0a83f20da57d20ed89",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-27T09-32-02-984Z-level-c-344-4e76d340-f5fa-4953-a2ef-5af6756e19c4.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-27T09-32-02-984Z-level-c-344-4e76d340-f5fa-4953-a2ef-5af6756e19c4.json",
+      "originalSha256": "a860864e3da0ab65945c5646af51a292b49d882e421cb5d699eabc64d3f71b58",
+      "publicSha256": "a860864e3da0ab65945c5646af51a292b49d882e421cb5d699eabc64d3f71b58",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-27T10-06-50-619Z-level-c-28-1-42f2f133-ed6b-452e-90de-cb1bf90dedc4.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-27T10-06-50-619Z-level-c-28-1-42f2f133-ed6b-452e-90de-cb1bf90dedc4.json",
+      "originalSha256": "f907979cd7ed0a49d008a368329596736a26fcda222063d095e89accc1c66489",
+      "publicSha256": "f907979cd7ed0a49d008a368329596736a26fcda222063d095e89accc1c66489",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-28T14-08-54-161Z-level-11-12df1b23-1354-41ae-a39b-636378614054.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-28T14-08-54-161Z-level-11-12df1b23-1354-41ae-a39b-636378614054.json",
+      "originalSha256": "7128dd22af7ea46b6cf35193263699e06578e348d06bd24f15a19332f28a26aa",
+      "publicSha256": "7128dd22af7ea46b6cf35193263699e06578e348d06bd24f15a19332f28a26aa",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-29T13-25-44-038Z-level-c-338-058e7620-73e8-436b-b0ef-c27d6f6f578b.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-29T13-25-44-038Z-level-c-338-058e7620-73e8-436b-b0ef-c27d6f6f578b.json",
+      "originalSha256": "673b5b0813988100933fb8a4a599ee3e385718bfc4eac7aa4b279b784f9aa95f",
+      "publicSha256": "673b5b0813988100933fb8a4a599ee3e385718bfc4eac7aa4b279b784f9aa95f",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-29T13-29-09-108Z-level-80-0abbe79d-1854-472e-a6d3-7de32a7ce751.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-29T13-29-09-108Z-level-80-0abbe79d-1854-472e-a6d3-7de32a7ce751.json",
+      "originalSha256": "a031e5fa690b9791394e593912a74953656d6c527023a6b0d4c14506d5d216d8",
+      "publicSha256": "a031e5fa690b9791394e593912a74953656d6c527023a6b0d4c14506d5d216d8",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-11-29T14-42-28-794Z-level-c-770-3d27eba4-43a2-4256-87a2-1753083010df.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-11-29T14-42-28-794Z-level-c-770-3d27eba4-43a2-4256-87a2-1753083010df.json",
+      "originalSha256": "7400ecb15c320bc8b5690ea1b82ac57c288449da9352d8f7c7b89d1d490b4f27",
+      "publicSha256": "7400ecb15c320bc8b5690ea1b82ac57c288449da9352d8f7c7b89d1d490b4f27",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/replay-2026-12-02T14-32-35-157Z-level-c-945-5c3387f8-ad57-4823-860c-1ea754dfd758.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/replay-2026-12-02T14-32-35-157Z-level-c-945-5c3387f8-ad57-4823-860c-1ea754dfd758.json",
+      "originalSha256": "457ae4d38c9069dee1ca69bc0f7fe88d3822d80a932b04863f7ed82f626ffced",
+      "publicSha256": "457ae4d38c9069dee1ca69bc0f7fe88d3822d80a932b04863f7ed82f626ffced",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    },
+    {
+      "sourcePath": "artifacts/text-validation/short-sentence-live-2026-10-13T20-43-25-703Z.json",
+      "publicPath": "docs/evidence/artifacts/text-validation/short-sentence-live-2026-10-13T20-43-25-703Z.json",
+      "originalSha256": "eff7ebdbc31b078fb0e01a83b85e668d414ed0cf4980510a845a1e68743f8bfe",
+      "publicSha256": "eff7ebdbc31b078fb0e01a83b85e668d414ed0cf4980510a845a1e68743f8bfe",
+      "pathSanitized": false,
+      "signedUrlSanitized": false,
+      "discoveryDepth": 0
+    }
+  ],
+  "directLinkOccurrences": 180,
+  "recursiveLinkOccurrences": 25,
+  "directFileCount": 171,
+  "recursiveFileCount": 25,
+  "recursiveReferences": [
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "slot-1-e1cd4d7a1bba.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-e1cd4d7a1bba.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "slot-1-a28d5b39ac29.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-1-a28d5b39ac29.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "slot-2-c7d33b1ab036.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-2-c7d33b1ab036.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "slot-3-821e9f74c4cd.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/slot-3-821e9f74c4cd.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "result.json",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/result.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "events.ndjson",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/events.ndjson",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/manual-review.md",
+      "link": "read-only-replay.json",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-repair-v2/read-only-replay.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "slot-1-e2504c1c9fcc.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-1-e2504c1c9fcc.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "slot-2-a13d27338d56.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-2-a13d27338d56.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "slot-3-821e9f74c4cd.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-821e9f74c4cd.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "slot-3-05ab2df2af4f.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-05ab2df2af4f.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "slot-3-5e0578ba6830.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/slot-3-5e0578ba6830.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/manual-review.md",
+      "link": "result.json",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261121-v1/result.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "slot-1-19f75f812d82.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-1-19f75f812d82.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "slot-3-821e9f74c4cd.jpeg",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/slot-3-821e9f74c4cd.jpeg",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "result.json",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/result.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "events.ndjson",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/events.ndjson",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "operation-ledger.json",
+      "sourcePath": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/operation-ledger.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/gameplay-validation/campaign-images-only-20261126-local-frame-v3/manual-review.md",
+      "link": "../../service-validation/campaign-pair-20261126-offline.json",
+      "sourcePath": "artifacts/service-validation/campaign-pair-20261126-offline.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "01-wide.png",
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/01-wide.png",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "02-tile-detail.png",
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/02-tile-detail.png",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "03-basin.png",
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/03-basin.png",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "manifest.json",
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/manifest.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "native-inspection-2026-11-27T06-39-34-490Z.json",
+      "sourcePath": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/native-inspection-2026-11-27T06-39-34-490Z.json",
+      "depth": 1,
+      "alreadyDirect": false
+    },
+    {
+      "from": "artifacts/local-scene-sample/2026-11-27T06-32-35-784Z/visual-review.md",
+      "link": "../../service-validation/ceramic-rim-20261127-source-and-pixels.json",
+      "sourcePath": "artifacts/service-validation/ceramic-rim-20261127-source-and-pixels.json",
+      "depth": 1,
+      "alreadyDirect": false
+    }
+  ]
+}

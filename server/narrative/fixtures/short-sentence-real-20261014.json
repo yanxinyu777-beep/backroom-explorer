@@ -1,0 +1,22 @@
+{
+  "version": "fixed-real-short-sentence-response-v1",
+  "sourceReport": "artifacts/text-validation/short-sentence-live-2026-10-13T20-43-25-703Z.json",
+  "sourceReportSha256": "eff7ebdbc31b078fb0e01a83b85e668d414ed0cf4980510a845a1e68743f8bfe",
+  "inputSha256": "384baaf601a0f6f7317c150c6ed5b2954da33a4f5d01d49a1a13e3393e9f26df",
+  "model": "4.0Ultra",
+  "budget": { "used": { "textCalls": 1, "textHttp": 1, "imageHttp": 0, "visionHttp": 0 } },
+  "response": {
+    "edits": [
+      {
+        "original": "原本盼望着能找到点充饥霪雨的希望彻底破灭了。",
+        "reason": "“充饥霪雨”搭配不当，“霪雨”指久雨，不能作充饥对象",
+        "replacement": "原本盼望着能找到点充饥物资的希望彻底破灭了。"
+      },
+      {
+        "original": "温和的白光从灯中发散，把房间每一个角落都充塞得满满当当，依托着源源不断的电力供应，让这里永远灿若白昼。",
+        "reason": "“发散”与“白光”搭配不当，“发散”多搭配抽象事物，灯光应“散发”",
+        "replacement": "温和的白光从灯中散发，把房间每一个角落都充塞得满满当当，依托着源源不断的电力供应，让这里永远灿若白昼。"
+      }
+    ]
+  }
+}

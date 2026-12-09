@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "level-c-1888",
+    "ordinal": 1,
+    "hold": "publisher-original-unavailable"
+  },
+  {
+    "slug": "level-c-1888",
+    "ordinal": 3,
+    "nativeId": "ebba34dd2cdf857b7e65e64205f5a734a61e77b9c2830e8e7139c237b5490dda",
+    "refId": "bbf25353a762fe3a29397379f2ac75c29aab88ec91c7a63debb9c535939603b6",
+    "publisher": {
+      "provider": "flickr",
+      "id": "6799326507",
+      "workPage": "https://www.flickr.com/photos/23165290@N00/6799326507",
+      "canonicalPage": "https://www.flickr.com/photos/timevanson/6799326507",
+      "title": "Section 16 and Confederate Monument - Arlington National Cemetery - 2011",
+      "creator": "Tim Evanson",
+      "license": "CC-BY-SA-2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "width": 1500,
+      "height": 1001,
+      "nativeLocatorDigest": "cef59ea61540d2b7f23c11e3f8517ebcc23484a269da03d1dc4788e69e2637c8",
+      "metadataDigest": "3a649e1719b2dc40e727827dd9ca3906310d1405bfd6f10cc34608a63fd61f0a",
+      "accountAlias": "timevanson"
+    },
+    "asset": {
+      "hash": "16dd60e79b1c01c1bb70598f797f1357715d2d8581a04f0501538c53c2b9e83d",
+      "bytes": 2528676,
+      "width": 1500,
+      "height": 1001,
+      "orientation": 1,
+      "sha1": "6a8e0b15d8ad3831b7658680c355ec219d684d3d",
+      "format": "jpeg"
+    },
+    "alternatives": [
+      {
+        "id": "6a3946d6844da3c50f8f859e793e721949161a2e32676c6c6ca4e8f370cc24ac",
+        "url": "https://brsandbox-pro.wdfiles.com/local--files/rukatyan/1888-4",
+        "caption": "将过去永葬于这些文字之中。",
+        "hash": "5e866d8269ea0c078a128651d310f7eec3d611e97cf5c17d015c784af061cd5a",
+        "correlation": 0.9965510371219535,
+        "weakestQuadrant": 0.9879911231682412,
+        "aspectDifference": 0.00024975024975026905,
+        "leftRightFlipped": false,
+        "fullFrameMatch": true
+      }
+    ],
+    "qualifiedForHumanCheck": true,
+    "approvedForDisplay": false
+  },
+  {
+    "slug": "level-414",
+    "ordinal": 2,
+    "nativeId": "3180557d9546fea27801201f27d752fbe4e3b80dd7b258b0197994cc15b60425",
+    "refId": "179407686c5e33b7e6f04a9ef61274ac128729c880d2d49c44025c0bb5716aec",
+    "publisher": {
+      "provider": "unsplash",
+      "id": "t6kr9bbHaVg",
+      "workPage": "https://unsplash.com/photos/t6kr9bbHaVg",
+      "canonicalPage": "https://unsplash.com/photos/pink-petaled-flowers-inside-building-t6kr9bbHaVg",
+      "title": "pink petaled flowers inside building",
+      "creator": "Florian GIORGIO",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "width": 2448,
+      "height": 3264,
+      "nativeLocatorDigest": "ef9ee16aa1c013ba2380c20cd21274cd2b9d07af0acbea3df9bfa82fc6af2bd6",
+      "metadataDigest": "ae45137fbc7e0d2427893015f9defaa0a123d1cc74e79ff54808cdc53bdbf638"
+    },
+    "asset": {
+      "hash": "bff8c8c84a210fb285b92b1c92edad6ead56d8c732824ad2fa55d1e3f2915cb0",
+      "bytes": 1958610,
+      "width": 2448,
+      "height": 3264,
+      "orientation": 1,
+      "sha1": "13a5ff1bc700dee15743d227bd4eac46a90a6410",
+      "format": "jpeg"
+    },
+    "alternatives": [
+      {
+        "id": "4e3a376aa357019b43dd682836dd05544362b121b6f5e93bf8e99d726683905e",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/NEWimg3",
+        "caption": "我们可以共存。",
+        "hash": "ea2b09396489b03a932e09a1eaad6ad1c3dd6638f806974d157a86dd988db46d",
+        "correlation": 0.32705398834843297,
+        "weakestQuadrant": -0.2035335749333295,
+        "aspectDifference": 0.42388182191218715,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      },
+      {
+        "id": "721daf498049ae737ec19d66a75e4f37d11d914ec692e4c0a548c90c497d7bae",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/lvlimg_4_s.jpg",
+        "caption": "生活如此惬意。",
+        "hash": "685ea8c6427806819a074d70b8fa833018c288ce36238bf28fe9e07671264a12",
+        "correlation": -0.13516817244924076,
+        "weakestQuadrant": -0.19769815824707254,
+        "aspectDifference": 0.5705434782608696,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      },
+      {
+        "id": "b7aa70bcf7df918643099b63638a71f509dd3de764997d1e8e69b8fb4213b889",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/NEWimg2",
+        "caption": "此乃自然鬼斧神工之景致。",
+        "hash": "ccfcfdde83a50532b66e7302c9b1ab579264131cb349ec9fca8843181c634bb7",
+        "correlation": -0.04890231492077568,
+        "weakestQuadrant": -0.35303548873501844,
+        "aspectDifference": 0.4375,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      }
+    ],
+    "qualifiedForHumanCheck": false,
+    "approvedForDisplay": false
+  },
+  {
+    "slug": "level-414",
+    "ordinal": 4,
+    "nativeId": "9c3c012bd6f12eda64e8c4f556c796b7413b7d6d0f337cd1c4a990b271caf4ad",
+    "refId": "0a08b90346934515ebe2691f030afe06d6ccd36e6b87094c27ac715cfad46ef5",
+    "publisher": {
+      "provider": "unsplash",
+      "id": "Q0IrpWQIMR4",
+      "workPage": "https://unsplash.com/photos/Q0IrpWQIMR4",
+      "canonicalPage": "https://unsplash.com/photos/brown-wooden-table-and-chairs-Q0IrpWQIMR4",
+      "title": "brown wooden table and chairs",
+      "creator": "Robin Wersich",
+      "license": "Unsplash License",
+      "licenseUrl": "https://unsplash.com/license",
+      "width": 3523,
+      "height": 2558,
+      "nativeLocatorDigest": "7275fa7db024170465e2eb4ba728bb31649617e3a5d7ed7f6244310eab8cb782",
+      "metadataDigest": "4db191c59d6a9ab64750951df5cf91a66689d2e5d81d5dcc44c99c44e2e8d25f"
+    },
+    "asset": {
+      "hash": "b78dbbc749c64ffc8afceb181bc72f14e5165d1395be1afc532670c1ea88c12a",
+      "bytes": 2214092,
+      "width": 3523,
+      "height": 2558,
+      "orientation": 1,
+      "sha1": "f6e7d172bdb4ad0fd09e27365136ab7bd5ca89d2",
+      "format": "jpeg"
+    },
+    "alternatives": [
+      {
+        "id": "4e3a376aa357019b43dd682836dd05544362b121b6f5e93bf8e99d726683905e",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/NEWimg3",
+        "caption": "我们可以共存。",
+        "hash": "ea2b09396489b03a932e09a1eaad6ad1c3dd6638f806974d157a86dd988db46d",
+        "correlation": 0.007598593693357439,
+        "weakestQuadrant": -0.35105145736058285,
+        "aspectDifference": 0.05794336273305434,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      },
+      {
+        "id": "721daf498049ae737ec19d66a75e4f37d11d914ec692e4c0a548c90c497d7bae",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/lvlimg_4_s.jpg",
+        "caption": "生活如此惬意。",
+        "hash": "685ea8c6427806819a074d70b8fa833018c288ce36238bf28fe9e07671264a12",
+        "correlation": 0.21120941135556281,
+        "weakestQuadrant": 0.08633725944149623,
+        "aspectDifference": 0.21137590508889414,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      },
+      {
+        "id": "b7aa70bcf7df918643099b63638a71f509dd3de764997d1e8e69b8fb4213b889",
+        "url": "https://backrooms-wiki.wdfiles.com/local--files/level-414/NEWimg2",
+        "caption": "此乃自然鬼斧神工之景致。",
+        "hash": "ccfcfdde83a50532b66e7302c9b1ab579264131cb349ec9fca8843181c634bb7",
+        "correlation": 0.07385665257650333,
+        "weakestQuadrant": -0.04238422184875677,
+        "aspectDifference": 0.0329358874120409,
+        "leftRightFlipped": false,
+        "fullFrameMatch": false
+      }
+    ],
+    "qualifiedForHumanCheck": false,
+    "approvedForDisplay": false
+  }
+]

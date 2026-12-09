@@ -1,0 +1,926 @@
+{
+  "version": "offline-room-photography-v2-source-family",
+  "createdAt": "2026-11-27T06:32:35.862Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "source": {
+    "key": "level-c-770",
+    "canon": "wikidot",
+    "sourceId": "wikidot-cn",
+    "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+    "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+    "entryIndices": [
+      9,
+      11
+    ],
+    "facts": [
+      "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+      "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+      "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+      "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+      "无论何时，瓷砖上都覆满一层稀薄的水雾",
+      "倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+    ],
+    "evidence": [
+      {
+        "feature": "room",
+        "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "bath",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "basin",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "white-tile",
+        "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "white-light",
+        "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "wash-supplies",
+        "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "closed-cupboard",
+        "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "evidence": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "role": "source-before-bathing-support",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 11,
+          "section": [
+            "描述："
+          ]
+        }
+      },
+      {
+        "feature": "permanent-tile-mist",
+        "text": "无论何时，瓷砖上都覆满一层稀薄的水雾",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-observation",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ],
+          "charStart": 74,
+          "charEnd": 92
+        }
+      },
+      {
+        "feature": "condensation-law",
+        "text": "倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+        "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "role": "source-conditional-law",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "entryIndex": 9,
+          "section": [
+            "描述："
+          ]
+        }
+      }
+    ],
+    "phase": "before-bathing"
+  },
+  "interpretation": {
+    "room": [
+      3.2,
+      2.7,
+      3.4375
+    ],
+    "disclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "fixtureGeometryVersion": "flat-supported-continuous-shoulder-small-bevel-v2",
+    "fixtureDisclosure": "盆口沿内外壳加入相连的圆润上沿。瓷器和所承托洗护瓶的毫米级制造造型属于取景美术，不是来源新增事实。",
+    "unsupportedExcluded": [
+      "windows",
+      "mirrors",
+      "shower",
+      "plants",
+      "people",
+      "decorations",
+      "printed-labels"
+    ],
+    "ceramicRimStudy": {
+      "version": "elliptic-rolled-ceramic-rim-study-v1",
+      "scope": "Independent manufacturing-detail study; closed shell geometry, not an additional source fact.",
+      "bowls": 2,
+      "liftedExistingMounts": 1
+    }
+  },
+  "worldHash": "9563be29a7d8e93c1bcae9ac79610ccb3f9ee5cfb40f2651b199e25a0a7a1b62",
+  "dimensions": [
+    1024,
+    1024
+  ],
+  "croppedFromAnotherImage": false,
+  "generatedModelRequests": 0,
+  "paidRequests": 0,
+  "externalRequests": 0,
+  "saveWrites": 0,
+  "objects": 100,
+  "sourceExcerpt": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+  "samplesPerPixel": 1024,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "camera": {
+        "id": "01-wide",
+        "label": "同场景全景",
+        "position": [
+          1.37,
+          1.88,
+          1.61
+        ],
+        "target": [
+          -0.08,
+          0.62,
+          -0.37
+        ],
+        "fov": 73
+      },
+      "worldHash": "9563be29a7d8e93c1bcae9ac79610ccb3f9ee5cfb40f2651b199e25a0a7a1b62",
+      "sha256": "d12b8147a474156478695526b620a9297410b2e3ce88910b7c5cb9702f330b38",
+      "bytes": 1252950,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.646133664478839,
+      "elapsedMs": 97373,
+      "timing": {
+        "version": "local-render-wall-phases-v1",
+        "scope": "camera:01-wide",
+        "elapsedMs": 97373.825,
+        "measuredPhaseMs": 97372.93780000003,
+        "unattributedMs": 0.8871999999682885,
+        "phases": {
+          "cameraSetup": {
+            "startedAfterMs": 0.06990000000223517,
+            "elapsedMs": 17.056000000000495,
+            "status": "complete"
+          },
+          "sampleLoop": {
+            "startedAfterMs": 17.20980000000054,
+            "elapsedMs": 19449.295299999998,
+            "status": "complete"
+          },
+          "present": {
+            "startedAfterMs": 19466.606000000003,
+            "elapsedMs": 126.79170000000158,
+            "status": "complete"
+          },
+          "completionWall": {
+            "startedAfterMs": 19593.478700000003,
+            "elapsedMs": 75063.7336,
+            "status": "complete"
+          },
+          "pngExport": {
+            "startedAfterMs": 94657.298,
+            "elapsedMs": 331.4606000000058,
+            "status": "complete"
+          },
+          "metadata": {
+            "startedAfterMs": 94988.82459999999,
+            "elapsedMs": 220.71110000000044,
+            "status": "complete"
+          },
+          "stats": {
+            "startedAfterMs": 95209.61929999999,
+            "elapsedMs": 1712.1721000000107,
+            "status": "complete"
+          },
+          "pngWrite": {
+            "startedAfterMs": 96921.84479999999,
+            "elapsedMs": 450.5722000000096,
+            "status": "complete"
+          },
+          "imageHash": {
+            "startedAfterMs": 97372.6419,
+            "elapsedMs": 1.1451999999990221,
+            "status": "complete"
+          }
+        }
+      },
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false,
+      "exactOriginalRetained": true,
+      "originManifestSha256": "54dda94e147c90d66f83e971acc7bd5cf742c715f969b2d39c8c5b4aac209d31"
+    },
+    {
+      "file": "02-tile-detail.png",
+      "camera": {
+        "id": "02-tile-detail",
+        "label": "同场景瓷砖凝露特写",
+        "position": [
+          -0.13,
+          1.12,
+          -0.91
+        ],
+        "target": [
+          0.02,
+          1.09,
+          -1.718
+        ],
+        "fov": 39
+      },
+      "worldHash": "9563be29a7d8e93c1bcae9ac79610ccb3f9ee5cfb40f2651b199e25a0a7a1b62",
+      "sha256": "415cbdc4ce0f92e7706b68d8e883ceb0c81c3b5eed988eb63b8209edb7270379",
+      "bytes": 973124,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 3.93488404796517,
+      "elapsedMs": 120739,
+      "timing": {
+        "version": "local-render-wall-phases-v1",
+        "scope": "camera:02-tile-detail",
+        "elapsedMs": 120738.98199999999,
+        "measuredPhaseMs": 120737.89020000001,
+        "unattributedMs": 1.0917999999801395,
+        "phases": {
+          "cameraSetup": {
+            "startedAfterMs": 0.1386000000002241,
+            "elapsedMs": 57.3109000000004,
+            "status": "complete"
+          },
+          "sampleLoop": {
+            "startedAfterMs": 57.50380000000041,
+            "elapsedMs": 9918.261799999998,
+            "status": "complete"
+          },
+          "present": {
+            "startedAfterMs": 9975.9536,
+            "elapsedMs": 28.902900000000955,
+            "status": "complete"
+          },
+          "completionWall": {
+            "startedAfterMs": 10004.961200000002,
+            "elapsedMs": 108541.077,
+            "status": "complete"
+          },
+          "pngExport": {
+            "startedAfterMs": 118546.1372,
+            "elapsedMs": 787.8304000000062,
+            "status": "complete"
+          },
+          "metadata": {
+            "startedAfterMs": 119334.01190000001,
+            "elapsedMs": 177.2904999999737,
+            "status": "complete"
+          },
+          "stats": {
+            "startedAfterMs": 119511.3848,
+            "elapsedMs": 1123.2135000000126,
+            "status": "complete"
+          },
+          "pngWrite": {
+            "startedAfterMs": 120634.6672,
+            "elapsedMs": 103.00200000000768,
+            "status": "complete"
+          },
+          "imageHash": {
+            "startedAfterMs": 120737.94930000001,
+            "elapsedMs": 1.0011999999987893,
+            "status": "complete"
+          }
+        }
+      },
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    },
+    {
+      "file": "03-basin.png",
+      "camera": {
+        "id": "03-basin",
+        "label": "同场景洗手台近景",
+        "position": [
+          0.94,
+          1.61,
+          0
+        ],
+        "target": [
+          0.73,
+          0.88,
+          -1.1
+        ],
+        "fov": 49
+      },
+      "worldHash": "9563be29a7d8e93c1bcae9ac79610ccb3f9ee5cfb40f2651b199e25a0a7a1b62",
+      "sha256": "b2e592c29a6680a855b4b76ac24d5ffc8448cde69bb8cc1c5c00d4e06ccc844d",
+      "bytes": 1227149,
+      "width": 1024,
+      "height": 1024,
+      "entropy": 5.812339665833861,
+      "elapsedMs": 121793,
+      "timing": {
+        "version": "local-render-wall-phases-v1",
+        "scope": "camera:03-basin",
+        "elapsedMs": 121792.35800000001,
+        "measuredPhaseMs": 121791.67559999999,
+        "unattributedMs": 0.6824000000196975,
+        "phases": {
+          "cameraSetup": {
+            "startedAfterMs": 0.03600000002188608,
+            "elapsedMs": 12.35309999997844,
+            "status": "complete"
+          },
+          "sampleLoop": {
+            "startedAfterMs": 12.40490000002319,
+            "elapsedMs": 49589.222099999984,
+            "status": "complete"
+          },
+          "present": {
+            "startedAfterMs": 49601.7212,
+            "elapsedMs": 32.89660000000731,
+            "status": "complete"
+          },
+          "completionWall": {
+            "startedAfterMs": 49634.8524,
+            "elapsedMs": 71201.38140000001,
+            "status": "complete"
+          },
+          "pngExport": {
+            "startedAfterMs": 120836.33000000002,
+            "elapsedMs": 300.34560000000056,
+            "status": "complete"
+          },
+          "metadata": {
+            "startedAfterMs": 121136.7266,
+            "elapsedMs": 2.9142000000283588,
+            "status": "complete"
+          },
+          "stats": {
+            "startedAfterMs": 121139.66640000002,
+            "elapsedMs": 492.73929999998654,
+            "status": "complete"
+          },
+          "pngWrite": {
+            "startedAfterMs": 121632.47040000002,
+            "elapsedMs": 156.78669999999693,
+            "status": "complete"
+          },
+          "imageHash": {
+            "startedAfterMs": 121789.28710000002,
+            "elapsedMs": 3.036599999992177,
+            "status": "complete"
+          }
+        }
+      },
+      "nativeCameraRender": true,
+      "independentlyQualityAccepted": false
+    }
+  ],
+  "errors": [
+    "Expected values to be strictly equal:\n\n3 !== 2\n"
+  ],
+  "blueprint": {
+    "version": "source-bound-room-blueprint-v3-split-phase-lineage",
+    "sourceProjectionVersion": "source-turn-v7-narrated-visit-boundaries",
+    "family": "white-ceramic-bathroom",
+    "phase": "before-bathing",
+    "source": {
+      "key": "level-c-770",
+      "canon": "wikidot",
+      "sourceId": "wikidot-cn",
+      "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+      "archiveHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+      "entryIndices": [
+        9,
+        11
+      ],
+      "facts": [
+        "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+        "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+        "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+        "无论何时，瓷砖上都覆满一层稀薄的水雾",
+        "倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+      ],
+      "evidence": [
+        {
+          "feature": "room",
+          "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "bath",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "basin",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "white-tile",
+          "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "white-light",
+          "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "wash-supplies",
+          "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "closed-cupboard",
+          "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+          "evidence": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+          "role": "source-before-bathing-support",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 11,
+            "section": [
+              "描述："
+            ]
+          }
+        },
+        {
+          "feature": "permanent-tile-mist",
+          "text": "无论何时，瓷砖上都覆满一层稀薄的水雾",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-observation",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ],
+            "charStart": 74,
+            "charEnd": 92
+          }
+        },
+        {
+          "feature": "condensation-law",
+          "text": "倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+          "evidence": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "role": "source-conditional-law",
+          "sourceRef": {
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "entryIndex": 9,
+            "section": [
+              "描述："
+            ]
+          }
+        }
+      ]
+    },
+    "scope": {
+      "version": 1,
+      "levelSlug": "level-c-770",
+      "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+      "archiveVersion": "lore-v3-complete-dom-archive",
+      "archiveHash": "873c2d688743a67cf5ed7a736c0a65321ead9182138a6bfa76b2157c146495bb",
+      "region": "",
+      "location": "房间",
+      "selectionReason": "session-choice",
+      "sourceRefs": [
+        {
+          "entryIndex": 9,
+          "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。"
+        }
+      ]
+    },
+    "sourceScopeHash": "d62f7b3aefcbbd8652b77e63ae0a6aca44dea31cd4a650d5d080bbaee1c53410",
+    "binding": {
+      "caption": "封闭卫生间里的白色瓷砖覆着凝露，白光照亮洗手台和空浴缸。洗护用品摆在器具边缘。",
+      "captionRole": "source-sample-caption",
+      "captionSHA256": "04e91958e8075aaf715f348cce6c65950e8b58dc17735ab5ca48def421bf08ba",
+      "approvedGameText": false,
+      "displayBody": false,
+      "productionEligible": false
+    },
+    "dimensions": {
+      "sourceArea": 11,
+      "role": "source-area-when-explicit-otherwise-art-layout"
+    },
+    "artDisclosure": "器具造型、摆放、具体尺寸、纸面图案和摄影是美术解释，不是新增文档事实。",
+    "artState": {
+      "condensation": "source-permitted-high-humidity-sample-not-player-state",
+      "cupboard": "closed",
+      "bathing": "not-started",
+      "grantsPlayerConditionActivation": false
+    },
+    "grantsImageApproval": false
+  },
+  "rimExperiment": {
+    "baselineWorldHash": "78c0ab18ca42ff152faa39ad459b3de7233db6d7aa9bd503839af4a183dd9973",
+    "mechanism": {
+      "version": "elliptic-rolled-ceramic-rim-study-v1",
+      "scope": "Independent manufacturing-detail study; closed shell geometry, not an additional source fact.",
+      "bowls": 2,
+      "liftedExistingMounts": 1
+    },
+    "grantsImageApproval": false,
+    "boundedMissingCameraPass": {
+      "manifestSha256": "54dda94e147c90d66f83e971acc7bd5cf742c715f969b2d39c8c5b4aac209d31",
+      "sourceArtifact": "2026-11-26T13-45-32-740Z",
+      "sourceDeadline": 1795701148172,
+      "originalCameraIds": [
+        "01-wide"
+      ],
+      "newCameraIds": [
+        "02-tile-detail",
+        "03-basin"
+      ],
+      "status": "captured-originals-only; new local experiment with separate deadline, no resubmission of a game turn"
+    }
+  },
+  "geometryHash": "f48b45ae01a94f1723ce7e48c67da1126e6d561dcbd049f90ff385f59757647b",
+  "renderCode": {
+    "render.html": "d16b6788e805dea706eaa2a6febea21755303ddfc4467ab1cb8c0fa7076262ad",
+    "scene.js": "09eda074d677eca0ae808848547dcca5279eb3bfd569ac972aa1bf1cfed43f2c",
+    "renderer.js": "ee452dc6f25204fb122ba216d1abff8dceaedeeb8ae55ff342ff9aab309da311",
+    "glaze-profile.js": "150b39b94e82df43c9cec8f8f378577230f79dab0515f43b7859ffa7a8cd217e",
+    "rounded-box.js": "6b225853ba5cb8d631ea2a286ad57bf151e60f5307a9b8572b8eb6d47ce5a98a",
+    "world.json": "9563be29a7d8e93c1bcae9ac79610ccb3f9ee5cfb40f2651b199e25a0a7a1b62",
+    "completion-observer.js": "1bb6203bc3f1e30be20e0776bce2a02d6e06ea73b59ed6ec38053f8dbdf893eb",
+    "ceramic-rim.js": "787173b8f3ed58aa83624134a22780828df3e3e5812ae27da32e18f0d2f7e822"
+  },
+  "runnerCode": {
+    "render-local-scene-sample.js": "4ff5bf29925042592291571d81d7184dd54ca5a062e940b40483ab039ae70536",
+    "local-render-wall-timing.js": "dced5e43c1ffef3f99ef0c04e5d7e6d482016098415c8c4b54039e2892d22204"
+  },
+  "completionObservation": {
+    "enabled": true,
+    "version": "webgl-completion-wall-v1",
+    "absoluteDeadlineEpochMs": 1795761568558,
+    "scope": "Optional completion wall observation only; original shader, finish, two-sample batches, seed, 1024-SPP and PNG path remain unchanged."
+  },
+  "streamInspection": {
+    "enabled": false,
+    "version": "frozen-original-ordered-native-stream-v1",
+    "absoluteDeadlineEpochMs": 1795761568558,
+    "productionIntegrated": false,
+    "limitation": "Render/native-check diagnostic only; excludes story generation and final external joint scene/fixture review."
+  },
+  "timing": {
+    "version": "local-render-wall-phases-v1",
+    "clock": "Node performance.now; host-side monotonic wall milliseconds, not GPU timestamps",
+    "phaseScope": "Each awaited operation includes IPC and any completion waits; sampleLoop includes progress logging.",
+    "legacyElapsedMsScope": "Date.now before camera setup through PNG write and image SHA; excludes manifest writes and cleanup.",
+    "process": {
+      "timeOrigin": "2026-11-27T06:32:30.212Z",
+      "moduleBodyAtProcessMs": 5374.8974,
+      "readyForFirstCameraAtProcessMs": 13277.5322,
+      "initializationFromModuleBodyMs": 7902.6348,
+      "observedThroughCleanupAtProcessMs": 261566.8429,
+      "cleanupMs": 5411.174999999988,
+      "observationBoundary": "After browser/server cleanup, before final manifest serialization/write, final logging, and natural process exit."
+    },
+    "initialization": {
+      "version": "local-render-wall-phases-v1",
+      "scope": "initialization",
+      "elapsedMs": 7902.3015,
+      "measuredPhaseMs": 7607.544300000001,
+      "unattributedMs": 294.7571999999982,
+      "phases": {
+        "browserLaunch": {
+          "startedAfterMs": 278.8140000000003,
+          "elapsedMs": 2952.2795000000006,
+          "status": "complete"
+        },
+        "browserPage": {
+          "startedAfterMs": 3231.3091999999997,
+          "elapsedMs": 3901.0287000000008,
+          "status": "complete"
+        },
+        "pageAndRendererReady": {
+          "startedAfterMs": 7138.5134,
+          "elapsedMs": 754.2361000000001,
+          "status": "complete"
+        }
+      }
+    },
+    "cameraAttempts": [
+      {
+        "cameraId": "02-tile-detail",
+        "status": "complete",
+        "timing": {
+          "version": "local-render-wall-phases-v1",
+          "scope": "camera:02-tile-detail",
+          "elapsedMs": 120738.98199999999,
+          "measuredPhaseMs": 120737.89020000001,
+          "unattributedMs": 1.0917999999801395,
+          "phases": {
+            "cameraSetup": {
+              "startedAfterMs": 0.1386000000002241,
+              "elapsedMs": 57.3109000000004,
+              "status": "complete"
+            },
+            "sampleLoop": {
+              "startedAfterMs": 57.50380000000041,
+              "elapsedMs": 9918.261799999998,
+              "status": "complete"
+            },
+            "present": {
+              "startedAfterMs": 9975.9536,
+              "elapsedMs": 28.902900000000955,
+              "status": "complete"
+            },
+            "completionWall": {
+              "startedAfterMs": 10004.961200000002,
+              "elapsedMs": 108541.077,
+              "status": "complete"
+            },
+            "pngExport": {
+              "startedAfterMs": 118546.1372,
+              "elapsedMs": 787.8304000000062,
+              "status": "complete"
+            },
+            "metadata": {
+              "startedAfterMs": 119334.01190000001,
+              "elapsedMs": 177.2904999999737,
+              "status": "complete"
+            },
+            "stats": {
+              "startedAfterMs": 119511.3848,
+              "elapsedMs": 1123.2135000000126,
+              "status": "complete"
+            },
+            "pngWrite": {
+              "startedAfterMs": 120634.6672,
+              "elapsedMs": 103.00200000000768,
+              "status": "complete"
+            },
+            "imageHash": {
+              "startedAfterMs": 120737.94930000001,
+              "elapsedMs": 1.0011999999987893,
+              "status": "complete"
+            }
+          }
+        },
+        "startedAfterModuleMs": 7902.8421,
+        "completionObservation": {
+          "version": "webgl-completion-wall-v1",
+          "status": "complete",
+          "polls": 2502,
+          "deadlineEpochMs": 1795761568558,
+          "preserveDrawingBuffer": true,
+          "pollIntervalMs": 16,
+          "scope": "Wall completion observation; not GPU time, a speedup, or image acceptance."
+        },
+        "completedAfterModuleMs": 128641.91290000001
+      },
+      {
+        "cameraId": "03-basin",
+        "status": "complete",
+        "timing": {
+          "version": "local-render-wall-phases-v1",
+          "scope": "camera:03-basin",
+          "elapsedMs": 121792.35800000001,
+          "measuredPhaseMs": 121791.67559999999,
+          "unattributedMs": 0.6824000000196975,
+          "phases": {
+            "cameraSetup": {
+              "startedAfterMs": 0.03600000002188608,
+              "elapsedMs": 12.35309999997844,
+              "status": "complete"
+            },
+            "sampleLoop": {
+              "startedAfterMs": 12.40490000002319,
+              "elapsedMs": 49589.222099999984,
+              "status": "complete"
+            },
+            "present": {
+              "startedAfterMs": 49601.7212,
+              "elapsedMs": 32.89660000000731,
+              "status": "complete"
+            },
+            "completionWall": {
+              "startedAfterMs": 49634.8524,
+              "elapsedMs": 71201.38140000001,
+              "status": "complete"
+            },
+            "pngExport": {
+              "startedAfterMs": 120836.33000000002,
+              "elapsedMs": 300.34560000000056,
+              "status": "complete"
+            },
+            "metadata": {
+              "startedAfterMs": 121136.7266,
+              "elapsedMs": 2.9142000000283588,
+              "status": "complete"
+            },
+            "stats": {
+              "startedAfterMs": 121139.66640000002,
+              "elapsedMs": 492.73929999998654,
+              "status": "complete"
+            },
+            "pngWrite": {
+              "startedAfterMs": 121632.47040000002,
+              "elapsedMs": 156.78669999999693,
+              "status": "complete"
+            },
+            "imageHash": {
+              "startedAfterMs": 121789.28710000002,
+              "elapsedMs": 3.036599999992177,
+              "status": "complete"
+            }
+          }
+        },
+        "startedAfterModuleMs": 128684.173,
+        "completionObservation": {
+          "version": "webgl-completion-wall-v1",
+          "status": "complete",
+          "polls": 3032,
+          "deadlineEpochMs": 1795761568558,
+          "preserveDrawingBuffer": true,
+          "pollIntervalMs": 16,
+          "scope": "Wall completion observation; not GPU time, a speedup, or image acceptance."
+        },
+        "completedAfterModuleMs": 250476.6282
+      }
+    ],
+    "manifestCheckpoints": [
+      {
+        "afterCameraId": "02-tile-detail",
+        "status": "complete",
+        "elapsedMs": 41.8636000000115,
+        "scope": "Manifest serialization/write after legacy camera elapsedMs boundary; included in process wall clock."
+      },
+      {
+        "afterCameraId": "03-basin",
+        "status": "complete",
+        "elapsedMs": 71.3401999999769,
+        "scope": "Manifest serialization/write after legacy camera elapsedMs boundary; included in process wall clock."
+      }
+    ]
+  },
+  "postprocessing": {
+    "nativeResolution": true,
+    "geometryGuidedRadianceDenoising": true,
+    "resize": false,
+    "generativeRepaint": false
+  },
+  "browserVersion": "149.0.7827.55",
+  "device": {
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) Graphics, OpenGL 4.5.0)",
+    "maxFragmentUniformVectors": 1024
+  },
+  "transport": {
+    "version": "matched-emitter-vndf-geometric-side-mis-v4",
+    "emitter": {
+      "object": "light-bezel",
+      "centre": [
+        0,
+        2.693,
+        -0.1
+      ],
+      "halfSize": [
+        0.54,
+        0.45
+      ],
+      "lowerFace": true
+    },
+    "normalSamplingVersion": "heitz-2018-visible-ggx-reflection-pdf-v1",
+    "normalSampling": "vndf",
+    "materialParameterVersion": "linear-chromium-f0-filtered-clean-glaze-v4",
+    "chromeF0": [
+      0.55,
+      0.556,
+      0.554
+    ],
+    "accelerator": "bvh",
+    "glazeProfileVersion": "continuous-world-gradient-clean-glaze-v2",
+    "glazeDetail": true,
+    "roundedBoxVersion": "analytic-closed-millimetre-bevel-v1",
+    "glazeProfileIsArtInterpretation": true,
+    "bvh": {
+      "objects": 100,
+      "nodes": 63,
+      "maxDepth": 5
+    },
+    "ceramicRimStudy": {
+      "version": "elliptic-rolled-ceramic-rim-study-v1",
+      "scope": "Independent manufacturing-detail study; closed shell geometry, not an additional source fact.",
+      "bowls": 2,
+      "liftedExistingMounts": 1
+    },
+    "cameraAndLightSettingsUnchanged": true,
+    "emissionAndNextEventSamplingShareSurface": true,
+    "geometryAndCamerasUnchanged": false,
+    "completeMixtureBRDFAndPDF": true,
+    "multipleImportanceSampling": true,
+    "radianceClipping": false
+  }
+}

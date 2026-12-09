@@ -1,0 +1,3775 @@
+{
+  "schemaVersion": "fresh-real-source-text-v1",
+  "scope": "isolated-source-grounded-first-observation",
+  "randomFirstLevelAcceptance": false,
+  "completeGameAcceptance": false,
+  "literaryAcceptance": false,
+  "soleProvider": "spark-ultra",
+  "soleModel": "4.0Ultra",
+  "operationId": "9acafe68-0ebf-4738-9a4c-e5291b78b7e9",
+  "levelSlug": "level-c-770",
+  "sourcePage": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+  "primarySourceHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+  "action": "观察刚刚切入后的周围环境",
+  "inputContext": {
+    "isContinuation": false,
+    "levelTurn": 0,
+    "inventory": [],
+    "player": {
+      "hp": 100,
+      "sanity": 100,
+      "energy": 80,
+      "hydration": 80
+    }
+  },
+  "events": [
+    {
+      "at": "2026-10-16T05:27:31.848Z",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "at": "2026-10-16T05:27:32.123Z",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "at": "2026-10-16T05:27:32.135Z",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在撰写完整初稿…"
+    },
+    {
+      "at": "2026-10-16T05:28:03.728Z",
+      "phase": "model_response",
+      "attempt": 1,
+      "finishReason": "unknown",
+      "promptTokens": 800,
+      "completionTokens": 697,
+      "returnedHan": 959,
+      "requestedMaxTokens": 4200,
+      "tokenLimitReached": false
+    },
+    {
+      "at": "2026-10-16T05:28:05.488Z",
+      "phase": "polishing",
+      "attempt": 2,
+      "message": "正在修订事实与段落组织；保留此前有效改进。",
+      "issues": [
+        "unsupported_scene_assertion",
+        "unsupported_direct_observation",
+        "restraint_report_loop",
+        "non_action_reassurance_loop",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "at": "2026-10-16T05:28:05.546Z",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用2/4次）…"
+    },
+    {
+      "at": "2026-10-16T05:28:08.684Z",
+      "phase": "model_response",
+      "attempt": 2,
+      "finishReason": "unknown",
+      "promptTokens": 719,
+      "completionTokens": 74,
+      "returnedHan": 71,
+      "requestedMaxTokens": 1800,
+      "tokenLimitReached": false
+    },
+    {
+      "at": "2026-10-16T05:28:11.753Z",
+      "phase": "revision_evaluated",
+      "attempt": 2,
+      "accepted": false,
+      "publicationReady": false,
+      "reason": "no_measured_improvement",
+      "improved": [],
+      "regressed": []
+    },
+    {
+      "at": "2026-10-16T05:28:11.766Z",
+      "phase": "polishing",
+      "attempt": 3,
+      "message": "正在定向修订表达；保留此前有效改进。",
+      "issues": [
+        "unsupported_scene_assertion",
+        "unsupported_direct_observation",
+        "restraint_report_loop",
+        "non_action_reassurance_loop",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "at": "2026-10-16T05:28:11.776Z",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用3/4次）…"
+    },
+    {
+      "at": "2026-10-16T05:28:18.392Z",
+      "phase": "model_response",
+      "attempt": 3,
+      "finishReason": "unknown",
+      "promptTokens": 741,
+      "completionTokens": 251,
+      "returnedHan": 212,
+      "requestedMaxTokens": 1800,
+      "tokenLimitReached": false
+    },
+    {
+      "at": "2026-10-16T05:28:31.591Z",
+      "phase": "revision_evaluated",
+      "attempt": 3,
+      "accepted": true,
+      "publicationReady": false,
+      "reason": "measured_improvement",
+      "improved": [
+        "unsupported_scene_assertion"
+      ],
+      "regressed": []
+    },
+    {
+      "at": "2026-10-16T05:28:31.592Z",
+      "phase": "polishing",
+      "attempt": 4,
+      "message": "正在完成最后的定向修订；保留此前有效改进。",
+      "issues": [
+        "unsupported_scene_assertion",
+        "unsupported_direct_observation",
+        "restraint_report_loop",
+        "non_action_reassurance_loop",
+        "unchosen_contact_action"
+      ]
+    },
+    {
+      "at": "2026-10-16T05:28:31.620Z",
+      "phase": "model_call",
+      "attempt": 4,
+      "creativeUsed": 3,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用4/4次）…"
+    },
+    {
+      "at": "2026-10-16T05:28:52.322Z",
+      "phase": "model_response",
+      "attempt": 4,
+      "finishReason": "unknown",
+      "promptTokens": 690,
+      "completionTokens": 169,
+      "returnedHan": 179,
+      "requestedMaxTokens": 1800,
+      "tokenLimitReached": false
+    },
+    {
+      "at": "2026-10-16T05:28:54.261Z",
+      "phase": "revision_evaluated",
+      "attempt": 4,
+      "accepted": false,
+      "publicationReady": false,
+      "reason": "no_measured_improvement",
+      "improved": [],
+      "regressed": []
+    }
+  ],
+  "diagnostics": [
+    {
+      "at": "2026-10-16T05:27:32.117Z",
+      "stage": "scene_card",
+      "sceneCard": {
+        "levelSlug": "level-c-770",
+        "levelFacts": {
+          "allowedFacts": [
+            "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+            "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+            "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满这里的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过这里的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+            "室内温度保持在令人凉爽的十七摄氏度。",
+            "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+            "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+            "在清洗中，轻柔且安宁的轻音乐将在这里四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现这里的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，这里便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+            "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+            "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+            "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+            "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+            "这个可爱的小家伙会陪你共度一段清凉的时光。"
+          ],
+          "validationFacts": [
+            "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+            "永远期待阁下的光临。",
+            "生存难度：",
+            "这里白雾缭绕。",
+            "我们在此恭候多时。",
+            "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+            "室内温度保持在令人凉爽的十七摄氏度。",
+            "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+            "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+            "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+            "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+            "清洁的好帮手。",
+            "和水接触的感觉真好，不是吗？",
+            "这个可爱的小家伙会陪你共度一段清凉的时光。",
+            "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+            "然后重新开始你的后室之旅吧！",
+            "流浪者。",
+            "——你的小黄鸭们",
+            "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+            "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+            "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满这里的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过这里的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+            "在清洗中，轻柔且安宁的轻音乐将在这里四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现这里的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，这里便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。"
+          ],
+          "validationSourceRecords": [
+            {
+              "section": [],
+              "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+              "entryIndex": 0,
+              "sourceRef": {
+                "entryIndex": 0,
+                "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [
+                {
+                  "unitId": "0:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 26
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [],
+              "text": "永远期待阁下的光临。",
+              "entryIndex": 1,
+              "sourceRef": {
+                "entryIndex": 1,
+                "text": "永远期待阁下的光临。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [
+                {
+                  "unitId": "1:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 10
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [],
+              "text": "生存难度：",
+              "entryIndex": 2,
+              "sourceRef": {
+                "entryIndex": 2,
+                "text": "生存难度：",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [
+                {
+                  "unitId": "2:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 5
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [],
+              "text": "等级 0",
+              "entryIndex": 3,
+              "sourceRef": {
+                "entryIndex": 3,
+                "text": "等级 0",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [],
+              "text": "安全",
+              "entryIndex": 4,
+              "sourceRef": {
+                "entryIndex": 4,
+                "text": "安全",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [],
+              "text": "稳定",
+              "entryIndex": 5,
+              "sourceRef": {
+                "entryIndex": 5,
+                "text": "稳定",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [],
+              "text": "友善实体",
+              "entryIndex": 6,
+              "sourceRef": {
+                "entryIndex": 6,
+                "text": "友善实体",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [],
+              "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+              "entryIndex": 7,
+              "sourceRef": {
+                "entryIndex": 7,
+                "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [
+                {
+                  "unitId": "7:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 24
+                },
+                {
+                  "unitId": "7:0:1",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 24,
+                  "charEnd": 31
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [],
+              "text": "我们在此恭候多时。",
+              "entryIndex": 8,
+              "sourceRef": {
+                "entryIndex": 8,
+                "text": "我们在此恭候多时。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": []
+              },
+              "applicability": [
+                {
+                  "unitId": "8:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 9
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+              "entryIndex": 9,
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "9:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 33
+                },
+                {
+                  "unitId": "9:0:1",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 33,
+                  "charEnd": 51
+                },
+                {
+                  "unitId": "9:0:2",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 51,
+                  "charEnd": 74
+                },
+                {
+                  "unitId": "9:0:4",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 116,
+                  "charEnd": 150
+                },
+                {
+                  "unitId": "9:0:5",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 150,
+                  "charEnd": 195
+                },
+                {
+                  "unitId": "9:0:6",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 195,
+                  "charEnd": 286
+                },
+                {
+                  "unitId": "9:0:3",
+                  "role": "conditional-knowledge",
+                  "disposition": "conditional-not-triggered",
+                  "charStart": 74,
+                  "charEnd": 116,
+                  "conditions": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "清洁的好帮手。",
+              "entryIndex": 10,
+              "sourceRef": {
+                "entryIndex": 10,
+                "text": "清洁的好帮手。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "10:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 7
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "entryIndex": 11,
+              "sourceRef": {
+                "entryIndex": 11,
+                "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "11:0:0",
+                  "role": "conditional-knowledge",
+                  "disposition": "conditional-not-triggered",
+                  "charStart": 0,
+                  "charEnd": 152,
+                  "conditions": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。"
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "和水接触的感觉真好，不是吗？",
+              "entryIndex": 12,
+              "sourceRef": {
+                "entryIndex": 12,
+                "text": "和水接触的感觉真好，不是吗？",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "12:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 14
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "entryIndex": 13,
+              "sourceRef": {
+                "entryIndex": 13,
+                "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "13:0:0",
+                  "role": "conditional-knowledge",
+                  "disposition": "conditional-not-triggered",
+                  "charStart": 0,
+                  "charEnd": 232,
+                  "conditions": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。"
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+              "entryIndex": 14,
+              "sourceRef": {
+                "entryIndex": 14,
+                "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "14:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 21
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "entryIndex": 15,
+              "sourceRef": {
+                "entryIndex": 15,
+                "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "15:0:0",
+                  "role": "conditional-knowledge",
+                  "disposition": "conditional-not-triggered",
+                  "charStart": 0,
+                  "charEnd": 578,
+                  "conditions": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。"
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "描述："
+              ],
+              "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+              "entryIndex": 16,
+              "sourceRef": {
+                "entryIndex": 16,
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ]
+              },
+              "applicability": [
+                {
+                  "unitId": "16:0:0",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 0,
+                  "charEnd": 27
+                },
+                {
+                  "unitId": "16:0:1",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 27,
+                  "charEnd": 41
+                },
+                {
+                  "unitId": "16:0:2",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 41,
+                  "charEnd": 45
+                },
+                {
+                  "unitId": "16:0:3",
+                  "role": "observation",
+                  "disposition": "current-observation",
+                  "charStart": 46,
+                  "charEnd": 54
+                }
+              ],
+              "archiveOnly": false
+            },
+            {
+              "section": [
+                "基地，前哨和社区"
+              ],
+              "text": "遗憾的是，该层级一次只能允许一名流浪者进入。在该层级已有一名人员情况下，其他人无法切入此层级。因而该层级不存在已知的基地、前哨和社区。",
+              "entryIndex": 17,
+              "sourceRef": {
+                "entryIndex": 17,
+                "text": "遗憾的是，该层级一次只能允许一名流浪者进入。在该层级已有一名人员情况下，其他人无法切入此层级。因而该层级不存在已知的基地、前哨和社区。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "基地，前哨和社区"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "入口"
+              ],
+              "text": "在Level C-44某个房间里找到一个正常的浴缸；躺下去入睡即可到达此层级。",
+              "entryIndex": 18,
+              "sourceRef": {
+                "entryIndex": 18,
+                "text": "在Level C-44某个房间里找到一个正常的浴缸；躺下去入睡即可到达此层级。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "入口"
+              ],
+              "text": "光着身子进入家中的无人使用的厕所会将你带到此层级。",
+              "entryIndex": 19,
+              "sourceRef": {
+                "entryIndex": 19,
+                "text": "光着身子进入家中的无人使用的厕所会将你带到此层级。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "入口"
+              ],
+              "text": "在Level C-207的游泳区里被邻里守望击杀时，你会在死亡前一秒切入此层级的浴缸里，同时，你身上的伤会全部愈合。",
+              "entryIndex": 20,
+              "sourceRef": {
+                "entryIndex": 20,
+                "text": "在Level C-207的游泳区里被邻里守望击杀时，你会在死亡前一秒切入此层级的浴缸里，同时，你身上的伤会全部愈合。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "洗净身体，当你神清气爽时可以通过厕门离开，那会将你带到Level 37的一块安全的平台。",
+              "entryIndex": 21,
+              "sourceRef": {
+                "entryIndex": 21,
+                "text": "洗净身体，当你神清气爽时可以通过厕门离开，那会将你带到Level 37的一块安全的平台。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "有时候你能在柜子里找到不同颜色的毛巾，其中使用蓝色毛巾擦干身体后会将你带到度假胜地，使用红色的毛巾则会将你带到温暖的家里。",
+              "entryIndex": 22,
+              "sourceRef": {
+                "entryIndex": 22,
+                "text": "有时候你能在柜子里找到不同颜色的毛巾，其中使用蓝色毛巾擦干身体后会将你带到度假胜地，使用红色的毛巾则会将你带到温暖的家里。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "当白雾定型后走进白雾，在前进的过程中你会感觉温度在不断降低，继续前进，直到冻死为止，你的尸体会在Level C-272中的水面出现。",
+              "entryIndex": 23,
+              "sourceRef": {
+                "entryIndex": 23,
+                "text": "当白雾定型后走进白雾，在前进的过程中你会感觉温度在不断降低，继续前进，直到冻死为止，你的尸体会在Level C-272中的水面出现。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "若进入该层级后超过24h不洗涤身体所携带的污垢，那会强制将你带到Level 130，且无法用任何方式重新进入此层级。",
+              "entryIndex": 24,
+              "sourceRef": {
+                "entryIndex": 24,
+                "text": "若进入该层级后超过24h不洗涤身体所携带的污垢，那会强制将你带到Level 130，且无法用任何方式重新进入此层级。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "和小黄鸭接触时回想起童年的滑梯，小黄鸭会慢慢膨胀成毛绒恐龙，随后流浪者会瞬间被水吞噬，并在level-18Level 18的滑梯上醒来。",
+              "entryIndex": 25,
+              "sourceRef": {
+                "entryIndex": 25,
+                "text": "和小黄鸭接触时回想起童年的滑梯，小黄鸭会慢慢膨胀成毛绒恐龙，随后流浪者会瞬间被水吞噬，并在level-18Level 18的滑梯上醒来。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "图像来源",
+              "entryIndex": 26,
+              "sourceRef": {
+                "entryIndex": 26,
+                "text": "图像来源",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "https://pixabay.com/zh/photos/bath-water-bath-foam-soap-bubbles-921924/",
+              "entryIndex": 27,
+              "sourceRef": {
+                "entryIndex": 27,
+                "text": "https://pixabay.com/zh/photos/bath-water-bath-foam-soap-bubbles-921924/",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "https://pixabay.com/zh/photos/to-bathe-duck-bath-accessories-2454609/",
+              "entryIndex": 28,
+              "sourceRef": {
+                "entryIndex": 28,
+                "text": "https://pixabay.com/zh/photos/to-bathe-duck-bath-accessories-2454609/",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "https://pixabay.com/zh/photos/soap-dispenser-soap-liquid-soap-2337697/",
+              "entryIndex": 29,
+              "sourceRef": {
+                "entryIndex": 29,
+                "text": "https://pixabay.com/zh/photos/soap-dispenser-soap-liquid-soap-2337697/",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "https://pixabay.com/zh/photos/bathroom-luxury-luxury-bathroom-1336164/",
+              "entryIndex": 30,
+              "sourceRef": {
+                "entryIndex": 30,
+                "text": "https://pixabay.com/zh/photos/bathroom-luxury-luxury-bathroom-1336164/",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "https://pixabay.com/zh/photos/bathroom-sign-vintage-bathroom-sign-7004367/",
+              "entryIndex": 31,
+              "sourceRef": {
+                "entryIndex": 31,
+                "text": "https://pixabay.com/zh/photos/bathroom-sign-vintage-bathroom-sign-7004367/",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "作者 RRick does not match any existing user name",
+              "entryIndex": 32,
+              "sourceRef": {
+                "entryIndex": 32,
+                "text": "作者 RRick does not match any existing user name",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            },
+            {
+              "section": [
+                "入口和出口",
+                "出口"
+              ],
+              "text": "« Level C-769 | Level C-770 | Level C-771 »",
+              "entryIndex": 33,
+              "sourceRef": {
+                "entryIndex": 33,
+                "text": "« Level C-769 | Level C-770 | Level C-771 »",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ]
+              },
+              "applicability": [],
+              "archiveOnly": true
+            }
+          ],
+          "validationSourceView": {
+            "version": "source-turn-v3-role-lineage-full-validation",
+            "sourceEntries": [
+              {
+                "section": [],
+                "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                "entryIndex": 0,
+                "sourceRef": {
+                  "entryIndex": 0,
+                  "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [
+                  {
+                    "unitId": "0:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 26
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [],
+                "text": "永远期待阁下的光临。",
+                "entryIndex": 1,
+                "sourceRef": {
+                  "entryIndex": 1,
+                  "text": "永远期待阁下的光临。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [
+                  {
+                    "unitId": "1:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 10
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [],
+                "text": "生存难度：",
+                "entryIndex": 2,
+                "sourceRef": {
+                  "entryIndex": 2,
+                  "text": "生存难度：",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [
+                  {
+                    "unitId": "2:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 5
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [],
+                "text": "等级 0",
+                "entryIndex": 3,
+                "sourceRef": {
+                  "entryIndex": 3,
+                  "text": "等级 0",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [],
+                "text": "安全",
+                "entryIndex": 4,
+                "sourceRef": {
+                  "entryIndex": 4,
+                  "text": "安全",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [],
+                "text": "稳定",
+                "entryIndex": 5,
+                "sourceRef": {
+                  "entryIndex": 5,
+                  "text": "稳定",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [],
+                "text": "友善实体",
+                "entryIndex": 6,
+                "sourceRef": {
+                  "entryIndex": 6,
+                  "text": "友善实体",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [],
+                "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                "entryIndex": 7,
+                "sourceRef": {
+                  "entryIndex": 7,
+                  "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [
+                  {
+                    "unitId": "7:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 24
+                  },
+                  {
+                    "unitId": "7:0:1",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 24,
+                    "charEnd": 31
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [],
+                "text": "我们在此恭候多时。",
+                "entryIndex": 8,
+                "sourceRef": {
+                  "entryIndex": 8,
+                  "text": "我们在此恭候多时。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": []
+                },
+                "applicability": [
+                  {
+                    "unitId": "8:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 9
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "entryIndex": 9,
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "9:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 33
+                  },
+                  {
+                    "unitId": "9:0:1",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 33,
+                    "charEnd": 51
+                  },
+                  {
+                    "unitId": "9:0:2",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 51,
+                    "charEnd": 74
+                  },
+                  {
+                    "unitId": "9:0:4",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 116,
+                    "charEnd": 150
+                  },
+                  {
+                    "unitId": "9:0:5",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 150,
+                    "charEnd": 195
+                  },
+                  {
+                    "unitId": "9:0:6",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 195,
+                    "charEnd": 286
+                  },
+                  {
+                    "unitId": "9:0:3",
+                    "role": "conditional-knowledge",
+                    "disposition": "conditional-not-triggered",
+                    "charStart": 74,
+                    "charEnd": 116,
+                    "conditions": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。"
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "清洁的好帮手。",
+                "entryIndex": 10,
+                "sourceRef": {
+                  "entryIndex": 10,
+                  "text": "清洁的好帮手。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "10:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 7
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "entryIndex": 11,
+                "sourceRef": {
+                  "entryIndex": 11,
+                  "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "11:0:0",
+                    "role": "conditional-knowledge",
+                    "disposition": "conditional-not-triggered",
+                    "charStart": 0,
+                    "charEnd": 152,
+                    "conditions": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。"
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "和水接触的感觉真好，不是吗？",
+                "entryIndex": 12,
+                "sourceRef": {
+                  "entryIndex": 12,
+                  "text": "和水接触的感觉真好，不是吗？",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "12:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 14
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "entryIndex": 13,
+                "sourceRef": {
+                  "entryIndex": 13,
+                  "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "13:0:0",
+                    "role": "conditional-knowledge",
+                    "disposition": "conditional-not-triggered",
+                    "charStart": 0,
+                    "charEnd": 232,
+                    "conditions": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。"
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                "entryIndex": 14,
+                "sourceRef": {
+                  "entryIndex": 14,
+                  "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "14:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 21
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "entryIndex": 15,
+                "sourceRef": {
+                  "entryIndex": 15,
+                  "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "15:0:0",
+                    "role": "conditional-knowledge",
+                    "disposition": "conditional-not-triggered",
+                    "charStart": 0,
+                    "charEnd": 578,
+                    "conditions": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。"
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "描述："
+                ],
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "entryIndex": 16,
+                "sourceRef": {
+                  "entryIndex": 16,
+                  "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ]
+                },
+                "applicability": [
+                  {
+                    "unitId": "16:0:0",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 0,
+                    "charEnd": 27
+                  },
+                  {
+                    "unitId": "16:0:1",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 27,
+                    "charEnd": 41
+                  },
+                  {
+                    "unitId": "16:0:2",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 41,
+                    "charEnd": 45
+                  },
+                  {
+                    "unitId": "16:0:3",
+                    "role": "observation",
+                    "disposition": "current-observation",
+                    "charStart": 46,
+                    "charEnd": 54
+                  }
+                ],
+                "archiveOnly": false
+              },
+              {
+                "section": [
+                  "基地，前哨和社区"
+                ],
+                "text": "遗憾的是，该层级一次只能允许一名流浪者进入。在该层级已有一名人员情况下，其他人无法切入此层级。因而该层级不存在已知的基地、前哨和社区。",
+                "entryIndex": 17,
+                "sourceRef": {
+                  "entryIndex": 17,
+                  "text": "遗憾的是，该层级一次只能允许一名流浪者进入。在该层级已有一名人员情况下，其他人无法切入此层级。因而该层级不存在已知的基地、前哨和社区。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "基地，前哨和社区"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ],
+                "text": "在Level C-44某个房间里找到一个正常的浴缸；躺下去入睡即可到达此层级。",
+                "entryIndex": 18,
+                "sourceRef": {
+                  "entryIndex": 18,
+                  "text": "在Level C-44某个房间里找到一个正常的浴缸；躺下去入睡即可到达此层级。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "入口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ],
+                "text": "光着身子进入家中的无人使用的厕所会将你带到此层级。",
+                "entryIndex": 19,
+                "sourceRef": {
+                  "entryIndex": 19,
+                  "text": "光着身子进入家中的无人使用的厕所会将你带到此层级。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "入口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "入口"
+                ],
+                "text": "在Level C-207的游泳区里被邻里守望击杀时，你会在死亡前一秒切入此层级的浴缸里，同时，你身上的伤会全部愈合。",
+                "entryIndex": 20,
+                "sourceRef": {
+                  "entryIndex": 20,
+                  "text": "在Level C-207的游泳区里被邻里守望击杀时，你会在死亡前一秒切入此层级的浴缸里，同时，你身上的伤会全部愈合。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "入口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "洗净身体，当你神清气爽时可以通过厕门离开，那会将你带到Level 37的一块安全的平台。",
+                "entryIndex": 21,
+                "sourceRef": {
+                  "entryIndex": 21,
+                  "text": "洗净身体，当你神清气爽时可以通过厕门离开，那会将你带到Level 37的一块安全的平台。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "有时候你能在柜子里找到不同颜色的毛巾，其中使用蓝色毛巾擦干身体后会将你带到度假胜地，使用红色的毛巾则会将你带到温暖的家里。",
+                "entryIndex": 22,
+                "sourceRef": {
+                  "entryIndex": 22,
+                  "text": "有时候你能在柜子里找到不同颜色的毛巾，其中使用蓝色毛巾擦干身体后会将你带到度假胜地，使用红色的毛巾则会将你带到温暖的家里。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "当白雾定型后走进白雾，在前进的过程中你会感觉温度在不断降低，继续前进，直到冻死为止，你的尸体会在Level C-272中的水面出现。",
+                "entryIndex": 23,
+                "sourceRef": {
+                  "entryIndex": 23,
+                  "text": "当白雾定型后走进白雾，在前进的过程中你会感觉温度在不断降低，继续前进，直到冻死为止，你的尸体会在Level C-272中的水面出现。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "若进入该层级后超过24h不洗涤身体所携带的污垢，那会强制将你带到Level 130，且无法用任何方式重新进入此层级。",
+                "entryIndex": 24,
+                "sourceRef": {
+                  "entryIndex": 24,
+                  "text": "若进入该层级后超过24h不洗涤身体所携带的污垢，那会强制将你带到Level 130，且无法用任何方式重新进入此层级。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "和小黄鸭接触时回想起童年的滑梯，小黄鸭会慢慢膨胀成毛绒恐龙，随后流浪者会瞬间被水吞噬，并在level-18Level 18的滑梯上醒来。",
+                "entryIndex": 25,
+                "sourceRef": {
+                  "entryIndex": 25,
+                  "text": "和小黄鸭接触时回想起童年的滑梯，小黄鸭会慢慢膨胀成毛绒恐龙，随后流浪者会瞬间被水吞噬，并在level-18Level 18的滑梯上醒来。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "图像来源",
+                "entryIndex": 26,
+                "sourceRef": {
+                  "entryIndex": 26,
+                  "text": "图像来源",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "https://pixabay.com/zh/photos/bath-water-bath-foam-soap-bubbles-921924/",
+                "entryIndex": 27,
+                "sourceRef": {
+                  "entryIndex": 27,
+                  "text": "https://pixabay.com/zh/photos/bath-water-bath-foam-soap-bubbles-921924/",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "https://pixabay.com/zh/photos/to-bathe-duck-bath-accessories-2454609/",
+                "entryIndex": 28,
+                "sourceRef": {
+                  "entryIndex": 28,
+                  "text": "https://pixabay.com/zh/photos/to-bathe-duck-bath-accessories-2454609/",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "https://pixabay.com/zh/photos/soap-dispenser-soap-liquid-soap-2337697/",
+                "entryIndex": 29,
+                "sourceRef": {
+                  "entryIndex": 29,
+                  "text": "https://pixabay.com/zh/photos/soap-dispenser-soap-liquid-soap-2337697/",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "https://pixabay.com/zh/photos/bathroom-luxury-luxury-bathroom-1336164/",
+                "entryIndex": 30,
+                "sourceRef": {
+                  "entryIndex": 30,
+                  "text": "https://pixabay.com/zh/photos/bathroom-luxury-luxury-bathroom-1336164/",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "https://pixabay.com/zh/photos/bathroom-sign-vintage-bathroom-sign-7004367/",
+                "entryIndex": 31,
+                "sourceRef": {
+                  "entryIndex": 31,
+                  "text": "https://pixabay.com/zh/photos/bathroom-sign-vintage-bathroom-sign-7004367/",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "作者 RRick does not match any existing user name",
+                "entryIndex": 32,
+                "sourceRef": {
+                  "entryIndex": 32,
+                  "text": "作者 RRick does not match any existing user name",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              },
+              {
+                "section": [
+                  "入口和出口",
+                  "出口"
+                ],
+                "text": "« Level C-769 | Level C-770 | Level C-771 »",
+                "entryIndex": 33,
+                "sourceRef": {
+                  "entryIndex": 33,
+                  "text": "« Level C-769 | Level C-770 | Level C-771 »",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "入口和出口",
+                    "出口"
+                  ]
+                },
+                "applicability": [],
+                "archiveOnly": true
+              }
+            ],
+            "currentObservations": [
+              {
+                "id": "0:0:0",
+                "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                "originalText": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                "sourceRef": {
+                  "entryIndex": 0,
+                  "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 0,
+                  "charEnd": 26
+                },
+                "entryIndex": 0,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "1:0:0",
+                "text": "永远期待阁下的光临。",
+                "originalText": "永远期待阁下的光临。",
+                "sourceRef": {
+                  "entryIndex": 1,
+                  "text": "永远期待阁下的光临。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 0,
+                  "charEnd": 10
+                },
+                "entryIndex": 1,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "2:0:0",
+                "text": "生存难度：",
+                "originalText": "生存难度：",
+                "sourceRef": {
+                  "entryIndex": 2,
+                  "text": "生存难度：",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 0,
+                  "charEnd": 5
+                },
+                "entryIndex": 2,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "7:0:0",
+                "text": "Level C-770是后室C层群的第770层。",
+                "originalText": "Level C-770是后室C层群的第770层。",
+                "sourceRef": {
+                  "entryIndex": 7,
+                  "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 0,
+                  "charEnd": 24
+                },
+                "entryIndex": 7,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "7:0:1",
+                "text": "这里白雾缭绕。",
+                "originalText": "这里白雾缭绕。",
+                "sourceRef": {
+                  "entryIndex": 7,
+                  "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 24,
+                  "charEnd": 31
+                },
+                "entryIndex": 7,
+                "unitIndex": 0,
+                "sentenceIndex": 1,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "8:0:0",
+                "text": "我们在此恭候多时。",
+                "originalText": "我们在此恭候多时。",
+                "sourceRef": {
+                  "entryIndex": 8,
+                  "text": "我们在此恭候多时。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [],
+                  "charStart": 0,
+                  "charEnd": 9
+                },
+                "entryIndex": 8,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:0",
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+                "originalText": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 33
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:1",
+                "text": "室内温度保持在令人凉爽的十七摄氏度。",
+                "originalText": "室内温度保持在令人凉爽的十七摄氏度。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 33,
+                  "charEnd": 51
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 1,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:2",
+                "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+                "originalText": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 51,
+                  "charEnd": 74
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 2,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:4",
+                "text": "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+                "originalText": "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 116,
+                  "charEnd": 150
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 4,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:5",
+                "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+                "originalText": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 150,
+                  "charEnd": 195
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 5,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "9:0:6",
+                "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "originalText": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 195,
+                  "charEnd": 286
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 6,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "10:0:0",
+                "text": "清洁的好帮手。",
+                "originalText": "清洁的好帮手。",
+                "sourceRef": {
+                  "entryIndex": 10,
+                  "text": "清洁的好帮手。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 7
+                },
+                "entryIndex": 10,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "12:0:0",
+                "text": "和水接触的感觉真好，不是吗？",
+                "originalText": "和水接触的感觉真好，不是吗？",
+                "sourceRef": {
+                  "entryIndex": 12,
+                  "text": "和水接触的感觉真好，不是吗？",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 14
+                },
+                "entryIndex": 12,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "14:0:0",
+                "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                "originalText": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                "sourceRef": {
+                  "entryIndex": 14,
+                  "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 21
+                },
+                "entryIndex": 14,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "16:0:0",
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+                "originalText": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+                "sourceRef": {
+                  "entryIndex": 16,
+                  "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 27
+                },
+                "entryIndex": 16,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "16:0:1",
+                "text": "然后重新开始你的后室之旅吧！",
+                "originalText": "然后重新开始你的后室之旅吧！",
+                "sourceRef": {
+                  "entryIndex": 16,
+                  "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 27,
+                  "charEnd": 41
+                },
+                "entryIndex": 16,
+                "unitIndex": 0,
+                "sentenceIndex": 1,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "16:0:2",
+                "text": "流浪者。",
+                "originalText": "流浪者。",
+                "sourceRef": {
+                  "entryIndex": 16,
+                  "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 41,
+                  "charEnd": 45
+                },
+                "entryIndex": 16,
+                "unitIndex": 0,
+                "sentenceIndex": 2,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              },
+              {
+                "id": "16:0:3",
+                "text": "——你的小黄鸭们",
+                "originalText": "——你的小黄鸭们",
+                "sourceRef": {
+                  "entryIndex": 16,
+                  "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 46,
+                  "charEnd": 54
+                },
+                "entryIndex": 16,
+                "unitIndex": 0,
+                "sentenceIndex": 3,
+                "region": "",
+                "location": "",
+                "conditions": "",
+                "distanceMeters": null,
+                "role": "observation",
+                "validationDisposition": "current-observation"
+              }
+            ],
+            "currentRules": [],
+            "conditionalRules": [
+              {
+                "id": "9:0:3",
+                "text": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+                "originalText": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+                "sourceRef": {
+                  "entryIndex": 9,
+                  "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 74,
+                  "charEnd": 116
+                },
+                "entryIndex": 9,
+                "unitIndex": 0,
+                "sentenceIndex": 3,
+                "region": "",
+                "location": "",
+                "conditions": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+                "distanceMeters": null,
+                "role": "conditional-knowledge",
+                "validationDisposition": "conditional-not-triggered"
+              },
+              {
+                "id": "11:0:0",
+                "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "originalText": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "sourceRef": {
+                  "entryIndex": 11,
+                  "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 152
+                },
+                "entryIndex": 11,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "distanceMeters": null,
+                "role": "conditional-knowledge",
+                "validationDisposition": "conditional-not-triggered"
+              },
+              {
+                "id": "13:0:0",
+                "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "originalText": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "sourceRef": {
+                  "entryIndex": 13,
+                  "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 232
+                },
+                "entryIndex": 13,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "distanceMeters": null,
+                "role": "conditional-knowledge",
+                "validationDisposition": "conditional-not-triggered"
+              },
+              {
+                "id": "15:0:0",
+                "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "originalText": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "sourceRef": {
+                  "entryIndex": 15,
+                  "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                  "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                  "section": [
+                    "描述："
+                  ],
+                  "charStart": 0,
+                  "charEnd": 578
+                },
+                "entryIndex": 15,
+                "unitIndex": 0,
+                "sentenceIndex": 0,
+                "region": "",
+                "location": "",
+                "conditions": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "distanceMeters": null,
+                "role": "conditional-knowledge",
+                "validationDisposition": "conditional-not-triggered"
+              }
+            ],
+            "phaseRules": [],
+            "otherPlace": [],
+            "epistemic": [],
+            "archiveOnly": [],
+            "unboundDescriptions": []
+          },
+          "writingUnits": [
+            {
+              "id": "0:0:0",
+              "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+              "originalText": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+              "sourceRef": {
+                "entryIndex": 0,
+                "text": "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [],
+                "charStart": 0,
+                "charEnd": 26
+              },
+              "entryIndex": 0,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "0:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "1:0:0",
+              "text": "永远期待阁下的光临。",
+              "originalText": "永远期待阁下的光临。",
+              "sourceRef": {
+                "entryIndex": 1,
+                "text": "永远期待阁下的光临。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [],
+                "charStart": 0,
+                "charEnd": 10
+              },
+              "entryIndex": 1,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "1:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "2:0:0",
+              "text": "生存难度：",
+              "originalText": "生存难度：",
+              "sourceRef": {
+                "entryIndex": 2,
+                "text": "生存难度：",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [],
+                "charStart": 0,
+                "charEnd": 5
+              },
+              "entryIndex": 2,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "2:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "7:0:1",
+              "text": "这里白雾缭绕。",
+              "originalText": "这里白雾缭绕。",
+              "sourceRef": {
+                "entryIndex": 7,
+                "text": "Level C-770是后室C层群的第770层。这里白雾缭绕。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [],
+                "charStart": 24,
+                "charEnd": 31
+              },
+              "entryIndex": 7,
+              "unitIndex": 0,
+              "sentenceIndex": 1,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "7:0:1",
+              "derivedIndex": 0
+            },
+            {
+              "id": "8:0:0",
+              "text": "我们在此恭候多时。",
+              "originalText": "我们在此恭候多时。",
+              "sourceRef": {
+                "entryIndex": 8,
+                "text": "我们在此恭候多时。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [],
+                "charStart": 0,
+                "charEnd": 9
+              },
+              "entryIndex": 8,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "8:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:0",
+              "text": "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+              "originalText": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 33
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:1",
+              "text": "室内温度保持在令人凉爽的十七摄氏度。",
+              "originalText": "室内温度保持在令人凉爽的十七摄氏度。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 33,
+                "charEnd": 51
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 1,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:1",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:2",
+              "text": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+              "originalText": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 51,
+                "charEnd": 74
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 2,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:2",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:4",
+              "text": "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+              "originalText": "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 116,
+                "charEnd": 150
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 4,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:4",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:5",
+              "text": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+              "originalText": "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 150,
+                "charEnd": 195
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 5,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:5",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:6",
+              "text": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+              "originalText": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 195,
+                "charEnd": 286
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 6,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "9:0:6",
+              "derivedIndex": 0
+            },
+            {
+              "id": "10:0:0",
+              "text": "清洁的好帮手。",
+              "originalText": "清洁的好帮手。",
+              "sourceRef": {
+                "entryIndex": 10,
+                "text": "清洁的好帮手。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 7
+              },
+              "entryIndex": 10,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "10:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "12:0:0",
+              "text": "和水接触的感觉真好，不是吗？",
+              "originalText": "和水接触的感觉真好，不是吗？",
+              "sourceRef": {
+                "entryIndex": 12,
+                "text": "和水接触的感觉真好，不是吗？",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 14
+              },
+              "entryIndex": 12,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "12:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "14:0:0",
+              "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+              "originalText": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+              "sourceRef": {
+                "entryIndex": 14,
+                "text": "这个可爱的小家伙会陪你共度一段清凉的时光。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 21
+              },
+              "entryIndex": 14,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "14:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "16:0:0",
+              "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+              "originalText": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+              "sourceRef": {
+                "entryIndex": 16,
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 27
+              },
+              "entryIndex": 16,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "16:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "16:0:1",
+              "text": "然后重新开始你的后室之旅吧！",
+              "originalText": "然后重新开始你的后室之旅吧！",
+              "sourceRef": {
+                "entryIndex": 16,
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 27,
+                "charEnd": 41
+              },
+              "entryIndex": 16,
+              "unitIndex": 0,
+              "sentenceIndex": 1,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "16:0:1",
+              "derivedIndex": 0
+            },
+            {
+              "id": "16:0:2",
+              "text": "流浪者。",
+              "originalText": "流浪者。",
+              "sourceRef": {
+                "entryIndex": 16,
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 41,
+                "charEnd": 45
+              },
+              "entryIndex": 16,
+              "unitIndex": 0,
+              "sentenceIndex": 2,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "16:0:2",
+              "derivedIndex": 0
+            },
+            {
+              "id": "16:0:3",
+              "text": "——你的小黄鸭们",
+              "originalText": "——你的小黄鸭们",
+              "sourceRef": {
+                "entryIndex": 16,
+                "text": "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！然后重新开始你的后室之旅吧！流浪者。 ——你的小黄鸭们",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 46,
+                "charEnd": 54
+              },
+              "entryIndex": 16,
+              "unitIndex": 0,
+              "sentenceIndex": 3,
+              "region": "",
+              "location": "",
+              "conditions": "",
+              "distanceMeters": null,
+              "role": "observation",
+              "parentUnitId": "16:0:3",
+              "derivedIndex": 0
+            },
+            {
+              "id": "9:0:3",
+              "text": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "originalText": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 74,
+                "charEnd": 116
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 3,
+              "region": "",
+              "location": "",
+              "conditions": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "9:0:3",
+              "derivedIndex": 0
+            },
+            {
+              "id": "11:0:0",
+              "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "originalText": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "sourceRef": {
+                "entryIndex": 11,
+                "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 152
+              },
+              "entryIndex": 11,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "11:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "13:0:0",
+              "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满这里的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过这里的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "originalText": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "sourceRef": {
+                "entryIndex": 13,
+                "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 232
+              },
+              "entryIndex": 13,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "13:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "15:0:0",
+              "text": "在清洗中，轻柔且安宁的轻音乐将在这里四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现这里的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，这里便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "originalText": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "sourceRef": {
+                "entryIndex": 15,
+                "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 578
+              },
+              "entryIndex": 15,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "15:0:0",
+              "derivedIndex": 0
+            }
+          ],
+          "writingSourceFacts": [
+            "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+            "永远期待阁下的光临。",
+            "生存难度：",
+            "这里白雾缭绕。",
+            "我们在此恭候多时。",
+            "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+            "室内温度保持在令人凉爽的十七摄氏度。",
+            "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+            "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+            "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+            "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+            "清洁的好帮手。",
+            "和水接触的感觉真好，不是吗？",
+            "这个可爱的小家伙会陪你共度一段清凉的时光。",
+            "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+            "然后重新开始你的后室之旅吧！",
+            "流浪者。",
+            "——你的小黄鸭们",
+            "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+            "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+            "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满这里的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过这里的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+            "在清洗中，轻柔且安宁的轻音乐将在这里四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现这里的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，这里便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。"
+          ],
+          "observationFacts": [
+            "受层级异常性质影响，本文档内容被无法擦除的水雾吸附。",
+            "永远期待阁下的光临。",
+            "生存难度：",
+            "这里白雾缭绕。",
+            "我们在此恭候多时。",
+            "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+            "室内温度保持在令人凉爽的十七摄氏度。",
+            "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。",
+            "光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。",
+            "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+            "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+            "清洁的好帮手。",
+            "和水接触的感觉真好，不是吗？",
+            "这个可爱的小家伙会陪你共度一段清凉的时光。",
+            "用毛巾好好擦干你的身子，还有，别忘记了柜子里的衣服哦！",
+            "然后重新开始你的后室之旅吧！",
+            "流浪者。",
+            "——你的小黄鸭们"
+          ],
+          "knowledgeFacts": [
+            {
+              "id": "9:0:3",
+              "text": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "originalText": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "sourceRef": {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 74,
+                "charEnd": 116
+              },
+              "entryIndex": 9,
+              "unitIndex": 0,
+              "sentenceIndex": 3,
+              "region": "",
+              "location": "",
+              "conditions": "无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "9:0:3",
+              "derivedIndex": 0
+            },
+            {
+              "id": "11:0:0",
+              "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "originalText": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "sourceRef": {
+                "entryIndex": 11,
+                "text": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 152
+              },
+              "entryIndex": 11,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "在沐浴前，流浪者可以打开洗手台下的柜子，里面会摆放毛巾，清洁球，牙刷和牙膏。除去其表面没有标签信息和异常亮眼的白色包装等特征，它们的成分均和前厅的产品别无二致，被证实没有任何的危害性，可以放心使用。衣物也需要清洗。流浪者可将衣物纳入柜中，它会很乐意将其洗涤干净，并将衣物以崭新出厂的形式重现在流浪者视野。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "11:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "13:0:0",
+              "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满这里的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过这里的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "originalText": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "sourceRef": {
+                "entryIndex": 13,
+                "text": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 232
+              },
+              "entryIndex": 13,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "万事俱备，洗浴开始。在浴缸注水期间，厕灯灯光会缓慢地从明亮的银白色过渡成温暖的橘黄色，期间，大量的白雾会从地板的缝隙滚滚涌出。以上现象均在浴缸的水面到达既定水位后停止。但白雾并不会消散，而是聚集成团，最终填满Level C-770的每一处空间。过浓的雾团将使流浪者的视距严重受限。不过，据多名进入过Level C-770的人员所言，这些白雾并非有害，相反，起到隔断作用的它们划分了浴缸与外界间的联系，这给予他们一种满足的舒适感和边界感。因此无需惊慌，清洁仍在继续。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "13:0:0",
+              "derivedIndex": 0
+            },
+            {
+              "id": "15:0:0",
+              "text": "在清洗中，轻柔且安宁的轻音乐将在这里四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现这里的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，这里便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "originalText": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "sourceRef": {
+                "entryIndex": 15,
+                "text": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+                "section": [
+                  "描述："
+                ],
+                "charStart": 0,
+                "charEnd": 578
+              },
+              "entryIndex": 15,
+              "unitIndex": 0,
+              "sentenceIndex": 0,
+              "region": "",
+              "location": "",
+              "conditions": "在清洗中，轻柔且安宁的轻音乐将在Level C-770四周的墙面回响，似乎在刻意安抚流浪者的情绪。有趣的是，此时雾团飘动的节奏会刻意迎合音乐的节拍，虽说它们从未被证实过有自主意识。此时，流浪者会在水面上发现该层级的唯一实体——小黄鸭。它们通常成群结队地浮现出浴缸的水面，并有意向流浪者靠拢，表现出想要与流浪者玩耍的意图。流浪者可以无视它们——当然，这样它们会失望而去，不再返回。小黄鸭的外观及其材质与橡皮鸭无异，依托惊人的韧性和化学稳定性，小黄鸭无法以任何手段摧毁和杀灭。当流浪者接触小黄鸭时，微弱但清晰的孩童嬉笑声将萦绕耳旁，经久不退。这通常会让流浪者陷入深深的柔情之中。倘若感性在流浪者的脑中占据主导地位，Level C-770便会引导流浪者的思绪跨越时间长廊，在酷烈的阳光中重返蝉鸣悠悠的盛夏。此刻，流浪者便以回忆的方式不断地构筑孩童视角中的夏天，并在构象中漫无目的地徘徊，在失真美好的追忆中寻找丢失的快乐和单纯。长久沉浸于此并非有害，当流浪者过分沉湎于过去以致忘却时间，小黄鸭会猛咬流浪者的手指，迎脑传入痛觉将迅速且有力地粉碎幻境世界，提醒流浪者的沐浴已经进入尾声。当察觉流浪者已经清醒后，小黄鸭便会隐入白雾直至完全消失。此刻，流浪者应当打开浴缸的排水阀排净浴缸的脏水。在排水时，白雾会随音乐的淡去而逐渐消散，灯光也会褪去颜色，直至一如往初的纯白。",
+              "distanceMeters": null,
+              "role": "conditional-knowledge",
+              "parentUnitId": "15:0:0",
+              "derivedIndex": 0
+            }
+          ],
+          "sourceScope": {
+            "version": 1,
+            "levelSlug": "level-c-770",
+            "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+            "archiveVersion": "lore-v3-complete-dom-archive",
+            "archiveHash": "873c2d688743a67cf5ed7a736c0a65321ead9182138a6bfa76b2157c146495bb",
+            "region": "",
+            "location": "房间",
+            "selectionReason": "session-choice",
+            "sourceRefs": [
+              {
+                "entryIndex": 9,
+                "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。"
+              }
+            ]
+          },
+          "sourceScopeAudit": {
+            "projectionVersion": "source-turn-v3-role-lineage-full-validation",
+            "observationCount": 19,
+            "knowledgeCount": 4,
+            "withheldCount": 0,
+            "scopeValid": true,
+            "scopeBound": true,
+            "selectionReason": "session-choice"
+          },
+          "selectionAudit": {
+            "candidates": 22,
+            "deduplicated": 22,
+            "selected": 12,
+            "chars": 1244,
+            "categories": [
+              "space",
+              "rule",
+              "light",
+              "temperature"
+            ],
+            "limit": {
+              "count": 12,
+              "chars": 4800
+            }
+          },
+          "spaceDescription": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+          "entityPolicy": "documented-only",
+          "documentedEntities": [
+            "小黄鸭"
+          ],
+          "documentedHazards": [],
+          "documentedObjects": [
+            "浴缸",
+            "柜子",
+            "洗手台",
+            "瓷砖",
+            "洗发水",
+            "墙面",
+            "房间",
+            "沐浴露"
+          ],
+          "documentedPaths": [
+            "房间"
+          ]
+        },
+        "action": "观察刚刚切入后的周围环境",
+        "result": "已看清刚刚切入后的周围环境当前显露的样貌",
+        "cost": "花费了这段时间；未确认新的伤势或身体不适",
+        "newPressure": "",
+        "previousContext": "切入刚刚结束",
+        "oldHook": "",
+        "resolvedHook": "本回合没有旧问题需要结算，不得伪造前情",
+        "newFact": "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+        "authorizedConsequence": "花费了这段时间；未确认新的伤势或身体不适",
+        "newQuestion": "",
+        "forbiddenTerms": [
+          "体力条",
+          "理智值",
+          "生命值",
+          "精神污染",
+          "当前场景",
+          "异常细节",
+          "探索方向",
+          "补充视角",
+          "求生刀",
+          "刀",
+          "打火机",
+          "手电筒",
+          "手电",
+          "荧光棒",
+          "杏仁水",
+          "瓶装水",
+          "矿泉水",
+          "凉白开",
+          "白开水",
+          "饮用水",
+          "水瓶",
+          "矿泉水瓶",
+          "塑料瓶",
+          "空瓶",
+          "饼干",
+          "绳索",
+          "地图",
+          "钥匙",
+          "门卡",
+          "电池",
+          "绷带",
+          "药品",
+          "防护服",
+          "面具"
+        ],
+        "authorizedEffects": {
+          "hp": 0,
+          "sanity": 0,
+          "energy": -1,
+          "hydration": 0
+        },
+        "choiceSeeds": [
+          {
+            "type": "verify",
+            "label": "搜查浴缸附近可利用的条件",
+            "benefit": "为“已看清刚刚切入后的周围环境当前显露的样貌”补充独立现场依据",
+            "cost": "时间流逝"
+          },
+          {
+            "type": "wait",
+            "label": "原地等待，留意浴缸是否变化",
+            "benefit": "确认浴缸在无人干预时是否改变",
+            "cost": "时间流逝"
+          },
+          {
+            "type": "exploit",
+            "label": "从原地查看柜子周围路线的延伸方向",
+            "benefit": "补充另一项现场物件的外观信息",
+            "cost": "时间流逝"
+          }
+        ],
+        "eventConstraint": "",
+        "physicalConstraints": [
+          "不得凭空增加玩家持有物、现场小道具或可以留下永久痕迹的材料",
+          "一个动作只结算一次；不得把拿取、接触、摩擦、磨损、换边、再操作拆成多段主线"
+        ],
+        "developmentFacts": [
+          "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，这里永远灿若白昼。",
+          "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+          "受这里异常性质影响，本文档内容被无法擦除的水雾吸附。",
+          "光洁如新是此这里的内核，任何形式的污秽在光滑的物品表面永无驻足之地。"
+        ],
+        "requiresMemoryContrast": false,
+        "motif": "刚刚切入后的周围环境给出的可验证反馈",
+        "visualBeats": [
+          {
+            "type": "space",
+            "shot": "wide",
+            "subject": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+            "purpose": "建立玩家所处位置",
+            "description": "当前已知空间的全景，不添加场景类型"
+          },
+          {
+            "type": "evidence",
+            "shot": "detail",
+            "subject": "已看清刚刚切入后的周围环境当前显露的样貌",
+            "purpose": "展示本回合发现",
+            "description": "只展示本轮已经出现的可见对象，不把观察写成异常变化"
+          },
+          {
+            "type": "pressure",
+            "shot": "pressure",
+            "subject": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。",
+            "purpose": "呈现当前状态",
+            "description": "同一地点的连续视角，未知悬念不当成可见实体"
+          }
+        ],
+        "narrativeBeats": [
+          {
+            "type": "action_result",
+            "description": "让本轮行动的已结算结果进入现场"
+          },
+          {
+            "type": "scene_detail",
+            "description": "不同现场细节先后改变人物判断"
+          },
+          {
+            "type": "personal_stakes",
+            "description": "具体所见牵动此刻的欲望或顾虑"
+          },
+          {
+            "type": "concrete_end",
+            "description": "停在具体画面，为玩家保留下一步"
+          }
+        ],
+        "sourceScope": {
+          "version": 1,
+          "levelSlug": "level-c-770",
+          "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "archiveVersion": "lore-v3-complete-dom-archive",
+          "archiveHash": "873c2d688743a67cf5ed7a736c0a65321ead9182138a6bfa76b2157c146495bb",
+          "region": "",
+          "location": "房间",
+          "selectionReason": "session-choice",
+          "sourceRefs": [
+            {
+              "entryIndex": 9,
+              "text": "Level C-770是一间封闭狭小的、占地面积为11m2卫生间。室内温度保持在令人凉爽的十七摄氏度。卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。无论何时，瓷砖上都覆满一层稀薄的水雾，倘若房间的湿度过大，雾汽则以小水珠的形式凝结。光洁如新是此层级的内核，任何形式的污秽在光滑的物品表面永无驻足之地。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。然而，因其食物资源的匮乏，我们建议切入Level C-770的流浪者应在沐浴后尽快离开，不要做长久的逗留。"
+            }
+          ]
+        },
+        "entryPosition": "房间",
+        "isFirstEntry": true,
+        "previousPosition": "",
+        "materialSourceIdentity": {
+          "levelSlug": "level-c-770",
+          "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-770",
+          "sourceVersion": "lore-v3-complete-dom-archive"
+        },
+        "sourceMaterialHistory": [],
+        "protagonist": {
+          "perspective": "第一人称“我”",
+          "background": [
+            "切入前过着普通的城市上班生活；这只是身世，不要每段都写公司、加班或职业梗",
+            "已经在后室中求生过一段时间，但只知道亲身经历或当前资料明确提供的层级事实",
+            "习惯用黑色幽默、偶尔的粗口和古老誓言式比喻维持清醒",
+            "真正怀念的是热饭、干衣服、正常灯光和不必提防的清水；不用网络热梗说话"
+          ],
+          "memoryCue": "记忆底稿：公司茶水间里，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽。红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位；只用这些细节成段",
+          "condition": "没有已确认的重伤；体力仍能支撑谨慎行动；暂时没有强烈口渴",
+          "continuity": "无",
+          "inventory": "无可用随身物品",
+          "voiceBeat": "可有一句很轻的自嘲，不要固定使用诸神、英雄、公司或KPI",
+          "embodiedAnchor": "无显著身体负担，不必描写身体；轻微数值消耗不等于疲劳或受伤"
+        },
+        "actionResolution": {
+          "authorized": true,
+          "capabilityIds": [],
+          "failedCapabilityIds": [],
+          "failureReason": "",
+          "coreVerb": "观察",
+          "actionKind": "observe",
+          "target": "刚刚切入后的周围环境",
+          "observationDimension": "",
+          "resolvedItems": {},
+          "inventoryChanges": []
+        },
+        "narrativeActionAuthority": {
+          "actionKind": "observe",
+          "canRelocate": false,
+          "capabilityIds": [],
+          "activeItems": [],
+          "inventoryItems": [],
+          "sceneObjects": [
+            "浴缸",
+            "柜子",
+            "洗手台",
+            "瓷砖",
+            "洗发水",
+            "墙面",
+            "房间",
+            "沐浴露"
+          ]
+        },
+        "writingFacts": [
+          "室内温度保持在令人凉爽的十七摄氏度。",
+          "除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。",
+          "然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。",
+          "温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应。",
+          "这里永远灿若白昼。",
+          "这里是一间封闭狭小的、占地面积为11m2卫生间。",
+          "和水接触的感觉真好，不是吗？",
+          "然后重新开始你的后室之旅吧！"
+        ]
+      },
+      "budget": {
+        "used": {
+          "textCalls": 0,
+          "textHttp": 0,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 274
+      }
+    },
+    {
+      "at": "2026-10-16T05:27:32.135Z",
+      "stage": "model_request",
+      "attempt": 1,
+      "task": {
+        "system": "写贴近普通人内心的第一人称中文冒险小说。具体、清楚，长短句自然相间。让眼前事物牵动一个人的需要和念头，允许朴素的抱怨、自嘲与迟疑；不替读者归纳道理，不把资料逐条播报。外部事实只来自给定材料；日常比较与人物想法不是新事件。只输出正文。",
+        "user": "写一篇完整的第一人称冒险小说正文，目标1000至1400汉字。长短自然分段，建议6至9段、段间空行；只输出正文，不写标题、提纲或摘要。\n已发生的行动：观察刚刚切入后的周围环境；结果：已看清刚刚切入后的周围环境当前显露的样貌。\n本轮始终在房间原位置观察，没有行走；所见随视线展开，不写“再往前”或沿途发现。\n仍成立的状态：无\n\n前情：切入刚刚结束\n本轮涉及物品：未取用随身物品。取用或消耗仅限已结算结果，其他物品不需盘点。\n人物立足点：想平安离开这里；具体顾虑只由当下所见引出。\n动作范围：开头让视线落到目标；人物身体与位置沿用前情，后文沿视线展开事实与人物理解。尝试也是动作，新操作留给玩家选择；人物可以想要、迟疑、比较，不把这些边界写成守规汇报。\n让行动结果带出一个小场面：不同的具体细节依次改变我的判断或愿望，人物的念头跟着所见生长，留一个当下还不能确认的具体问题。行动结果与每项发现只展开一次，后文不复述前面已经解释过的发现。用有作用的物质细节和自然心里话承载篇幅，不反复摆弄身体和物件，不逐条讲解资料；允许克制的自嘲，长短句相间。平静场面不强造危险。\n仅当眼前细节自然牵起时，才可短暂想起这件已知往事；也可以不写回忆：公司茶水间里，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽。红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位。不增加过去经历，不固定回忆位置。\n结尾停在眼前具体画面，不总结道理，不替玩家决定下一步。\n事实素材：\n1. [环境描述] 室内温度保持在令人凉爽的十七摄氏度。\n2. [层级知识，不是本轮正在发生；保留条件与距离] 除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。\n3. [层级知识，不是本轮正在发生；保留条件与距离] 然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。\n4. [层级知识，不是本轮正在发生；保留条件与距离] 温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应。\n5. [层级知识，不是本轮正在发生；保留条件与距离] 这里永远灿若白昼。\n6. [环境描述] 这里是一间封闭狭小的、占地面积为11m2卫生间。\n7. [环境描述] 和水接触的感觉真好，不是吗？\n8. [环境描述] 然后重新开始你的后室之旅吧！\n物理边界：永远期待阁下的光临。室内温度保持在令人凉爽的十七摄氏度。温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。\n物理事实只用材料；某物的材质不能挪给另一物。光线不等于灯具，设备规则不等于有设备，候选外观不拼合。规则与旧案例是知识，不是本轮发生的事件。术语改成自然语言。",
+        "outputMode": "prose",
+        "maxTokens": 4200,
+        "temperature": 0.5
+      },
+      "budget": {
+        "used": {
+          "textCalls": 0,
+          "textHttp": 0,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 292
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:03.729Z",
+      "stage": "model_response",
+      "attempt": 1,
+      "response": "切入刚刚结束，我站在原地，没急着迈脚。\n\n这里是一间封闭狭小的卫生间，面积不大，整体不过十几块地砖的宽度，四面墙干干净净，没有窗户，连换气的缝隙都看不见。室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，后颈的汗意慢慢退了下去，紧绷的肩头也跟着松了松。温和的白光从灯里散出来，没有一丝阴影，将房间每一个角落都填得满满当当，依托源源不断的电力供应，这间卫生间永远灿若白昼，连墙角的缝隙都亮得清清楚楚，看不出半点昏暗。\n\n我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，镜面平整，倒映着我略显发僵的脸，连眼底的疲惫都照得明明白白。镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。\n\n我盯着那几瓶洗护用品，心里先泛起一点迟疑。眼下空无一人，伸手就能拿到，可我暂时没有要使用的念头。比起洗漱，我更想赶紧理清眼下的处境，平安离开这里，胡乱耽搁，只会平添变数。\n\n视线扫过地面，地砖干净得过分，连一丝灰尘都没有，水渍也不见半分，脚踩在这样的地面上，总觉得有些不真实。我下意识动了动脚，依旧站在原地，没有挪动，只是看着脚下平整的地面，心底的不安一点点往上涌，又怕自己看漏了什么关键的地方，只能耐着性子，一点点打量四周。\n\n墙面是统一素净的冷调，摸上去估计是光滑的材质，头顶的灯光始终稳稳亮着，没有一丝闪烁，稳定的白光把每一处细节都照得清清楚楚，反倒让人少了几分底气。我忍不住在心里犯嘀咕，这般规整又空旷的屋子，看着安稳，却透着说不出的古怪，没人应答，也没有出路，只能自己一点点摸索。\n\n脑子里忽然闪过公司茶水间的片段，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽，红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位。眼下这间屋子同样安静得过分，却比茶水间更让人心慌，连一处可以停留的依靠都找不到。\n\n我收回思绪，目光落在洗手台旁的水龙头上，金属把手泛着冷亮的光泽，抬手就能触碰，冰凉的触感仿佛隔着距离都能预判到。能接触到干净的水，原本该是件舒心的事，可我却不敢贸然上前，只是站在原地看着，连抬手的动作都顿住了。我想顺利离开这里，可四周没有明显的出口，这一方小小的空间，就是眼下唯一的立足点，找不到离开的方向，心里的疑虑也越积越重。\n\n白光依旧均匀地铺满整间屋子，没有半点变化，十七摄氏度的凉意贴在皮肤上，安稳得有些失真，而我依旧站在原地，看着眼前的洗手台、浴缸，还有满屋亮得刺眼的白光，始终没找到能让我安心的答案。",
+      "budget": {
+        "used": {
+          "textCalls": 1,
+          "textHttp": 1,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 31886
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:05.547Z",
+      "stage": "model_request",
+      "attempt": 2,
+      "task": {
+        "system": "只修小说中给定的句子。外部事实仅用材料；不改其他句子，不汇报守规，不增加动作。不换词保留错误断言，也不把内容删成摘要。用第一人称人物的自然口吻保留本句正确内容。只回JSON：{\"replacements\":[{\"index\":0,\"text\":\"完整改正句子。\"}]}。",
+        "user": "行动：观察刚刚切入后的周围环境。已发生结果：已看清刚刚切入后的周围环境当前显露的样貌。\n事实：环境材料（只写当前区域可见部分）：\n- 室内温度保持在令人凉爽的十七摄氏度。\n- 除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。\n- 然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。\n- 温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应。\n- 这里永远灿若白昼。\n- 这里是一间封闭狭小的、占地面积为11m2卫生间。\n- 和水接触的感觉真好，不是吗？\n- 然后重新开始你的后室之旅吧！\n待修句子：[{\"index\":0,\"original\":\"我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，镜面平整，倒映着我略显发僵的脸，连眼底的疲惫都照得明明白白。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":1,\"original\":\"镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":2,\"original\":\"视线扫过地面，地砖干净得过分，连一丝灰尘都没有，水渍也不见半分，脚踩在这样的地面上，总觉得有些不真实。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":3,\"original\":\"脑子里忽然闪过公司茶水间的片段，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽，红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]}]\n每句保留正确的现场内容；只去掉错误部分，用现有事实或当下心情承接，不复述资料，不补写新事件。返回指定编号，不返回全文。",
+        "maxTokens": 1800,
+        "temperature": 0.25
+      },
+      "budget": {
+        "used": {
+          "textCalls": 1,
+          "textHttp": 1,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 33704
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:08.686Z",
+      "stage": "model_response",
+      "attempt": 2,
+      "response": {
+        "replacements": [
+          {
+            "index": 0,
+            "text": "我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。"
+          }
+        ]
+      },
+      "budget": {
+        "used": {
+          "textCalls": 2,
+          "textHttp": 2,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 36843
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:11.776Z",
+      "stage": "model_request",
+      "attempt": 3,
+      "task": {
+        "system": "只修小说中给定的句子。外部事实仅用材料；不改其他句子，不汇报守规，不增加动作。不换词保留错误断言，也不把内容删成摘要。用第一人称人物的自然口吻保留本句正确内容。只回JSON：{\"replacements\":[{\"index\":0,\"text\":\"完整改正句子。\"}]}。",
+        "user": "行动：观察刚刚切入后的周围环境。已发生结果：已看清刚刚切入后的周围环境当前显露的样貌。\n事实：环境材料（只写当前区域可见部分）：\n- 室内温度保持在令人凉爽的十七摄氏度。\n- 除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。\n- 然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。\n- 温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应。\n- 这里永远灿若白昼。\n- 这里是一间封闭狭小的、占地面积为11m2卫生间。\n- 和水接触的感觉真好，不是吗？\n- 然后重新开始你的后室之旅吧！\n待修句子：[{\"index\":0,\"original\":\"我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":1,\"original\":\"镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":2,\"original\":\"视线扫过地面，地砖干净得过分，连一丝灰尘都没有，水渍也不见半分，脚踩在这样的地面上，总觉得有些不真实。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":3,\"original\":\"脑子里忽然闪过公司茶水间的片段，饮水机迟钝地加热，玻璃杯壁慢慢凝起水汽，红灯迟迟不肯变绿，隔壁同事抱怨加班，我只盼接满水就回到工位。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、湿润或水迹、冷热气息、磨损或污痕、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]}]\n每句保留正确的现场内容；只去掉错误部分，用现有事实或当下心情承接，不复述资料，不补写新事件。返回指定编号，不返回全文。\n当前是尚未通过的候选：只修列出的缺陷，不撤销已完成的改进。",
+        "maxTokens": 1800,
+        "temperature": 0.25
+      },
+      "budget": {
+        "used": {
+          "textCalls": 2,
+          "textHttp": 2,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 39933
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:18.393Z",
+      "stage": "model_response",
+      "attempt": 3,
+      "response": {
+        "replacements": [
+          {
+            "index": 0,
+            "text": "我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，十七摄氏度的凉意贴着皮肤，我心里发凉。"
+          },
+          {
+            "index": 1,
+            "text": "镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，这些东西总能在这里找到，和别处没两样。"
+          },
+          {
+            "index": 2,
+            "text": "视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来，脚踩在这样的地面上，总觉得有些不真实。"
+          },
+          {
+            "index": 3,
+            "text": "脑子里忽然闪过公司茶水间的片段，只盼着能快些办完这里的事，早点回到工位。"
+          }
+        ]
+      },
+      "budget": {
+        "used": {
+          "textCalls": 3,
+          "textHttp": 3,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 46550
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:31.621Z",
+      "stage": "model_request",
+      "attempt": 4,
+      "task": {
+        "system": "只修小说中给定的句子。外部事实仅用材料；不改其他句子，不汇报守规，不增加动作。不换词保留错误断言，也不把内容删成摘要。用第一人称人物的自然口吻保留本句正确内容。只回JSON：{\"replacements\":[{\"index\":0,\"text\":\"完整改正句子。\"}]}。",
+        "user": "行动：观察刚刚切入后的周围环境。已发生结果：已看清刚刚切入后的周围环境当前显露的样貌。\n事实：环境材料（只写当前区域可见部分）：\n- 室内温度保持在令人凉爽的十七摄氏度。\n- 除了人类赖以生存的食物资源以外，你总能在洗手台和浴缸边缘找到沐浴露和洗发水。\n- 然而，因其食物资源的匮乏，我们建议切入这里的流浪者应在沐浴后尽快离开，不要做长久的逗留。\n- 温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应。\n- 这里永远灿若白昼。\n- 这里是一间封闭狭小的、占地面积为11m2卫生间。\n- 和水接触的感觉真好，不是吗？\n- 然后重新开始你的后室之旅吧！\n待修句子：[{\"index\":0,\"original\":\"我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、冷热气息、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":1,\"original\":\"镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、冷热气息、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":2,\"original\":\"室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，后颈的汗意慢慢退了下去，紧绷的肩头也跟着松了松。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、冷热气息、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]},{\"index\":3,\"original\":\"视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来，脚踩在这样的地面上，总觉得有些不真实。\",\"reasons\":[\"正文新增缺少场景依据的空间或材质：镜面结构、冷热气息、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论\"]}]\n每句保留正确的现场内容；只去掉错误部分，用现有事实或当下心情承接，不复述资料，不补写新事件。返回指定编号，不返回全文。\n当前是尚未通过的候选：只修列出的缺陷，不撤销已完成的改进。",
+        "maxTokens": 1800,
+        "temperature": 0.25
+      },
+      "budget": {
+        "used": {
+          "textCalls": 3,
+          "textHttp": 3,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 59778
+      }
+    },
+    {
+      "at": "2026-10-16T05:28:52.322Z",
+      "stage": "model_response",
+      "attempt": 4,
+      "response": {
+        "replacements": [
+          {
+            "index": 0,
+            "text": "我的目光先落在正对面的洗手台，台面是光滑的冷白色，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。"
+          },
+          {
+            "index": 1,
+            "text": "镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，这些东西总能在这里找到。"
+          },
+          {
+            "index": 2,
+            "text": "室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，紧绷的肩头也跟着松了松。"
+          },
+          {
+            "index": 3,
+            "text": "视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来。"
+          }
+        ]
+      },
+      "budget": {
+        "used": {
+          "textCalls": 4,
+          "textHttp": 4,
+          "imageHttp": 0,
+          "visionHttp": 0
+        },
+        "limits": {
+          "textCalls": 4,
+          "textHttp": 6,
+          "imageHttp": 0,
+          "visionHttp": 0,
+          "textMs": 270000,
+          "totalMs": 420000
+        },
+        "requests": [],
+        "elapsedMs": 80479
+      }
+    }
+  ],
+  "machinePassed": false,
+  "error": {
+    "code": "SCENE_TEXT_HARD_FAILURE",
+    "message": "文本在有限修订后仍未达到展示标准",
+    "modelCalls": 4,
+    "qualityResult": {
+      "valid": false,
+      "errors": [
+        {
+          "code": "unsupported_scene_assertion",
+          "severity": "high",
+          "message": "正文新增缺少场景依据的空间或材质：镜面结构、冷热气息、未验证的功能或安全结论、无依据的路线缺失结论、无依据的接缝缺失结论",
+          "details": [
+            "我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。",
+            "镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。",
+            "室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，后颈的汗意慢慢退了下去，紧绷的肩头也跟着松了松",
+            "视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来，脚踩在这样的地面上，总觉得有些不真实",
+            "白光依旧均匀地铺满整间屋子，没有半点变化，十七摄氏度的凉意贴在皮肤上，安稳得有些失真，而我依旧站在原地，看着眼前的洗手台、浴缸，还有满屋亮得刺眼的白光，始终没找到能让我安心的答案",
+            "眼下这间屋子同样安静得过分，却比茶水间更让人心慌，连一处可以停留的依靠都找不到",
+            "我想顺利离开这里，可四周没有明显的出口，这一方小小的空间，就是眼下唯一的立足点，找不到离开的方向，心里的疑虑也越积越重",
+            "这里是一间封闭狭小的卫生间，面积不大，整体不过十几块地砖的宽度，四面墙干干净净，没有窗户，连换气的缝隙都看不见"
+          ],
+          "unsupportedDetails": [
+            {
+              "identity": "镜面结构",
+              "evidence": "我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。",
+              "fragment": "镜子",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "镜面结构",
+              "evidence": "镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。",
+              "fragment": "镜子",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "冷热气息",
+              "evidence": "室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，后颈的汗意慢慢退了下去，紧绷的肩头也跟着松了松",
+              "fragment": "凉意",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "冷热气息",
+              "evidence": "视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来，脚踩在这样的地面上，总觉得有些不真实",
+              "fragment": "凉意",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "冷热气息",
+              "evidence": "白光依旧均匀地铺满整间屋子，没有半点变化，十七摄氏度的凉意贴在皮肤上，安稳得有些失真，而我依旧站在原地，看着眼前的洗手台、浴缸，还有满屋亮得刺眼的白光，始终没找到能让我安心的答案",
+              "fragment": "凉意",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "未验证的功能或安全结论",
+              "evidence": "眼下这间屋子同样安静得过分，却比茶水间更让人心慌，连一处可以停留的依靠都找不到",
+              "fragment": "可以停留",
+              "pruneMode": "sentence"
+            },
+            {
+              "identity": "无依据的路线缺失结论",
+              "evidence": "我想顺利离开这里，可四周没有明显的出口，这一方小小的空间，就是眼下唯一的立足点，找不到离开的方向，心里的疑虑也越积越重",
+              "fragment": "没有明显的出口",
+              "pruneMode": "clause"
+            },
+            {
+              "identity": "无依据的接缝缺失结论",
+              "evidence": "这里是一间封闭狭小的卫生间，面积不大，整体不过十几块地砖的宽度，四面墙干干净净，没有窗户，连换气的缝隙都看不见",
+              "fragment": "没有窗户，连换气的缝隙",
+              "pruneMode": "clause"
+            }
+          ]
+        },
+        {
+          "code": "unsupported_direct_observation",
+          "severity": "high",
+          "message": "纯视觉观察不能把未触碰表面的触感写成已经感觉到的事实。",
+          "details": [
+            "墙面是统一素净的冷调，摸上去估计是光滑的材质，头顶的灯光始终稳稳亮着，没有一丝闪烁，稳定的白光把每一处细节都照得清清楚楚，反倒让人少了几分底气"
+          ]
+        },
+        {
+          "code": "restraint_report_loop",
+          "severity": "high",
+          "message": "正文反复声明只看、不猜、不碰或没有行动；省略未发生的动作，让段落承载现场与人物。",
+          "details": [
+            "我站在原地，没急着迈脚",
+            "站在原地，没有挪动，只是看着脚下平整的地面，",
+            "心里犯嘀咕，这般规整又空旷的屋子，看着安稳",
+            "站在原地看着，连抬手的动作都顿住了",
+            "站在原地，看着眼前的洗手台、浴缸，还有满屋亮"
+          ]
+        },
+        {
+          "code": "non_action_reassurance_loop",
+          "severity": "high",
+          "message": "正文声明没有行动或没有出事，代替了情节与人物判断的推进",
+          "details": [
+            "站在原地"
+          ]
+        },
+        {
+          "code": "unchosen_contact_action",
+          "message": "纯观察回合擅自触摸、敲击或试探现场物体",
+          "severity": "high",
+          "details": [
+            "摸上去估计是光滑的材质"
+          ]
+        }
+      ],
+      "warnings": [
+        {
+          "code": "narrative_below_target",
+          "message": "narrative 有 933 字，已过硬下限但低于目标 1000 字",
+          "severity": "medium",
+          "category": "editorial"
+        }
+      ],
+      "score": 0
+    },
+    "revisions": [
+      {
+        "attempt": 1,
+        "stage": "draft",
+        "accepted": true,
+        "creativeCallsUsed": 1,
+        "metrics": {
+          "digest": "5f9cc5d676bc6f338bf4800e70ec595aace751792c00ceee24d1d9de53a8c3ef",
+          "han": 959,
+          "defects": {
+            "unsupported_scene_assertion": 10,
+            "unsupported_direct_observation": 1,
+            "restraint_report_loop": 5,
+            "non_action_reassurance_loop": 1,
+            "unchosen_contact_action": 1
+          },
+          "editorial": {},
+          "passed": false
+        }
+      },
+      {
+        "attempt": 2,
+        "base": "best_draft",
+        "accepted": false,
+        "reason": "no_measured_improvement",
+        "improved": [],
+        "regressed": [],
+        "metrics": {
+          "digest": "6470d92e7819672216ad71feb315111de78a0940817a7a54b38e1fe02b8a16f8",
+          "han": 961,
+          "defects": {
+            "unsupported_scene_assertion": 10,
+            "unsupported_direct_observation": 1,
+            "restraint_report_loop": 5,
+            "non_action_reassurance_loop": 1,
+            "unchosen_contact_action": 1
+          },
+          "editorial": {},
+          "passed": false
+        }
+      },
+      {
+        "attempt": 3,
+        "base": "uncommitted_candidate",
+        "accepted": true,
+        "reason": "measured_improvement",
+        "improved": [
+          "unsupported_scene_assertion"
+        ],
+        "regressed": [],
+        "metrics": {
+          "digest": "2a9bca8aac889b15a37beeb26a082b1f7926243b86193e24b6236ad5533be4d9",
+          "han": 933,
+          "defects": {
+            "unsupported_scene_assertion": 8,
+            "unsupported_direct_observation": 1,
+            "restraint_report_loop": 5,
+            "non_action_reassurance_loop": 1,
+            "unchosen_contact_action": 1
+          },
+          "editorial": {},
+          "passed": false
+        }
+      },
+      {
+        "attempt": 4,
+        "base": "uncommitted_candidate",
+        "accepted": false,
+        "reason": "no_measured_improvement",
+        "improved": [],
+        "regressed": [],
+        "metrics": {
+          "digest": "fb6e9088002f30d01c77d2ae5c836e048a71909eba1298b1c90ef648ca69dacb",
+          "han": 916,
+          "defects": {
+            "unsupported_scene_assertion": 8,
+            "unsupported_direct_observation": 1,
+            "restraint_report_loop": 5,
+            "non_action_reassurance_loop": 1,
+            "unchosen_contact_action": 1
+          },
+          "editorial": {},
+          "passed": false
+        }
+      },
+      {
+        "attempt": "deterministic-prune",
+        "accepted": false,
+        "base": "best_draft",
+        "reason": "prune_did_not_pass",
+        "metrics": {
+          "digest": "2a9bca8aac889b15a37beeb26a082b1f7926243b86193e24b6236ad5533be4d9",
+          "han": 933,
+          "defects": {
+            "unsupported_scene_assertion": 8,
+            "unsupported_direct_observation": 1,
+            "restraint_report_loop": 5,
+            "non_action_reassurance_loop": 1,
+            "unchosen_contact_action": 1
+          },
+          "editorial": {},
+          "passed": false
+        }
+      }
+    ]
+  },
+  "bestNarrative": "切入刚刚结束，我站在原地，没急着迈脚。\n\n这里是一间封闭狭小的卫生间，面积不大，整体不过十几块地砖的宽度，四面墙干干净净，没有窗户，连换气的缝隙都看不见。室内温度保持在令人凉爽的十七摄氏度，裸露的皮肤先一步感知到凉意，后颈的汗意慢慢退了下去，紧绷的肩头也跟着松了松。温和的白光从灯里散出来，没有一丝阴影，将房间每一个角落都填得满满当当，依托源源不断的电力供应，这间卫生间永远灿若白昼，连墙角的缝隙都亮得清清楚楚，看不出半点昏暗。\n\n我的目光先落在正对面的洗手台，台面是光滑的冷白色，边缘打磨得很圆润，旁边嵌着一面整块的镜子，温和的白光从灯中发散，将房间每一个角落充塞其间，照得我心里发凉。镜子旁边就是淋浴区，透明的玻璃隔断干干净净，浴缸边缘整整齐齐摆着沐浴露和洗发水，包装规整，看起来还能正常使用，这些东西总能在这里找到，和别处没两样。\n\n我盯着那几瓶洗护用品，心里先泛起一点迟疑。眼下空无一人，伸手就能拿到，可我暂时没有要使用的念头。比起洗漱，我更想赶紧理清眼下的处境，平安离开这里，胡乱耽搁，只会平添变数。\n\n视线扫过地面，地砖干净得过分，十七摄氏度的凉意从脚底透上来，脚踩在这样的地面上，总觉得有些不真实。我下意识动了动脚，依旧站在原地，没有挪动，只是看着脚下平整的地面，心底的不安一点点往上涌，又怕自己看漏了什么关键的地方，只能耐着性子，一点点打量四周。\n\n墙面是统一素净的冷调，摸上去估计是光滑的材质，头顶的灯光始终稳稳亮着，没有一丝闪烁，稳定的白光把每一处细节都照得清清楚楚，反倒让人少了几分底气。我忍不住在心里犯嘀咕，这般规整又空旷的屋子，看着安稳，却透着说不出的古怪，没人应答，也没有出路，只能自己一点点摸索。\n\n脑子里忽然闪过公司茶水间的片段，只盼着能快些办完这里的事，早点回到工位。眼下这间屋子同样安静得过分，却比茶水间更让人心慌，连一处可以停留的依靠都找不到。\n\n我收回思绪，目光落在洗手台旁的水龙头上，金属把手泛着冷亮的光泽，抬手就能触碰，冰凉的触感仿佛隔着距离都能预判到。能接触到干净的水，原本该是件舒心的事，可我却不敢贸然上前，只是站在原地看着，连抬手的动作都顿住了。我想顺利离开这里，可四周没有明显的出口，这一方小小的空间，就是眼下唯一的立足点，找不到离开的方向，心里的疑虑也越积越重。\n\n白光依旧均匀地铺满整间屋子，没有半点变化，十七摄氏度的凉意贴在皮肤上，安稳得有些失真，而我依旧站在原地，看着眼前的洗手台、浴缸，还有满屋亮得刺眼的白光，始终没找到能让我安心的答案。",
+  "budget": {
+    "used": {
+      "textCalls": 4,
+      "textHttp": 4,
+      "imageHttp": 0,
+      "visionHttp": 0
+    },
+    "limits": {
+      "textCalls": 4,
+      "textHttp": 6,
+      "imageHttp": 0,
+      "visionHttp": 0,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "requests": [],
+    "elapsedMs": 82448
+  },
+  "han": 933,
+  "playerLedgerUnchanged": true,
+  "inputContextUnchanged": true,
+  "permanentSourceUnchanged": true,
+  "completedAt": "2026-10-16T05:28:54.299Z"
+}

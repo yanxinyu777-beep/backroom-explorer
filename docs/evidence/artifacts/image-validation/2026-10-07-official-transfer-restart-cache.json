@@ -1,0 +1,104 @@
+{
+  "reportedDate": "2026-10-07",
+  "measuredAt": "2026-10-07T05:17:58.602Z",
+  "node": "v24.15.0",
+  "proxyEnvironmentPresent": {
+    "HTTP_PROXY": false,
+    "HTTPS_PROXY": false,
+    "ALL_PROXY": false,
+    "NO_PROXY": false,
+    "NODE_USE_ENV_PROXY": false
+  },
+  "modelHttpCalls": {
+    "text": 0,
+    "generation": 0,
+    "vision": 0
+  },
+  "dns": [
+    {
+      "host": "backrooms-wiki.wdfiles.com",
+      "addresses": [
+        {
+          "address": "107.20.139.170",
+          "family": 4
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "level": "level-37",
+      "host": "backrooms-wiki.wdfiles.com",
+      "protocol": "https:",
+      "filename": "Poolrooms-1.jpg",
+      "urlDigest": "0fb462b718354dcb70f47c4986182ceadbbac2b3edfd76629e10c2d6eb45cac6",
+      "transferComplete": true,
+      "ms": 7,
+      "storage": "disk",
+      "bytes": 493369,
+      "format": "jpeg",
+      "width": 1748,
+      "height": 2185,
+      "sha256": "1dae05d6281b865336b76e68ef097b25a06c19ff0b2e68e3257379eddef97f36",
+      "meetsSizeFloor": true,
+      "semanticApproved": false,
+      "licenseApproved": false
+    },
+    {
+      "level": "level-37",
+      "host": "backrooms-wiki.wdfiles.com",
+      "protocol": "https:",
+      "filename": "Poolrooms-2.jpg",
+      "urlDigest": "0d45f885a22cd9d367e2f05eded0ea8216b2f4026796fbe96741d8412ae4346d",
+      "transferComplete": true,
+      "ms": 5,
+      "storage": "disk",
+      "bytes": 366041,
+      "format": "jpeg",
+      "width": 1731,
+      "height": 2289,
+      "sha256": "a9f4f9eaec9db3ea774250d7944aa53d428ea3691ffbfd24f1ed9d0beb75fc37",
+      "meetsSizeFloor": true,
+      "semanticApproved": false,
+      "licenseApproved": false
+    },
+    {
+      "level": "level-37",
+      "host": "backrooms-wiki.wdfiles.com",
+      "protocol": "https:",
+      "filename": "Poolrooms-3.jpg",
+      "urlDigest": "402ff420db8df6bc036614b4ea5b9e673d8d77bb1c3b9e93840c21c67acc5f7b",
+      "transferComplete": true,
+      "ms": 6,
+      "storage": "disk",
+      "bytes": 508351,
+      "format": "jpeg",
+      "width": 1748,
+      "height": 2480,
+      "sha256": "6208684b459e9ab0bf401fc6cd9e7e9c9d2e94fc5aa143df4b5092a12fc9fc44",
+      "meetsSizeFloor": true,
+      "semanticApproved": false,
+      "licenseApproved": false
+    },
+    {
+      "level": "level-37",
+      "host": "backrooms-wiki.wdfiles.com",
+      "protocol": "https:",
+      "filename": "Poolrooms-4.jpg",
+      "urlDigest": "6070605141cb9a23d22f9d041b0ac8004b0564e1c4004b4b6113a6ce5e4234d4",
+      "transferComplete": true,
+      "ms": 4,
+      "storage": "disk",
+      "bytes": 375251,
+      "format": "jpeg",
+      "width": 1748,
+      "height": 1996,
+      "sha256": "905a3935b8f37a21954e3c3ea7d0d3f02c073fa10ec6c8fb7eab87f2ddd5a325",
+      "meetsSizeFloor": true,
+      "semanticApproved": false,
+      "licenseApproved": false
+    }
+  ],
+  "transferSuccesses": 4,
+  "approvedSceneImages": 0
+}

@@ -1,0 +1,18 @@
+{
+  "output": "artifacts/gameplay-validation/2026-12-02T14-14-27-703Z-playable-action-stage-ui",
+  "passed": true,
+  "playableText": true,
+  "rejectedStaleRouteNoGeneration": true,
+  "rejectedActionImmediatelyEditable": true,
+  "textRequests": 1,
+  "imageRequests": 2,
+  "sameOperation": true,
+  "refreshResumedOnlyImages": true,
+  "finalTurn": 1,
+  "finalEnergy": 78,
+  "originalProgressRetainedWhilePending": true,
+  "sceneImages": 3,
+  "realModelCalls": 0,
+  "externalCalls": 0,
+  "note": "Synthetic UI state-flow fixture; not generated prose/image acceptance."
+}

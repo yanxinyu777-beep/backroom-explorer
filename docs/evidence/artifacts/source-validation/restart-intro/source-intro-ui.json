@@ -1,0 +1,23 @@
+{
+  "at": "2026-10-11T12:38:14.564Z",
+  "levels": 200,
+  "sourceItems": 2243,
+  "missingIntroductions": [
+    "level-61",
+    "level-405-1",
+    "level-404",
+    "level-c-1113"
+  ],
+  "evidenceMismatches": 0,
+  "oldSaveRefresh": true,
+  "restartFailureRollback": true,
+  "desktop": "1280x960",
+  "mobile": "390x844",
+  "pageErrors": [],
+  "modelCalls": 0,
+  "note": "Restart failure is injected; source text is real. This is not a novel or generated-image acceptance test.",
+  "expandCollapseVerified": true,
+  "phaseConditionKept": true,
+  "sourceLimitedUpgradeVerified": true,
+  "sourceLimitedFetchesAcrossReload": 1
+}

@@ -1,0 +1,64 @@
+{
+  "mode": "inspect-retained-three-images",
+  "ids": [
+    "a5acd17dc6264310b1df7f981594aa7ebc4c7bd2",
+    "975e8c08f0b7822023765aff39ba29dd528c550f",
+    "2ffca4ef02d027abeb59ee2785e56daf1ab687f5"
+  ],
+  "evidence": "鼻尖是湿瓷砖的凉气；白墙、白顶、白地，只有面前这片水是蓝绿色；视线落到最近的一根柱子上，它从水里出来，灰白、湿亮；水面平，柱子多得数不过来；露出水面只有一小截；我盯着水面；墙缝干净；白瓷砖在有光的地方反着惨白，水却被压成蓝绿；光线从几个角度斜进来；白墙能把光推出去，可黑处又把光吞掉；现在我只能咽口水；落在水面上，能看见光在动；深水的性质没人告诉我；这里只有白瓷砖和水告诉我能走但也别走错；顺着灯的方向；水边有一根柱子离我很近，提醒我这儿再亮也只是水边",
+  "review": {
+    "name": "Error",
+    "code": "IMAGE_REVIEW_UNAVAILABLE",
+    "status": 429,
+    "providerCode": "1305",
+    "reason": "provider_overloaded"
+  },
+  "expectedValid": false,
+  "complete": false,
+  "manualIssues": [
+    "额外盆栽",
+    "设施轮廓与布局不一致",
+    "灯具排列不一致"
+  ],
+  "at": "2026-10-04T12:59:50.723Z",
+  "elapsedMs": 97371,
+  "budget": {
+    "used": {
+      "textCalls": 0,
+      "textHttp": 0,
+      "imageHttp": 0,
+      "visionHttp": 4
+    },
+    "limits": {
+      "textCalls": 4,
+      "textHttp": 6,
+      "imageHttp": 12,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "requests": [
+      {
+        "kind": "visionHttp",
+        "status": 429,
+        "elapsedMs": 1754
+      },
+      {
+        "kind": "visionHttp",
+        "status": 429,
+        "elapsedMs": 2560
+      },
+      {
+        "kind": "visionHttp",
+        "status": 429,
+        "elapsedMs": 2218
+      },
+      {
+        "kind": "visionHttp",
+        "status": 429,
+        "elapsedMs": 705
+      }
+    ],
+    "elapsedMs": 97372
+  }
+}

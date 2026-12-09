@@ -1,0 +1,6 @@
+{"at":"2026-11-26T06:23:07.732Z","phase":"image_slots","attempt":0}
+{"at":"2026-11-26T06:23:07.932Z","phase":"prior_original_reinspected","slot":2,"id":"3197eff854469065572af4088b674fc76b617aa8"}
+{"at":"2026-11-26T06:23:44.729Z","phase":"provider_response","kind":"imagePosts","status":400,"providerCode":"1301"}
+{"at":"2026-11-26T06:23:54.226Z","phase":"provider_response","kind":"imagePosts","status":200,"providerCode":null}
+{"at":"2026-11-26T06:23:54.705Z","phase":"original_stored","slot":0,"id":"0e2187e70fc8086c07eceb0404bb791aa20ed319"}
+{"at":"2026-11-26T06:23:54.715Z","phase":"attempt_failed","attempt":0,"code":"IMAGE_GENERATION_UNAVAILABLE","publicError":"image_generation_unavailable","retryable":false,"verifiedCount":null,"detectorPhase":null,"reason":"provider_rejected","providerCode":"1301","reviewStage":null,"requiredRequests":null,"remainingRequests":null,"issues":[]}

@@ -1,0 +1,290 @@
+{
+  "createdAt": "2026-10-13T21:04:58.505Z",
+  "prototypeOnly": true,
+  "productionIntegrated": false,
+  "version": "explicit-native-source-bound-inspection-v2",
+  "colourPolicy": {
+    "sourceHash": "d34472a246f7d76fd916a87d0bd0bb1ee422f04b3ebbc729ed36a4952c1b09ad",
+    "sourceScopeHash": "d62f7b3aefcbbd8652b77e63ae0a6aca44dea31cd4a650d5d080bbaee1c53410",
+    "family": "white-ceramic-bathroom",
+    "phase": "before-bathing",
+    "sourceValidated": true,
+    "whiteSurfaceEvidence": "卫生间的墙面均铺上光滑、洁白的瓷砖，无法打破。\n温和的白光从灯中发散，将房间每一个角落充塞其间，依托源源不断的电力供应，层级永远灿若白昼。",
+    "whiteSurfaceEnabled": true,
+    "reason": "validated-current-white-tile-and-white-light-phase"
+  },
+  "manifestHash": "5ba5b570340dab286add0f0abd6799959ec3b86b396c54bbbe9ff44ce7aeb3a1",
+  "modelHttp": 0,
+  "generatedImageHttp": 0,
+  "saveWrites": 0,
+  "images": [
+    {
+      "file": "01-wide.png",
+      "sha256": "95461bfc928c93401c0555f6969d2e049b9f99e55f699d01f77be6253027726d",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b4b5b4",
+          "dominantRgb": [
+            180,
+            181,
+            180
+          ],
+          "perceptualHash": "636363ab478f070f",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "95461bfc928c93401c0555f6969d2e049b9f99e55f699d01f77be6253027726d",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true
+        }
+      },
+      "person": {
+        "sha256": "95461bfc928c93401c0555f6969d2e049b9f99e55f699d01f77be6253027726d",
+        "checked": true,
+        "valid": true,
+        "originalPixels": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png"
+        },
+        "personDetection": {
+          "version": "yolos-tiny-e2f9c767-fp32-person055-v1",
+          "people": [],
+          "inferenceMs": 14030
+        }
+      }
+    },
+    {
+      "file": "02-tile-detail.png",
+      "sha256": "feed5c8df3ad4260c7dc66b39b19185f44d23562bfb5a9d5445634524a710a1a",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b8bab9",
+          "dominantRgb": [
+            184,
+            186,
+            185
+          ],
+          "perceptualHash": "146592474c39735f",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "feed5c8df3ad4260c7dc66b39b19185f44d23562bfb5a9d5445634524a710a1a",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true,
+          "nearestHashDistance": 32
+        }
+      },
+      "person": {
+        "sha256": "feed5c8df3ad4260c7dc66b39b19185f44d23562bfb5a9d5445634524a710a1a",
+        "checked": true,
+        "valid": true,
+        "originalPixels": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png"
+        },
+        "personDetection": {
+          "version": "yolos-tiny-e2f9c767-fp32-person055-v1",
+          "people": [],
+          "inferenceMs": 13100
+        }
+      }
+    },
+    {
+      "file": "03-basin.png",
+      "sha256": "b6a8542559f80ab008a692065f4d87dfe1972439a41094790a1d6de16873444d",
+      "local": {
+        "valid": true,
+        "score": 100,
+        "issues": [],
+        "metrics": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png",
+          "pixelAnalysisAvailable": true,
+          "dominantColor": "#b1b3b1",
+          "dominantRgb": [
+            177,
+            179,
+            177
+          ],
+          "perceptualHash": "7bffec9b0b6bd99d",
+          "edgeOverlaySuspicion": false,
+          "textInspection": {
+            "version": "windows-media-ocr-v1-full-corners3x",
+            "available": true,
+            "complete": true,
+            "assetHash": "b6a8542559f80ab008a692065f4d87dfe1972439a41094790a1d6de16873444d",
+            "width": 1024,
+            "height": 1024,
+            "language": "zh-Hans-CN",
+            "scannedRegions": [
+              "whole",
+              "top-left",
+              "top-right",
+              "bottom-left",
+              "bottom-right"
+            ],
+            "lines": [],
+            "watermarkDetected": false,
+            "hasReadableText": false,
+            "watermarkLines": [],
+            "sceneText": [],
+            "textAbsenceCertified": false,
+            "note": "No OCR recognition is not proof of absolute text absence; joint pixel/semantic review remains required."
+          },
+          "watermarkDetected": false,
+          "hasReadableText": false,
+          "generationLabelPolicy": "original-small-corner-ai-label-v1",
+          "retainedAIAnnotations": [],
+          "pendingNativeDisagreements": [],
+          "generationLabelEvidence": null,
+          "hasText": false,
+          "textAbsenceCertified": false,
+          "semanticReviewRequired": true,
+          "nearestHashDistance": 29
+        }
+      },
+      "person": {
+        "sha256": "b6a8542559f80ab008a692065f4d87dfe1972439a41094790a1d6de16873444d",
+        "checked": true,
+        "valid": true,
+        "originalPixels": {
+          "width": 1024,
+          "height": 1024,
+          "format": "png"
+        },
+        "personDetection": {
+          "version": "yolos-tiny-e2f9c767-fp32-person055-v1",
+          "people": [],
+          "inferenceMs": 17728
+        }
+      }
+    }
+  ],
+  "passed": true,
+  "independentlyQualityAccepted": false,
+  "limitation": "Actual native OCR/size/duplicate, explicit pinned person detection and source-phase colour checks only. Negative detections do not certify absolute absence or prove photorealism, fixture geometry or actual narrative consistency.",
+  "whiteSurfaces": {
+    "applicable": true,
+    "points": [
+      {
+        "available": true,
+        "fraction": 0.90740966796875,
+        "chromaticity": [
+          0.33158813263525305,
+          0.3351063829787234,
+          0.3333333333333333
+        ]
+      },
+      {
+        "available": true,
+        "fraction": 0.948974609375,
+        "chromaticity": [
+          0.3315972222222222,
+          0.3350694444444444,
+          0.3333333333333333
+        ]
+      },
+      {
+        "available": true,
+        "fraction": 0.89678955078125,
+        "chromaticity": [
+          0.33156028368794327,
+          0.3351449275362319,
+          0.3333333333333333
+        ]
+      }
+    ],
+    "pairs": [
+      {
+        "a": 0,
+        "b": 1,
+        "distance": 0.00003804045091676049
+      },
+      {
+        "a": 0,
+        "b": 2,
+        "distance": 0.000047552568592935845
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "distance": 0.0000840366138089206
+      }
+    ],
+    "threshold": 0.055,
+    "outliers": [],
+    "issues": []
+  },
+  "elapsedMs": 53592
+}

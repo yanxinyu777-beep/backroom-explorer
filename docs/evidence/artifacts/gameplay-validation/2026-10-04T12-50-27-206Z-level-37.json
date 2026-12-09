@@ -1,0 +1,142 @@
+{
+  "at": "2026-10-04T12:50:27.206Z",
+  "requested": "level-37",
+  "stages": [
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "building_scene_card",
+      "message": "正在构建场景设计..."
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "generating_narrative",
+      "attempt": 1,
+      "message": "正在生成正文..."
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 1,
+      "creativeUsed": 0,
+      "creativeLimit": 4,
+      "message": "正在续写第1/3个片段（不是重新起稿）…"
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 1,
+      "finishReason": "unknown",
+      "promptTokens": 396,
+      "completionTokens": 197,
+      "returnedHan": 266
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 2,
+      "creativeUsed": 1,
+      "creativeLimit": 4,
+      "message": "正在续写第2/3个片段（不是重新起稿）…"
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 2,
+      "finishReason": "unknown",
+      "promptTokens": 566,
+      "completionTokens": 160,
+      "returnedHan": 211
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 3,
+      "creativeUsed": 2,
+      "creativeLimit": 4,
+      "message": "正在续写第3/3个片段（不是重新起稿）…"
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 3,
+      "finishReason": "unknown",
+      "promptTokens": 604,
+      "completionTokens": 175,
+      "returnedHan": 220
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "polishing",
+      "attempt": 4,
+      "message": "正在完成最后的定向修订；保留此前有效改进。",
+      "issues": [
+        "narrative_under_literary_floor",
+        "semantic_fact_restatement"
+      ]
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_call",
+      "attempt": 4,
+      "creativeUsed": 3,
+      "creativeLimit": 4,
+      "message": "正在修订不合格段落（本场面已调用4/4次）…"
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "model_response",
+      "attempt": 4,
+      "finishReason": "unknown",
+      "promptTokens": 1224,
+      "completionTokens": 326,
+      "returnedHan": 411
+    },
+    {
+      "turnId": "c8d50cf9-bde5-4215-92d3-8262e9b498f7",
+      "levelSlug": "level-37",
+      "levelLabel": "Level 37",
+      "phase": "revision_evaluated",
+      "attempt": 4,
+      "accepted": true,
+      "reason": "measured_improvement",
+      "improved": [
+        "narrative_under_literary_floor",
+        "semantic_fact_restatement"
+      ],
+      "regressed": []
+    }
+  ],
+  "imageAttempts": [],
+  "completed": false,
+  "error": {
+    "status": 422,
+    "error": "quality_check_failed",
+    "retryable": false,
+    "detail": "经过4次生成，正文仍未达到展示要求：正文不足620字展示线。已停止本次生成，原进度保留。"
+  },
+  "textComplete": false,
+  "elapsedMs": 32251,
+  "note": "Route success is not literary or manual image acceptance. No player save was changed."
+}

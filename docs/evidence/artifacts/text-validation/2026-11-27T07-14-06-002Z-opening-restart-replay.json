@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "level": "level-c-82",
+      "historicalDrafts": 2,
+      "decisions": [
+        {
+          "improved": [
+            "character_memory_scope",
+            "narrative_under_literary_floor",
+            "unsupported_scene_assertion",
+            "non_action_reassurance_loop",
+            "unchosen_pickup_action",
+            "unchosen_posture_action"
+          ],
+          "regressed": [
+            "stationary_report_loop",
+            "unchosen_contact_action"
+          ],
+          "reason": "regression"
+        },
+        {
+          "improved": [],
+          "regressed": [],
+          "reason": "source_recomposition_rejected"
+        }
+      ],
+      "currentCalls": [
+        {
+          "mode": "ordinary",
+          "promptChars": 1053
+        },
+        {
+          "mode": "ordinary",
+          "promptChars": 2500
+        },
+        {
+          "mode": "recomposition",
+          "promptChars": 919
+        }
+      ],
+      "noPublication": true
+    },
+    {
+      "level": "level-922",
+      "historicalDrafts": 2,
+      "decisions": [
+        {
+          "improved": [
+            "unsupported_scene_assertion",
+            "restraint_report_loop",
+            "non_action_reassurance_loop"
+          ],
+          "regressed": [
+            "unauthorized_term",
+            "safe_level_forced_threat"
+          ],
+          "reason": "regression"
+        },
+        {
+          "improved": [],
+          "regressed": [],
+          "reason": "source_recomposition_rejected"
+        }
+      ],
+      "currentCalls": [
+        {
+          "mode": "ordinary",
+          "promptChars": 1129
+        },
+        {
+          "mode": "ordinary",
+          "promptChars": 2509
+        },
+        {
+          "mode": "recomposition",
+          "promptChars": 996
+        }
+      ],
+      "noPublication": true
+    }
+  ],
+  "actualRemoteCalls": 0,
+  "productionRecordsUnchanged": true,
+  "knownBadBodyStillRejected": true
+}

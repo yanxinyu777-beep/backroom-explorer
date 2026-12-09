@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "reports": [
+    {
+      "screen": "desktop",
+      "viewportWidth": 1280,
+      "paragraphCount": 8,
+      "threeFrames": true,
+      "cornerPixelsUnchanged": 12,
+      "sourceOriginalSha256": [
+        "5d5b9c3f2009ac1338737d7b593f9129b72479933de50fba8b4dcab480f84705",
+        "f0f4cd0850a95cf965e7fed8510b9158987f8fcb6db0ecc8d0bdc78a5a41b95a",
+        "4a94eb11914c594547037ac03b9791ddbe9aad9af1b23d910feb39da417f6924"
+      ],
+      "nativeAspect": true,
+      "captionVisible": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "screen": "mobile",
+      "viewportWidth": 390,
+      "paragraphCount": 8,
+      "threeFrames": true,
+      "cornerPixelsUnchanged": 12,
+      "sourceOriginalSha256": [
+        "5d5b9c3f2009ac1338737d7b593f9129b72479933de50fba8b4dcab480f84705",
+        "f0f4cd0850a95cf965e7fed8510b9158987f8fcb6db0ecc8d0bdc78a5a41b95a",
+        "4a94eb11914c594547037ac03b9791ddbe9aad9af1b23d910feb39da417f6924"
+      ],
+      "nativeAspect": true,
+      "captionVisible": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "screen": "narrow-mobile",
+      "viewportWidth": 320,
+      "paragraphCount": 8,
+      "threeFrames": true,
+      "cornerPixelsUnchanged": 12,
+      "sourceOriginalSha256": [
+        "5d5b9c3f2009ac1338737d7b593f9129b72479933de50fba8b4dcab480f84705",
+        "f0f4cd0850a95cf965e7fed8510b9158987f8fcb6db0ecc8d0bdc78a5a41b95a",
+        "4a94eb11914c594547037ac03b9791ddbe9aad9af1b23d910feb39da417f6924"
+      ],
+      "nativeAspect": true,
+      "captionVisible": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "screen": "one-paragraph-mobile",
+      "viewportWidth": 390,
+      "paragraphCount": 1,
+      "threeFrames": true,
+      "cornerPixelsUnchanged": 12,
+      "sourceOriginalSha256": [
+        "5d5b9c3f2009ac1338737d7b593f9129b72479933de50fba8b4dcab480f84705",
+        "f0f4cd0850a95cf965e7fed8510b9158987f8fcb6db0ecc8d0bdc78a5a41b95a",
+        "4a94eb11914c594547037ac03b9791ddbe9aad9af1b23d910feb39da417f6924"
+      ],
+      "nativeAspect": true,
+      "captionVisible": true,
+      "noHorizontalOverflow": true
+    },
+    {
+      "screen": "two-paragraph-mobile",
+      "viewportWidth": 390,
+      "paragraphCount": 2,
+      "threeFrames": true,
+      "cornerPixelsUnchanged": 12,
+      "sourceOriginalSha256": [
+        "5d5b9c3f2009ac1338737d7b593f9129b72479933de50fba8b4dcab480f84705",
+        "f0f4cd0850a95cf965e7fed8510b9158987f8fcb6db0ecc8d0bdc78a5a41b95a",
+        "4a94eb11914c594547037ac03b9791ddbe9aad9af1b23d910feb39da417f6924"
+      ],
+      "nativeAspect": true,
+      "captionVisible": true,
+      "noHorizontalOverflow": true
+    }
+  ],
+  "externalRequests": 0,
+  "modelCalls": 0,
+  "realSaveReadOrWritten": false,
+  "fixturePixelsOnly": true
+}

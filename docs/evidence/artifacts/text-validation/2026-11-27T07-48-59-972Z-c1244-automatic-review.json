@@ -1,0 +1,50 @@
+{
+  "scenarios": [
+    {
+      "name": "corrected",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "committedFixture": true,
+      "finalHan": 633,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6209
+    },
+    {
+      "name": "old-edit-leaves-facts",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "committedFixture": false,
+      "finalHan": 664,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6235
+    },
+    {
+      "name": "new-final-negative",
+      "stages": [
+        "initial-prose",
+        "early-review",
+        "one-edit",
+        "final-review"
+      ],
+      "editScope": "sentences",
+      "committedFixture": false,
+      "finalHan": 633,
+      "initialPromptChars": 6266,
+      "finalPromptChars": 6209
+    }
+  ],
+  "noRemoteRequests": true,
+  "originalFilesUnchanged": true,
+  "historicalCaseReopened": false,
+  "realProviderQualityAcceptance": false
+}

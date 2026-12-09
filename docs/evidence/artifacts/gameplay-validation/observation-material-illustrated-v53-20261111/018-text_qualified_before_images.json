@@ -1,0 +1,926 @@
+{
+  "at": "2026-11-11T14:05:00.503Z",
+  "stage": "text_qualified_before_images",
+  "state": {
+    "runId": "789a6223-04ed-46d1-ad4c-5a9661c3053a",
+    "player": {
+      "hp": 100,
+      "sanity": 86,
+      "energy": 78,
+      "hydration": 74
+    },
+    "inventory": [
+      {
+        "name": "手电筒",
+        "qty": 1,
+        "detail": "照亮局部黑暗区域。"
+      },
+      {
+        "name": "杏仁水",
+        "qty": 2,
+        "detail": "补充水分并稳定精神状态。"
+      },
+      {
+        "name": "绷带",
+        "qty": 1,
+        "detail": "处理轻度创伤。"
+      },
+      {
+        "name": "旧笔记本",
+        "qty": 1,
+        "detail": "记录路线、标记与异常规律。"
+      },
+      {
+        "name": "短铅笔",
+        "qty": 1,
+        "detail": "配合旧笔记本记录刻度、路线和异常变化。"
+      },
+      {
+        "name": "备用电池",
+        "qty": 2,
+        "detail": "为手电与小型设备供电。"
+      }
+    ],
+    "currentLevel": {
+      "slug": "level-c-868",
+      "label": "Level C-868",
+      "alias": "海上漫步",
+      "title": "Level C-868 - “海上漫步”",
+      "difficulty": "在线档案 / 水域未知",
+      "survivalDifficulty": "Class 1",
+      "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+      "summary": [
+        "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+        "当行走至石砖路的尽头，脚下无法触及任何实质砖块时，海水将掀起巨浪，将流浪者吞没。"
+      ],
+      "summarySource": "wiki",
+      "blocks": [
+        "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。流浪者切入该层级时通常会发现自身站立于海面中央的砖石路的起始处，也有少数流浪者汇报他们来到此层级时漂浮在海面上，并且距离中心的石砖路并不遥远。有如此经历的流浪者均称任何动作都无法使自身下沉，该因素也导致对海面以下的探索几乎无法完成。",
+        "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+        "当行走至石砖路的尽头，脚下无法触及任何实质砖块时，海水将掀起巨浪，将流浪者吞没。",
+        "部分流浪者表示，在暴雨来临时，有时能看到龙吸水现象。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。同时，在流浪者所处位置周围半径约10米的海水将从海面自行升起，凝结、聚集成大颗的水珠，或悬浮在流浪者周围，或径直向天空飞去。若此时暴雨已开始倾泄而下，则可观察到小范围的雨水下落、海水冲天交错发生的景观。",
+        "目前汇报的龙吸水现象均与流浪者所处位置相距极远，但龙吸水现象可能同时发生在多处海面，同时可能伴随暴雷、闪电的出现，且此时海风也较为剧烈，还请流浪者稳定身躯，保持重心稳定，以防在过程中被吹飞。",
+        "层级内存在着一些全身由海水构成的动物，如海豚、海星、螃蟹甚至是巨鲸等从海面跃出，搁浅在石砖路上或仅仅是浮在海面上。它们呈现着与海水一致的浅蓝色半透明态，可被碰触。但若试图捧起它们，掬起的将只是一捧海水。同时与之发生的一切交互行为无法得到任何的回应。",
+        "通过流浪者们的信息记录，当巨鲸浮上水面，发出鸣唱，一般预示着暴雨将要来到。其他动物的行为暂未得出可归纳概括的规律。",
+        "该层级为单人层级，一次仅可切入一位流浪者，因此无法建立基地、前哨和社区。"
+      ],
+      "loreSource": {
+        "version": "lore-v3-complete-dom-archive",
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+        "entries": [
+          {
+            "section": [],
+            "text": "生存难度：生存難度："
+          },
+          {
+            "section": [],
+            "text": "等级等級 1"
+          },
+          {
+            "section": [],
+            "text": "安全"
+          },
+          {
+            "section": [],
+            "text": "不稳定"
+          },
+          {
+            "section": [],
+            "text": "少量实体"
+          },
+          {
+            "section": [],
+            "text": "海上漫步是后室C层群的第868层。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。流浪者切入该层级时通常会发现自身站立于海面中央的砖石路的起始处，也有少数流浪者汇报他们来到此层级时漂浮在海面上，并且距离中心的石砖路并不遥远。有如此经历的流浪者均称任何动作都无法使自身下沉，该因素也导致对海面以下的探索几乎无法完成。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "一位流浪者拍摄的天气晴好时的海面。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。"
+          },
+          {
+            "section": [
+              "描述"
+            ],
+            "text": "当行走至石砖路的尽头，脚下无法触及任何实质砖块时，海水将掀起巨浪，将流浪者吞没。"
+          },
+          {
+            "section": [
+              "描述",
+              "现象与实体"
+            ],
+            "text": "部分流浪者表示，在暴雨来临时，有时能看到龙吸水现象。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。同时，在流浪者所处位置周围半径约10米的海水将从海面自行升起，凝结、聚集成大颗的水珠，或悬浮在流浪者周围，或径直向天空飞去。若此时暴雨已开始倾泄而下，则可观察到小范围的雨水下落、海水冲天交错发生的景观。"
+          },
+          {
+            "section": [
+              "描述",
+              "现象与实体"
+            ],
+            "text": "目前汇报的龙吸水现象均与流浪者所处位置相距极远，但龙吸水现象可能同时发生在多处海面，同时可能伴随暴雷、闪电的出现，且此时海风也较为剧烈，还请流浪者稳定身躯，保持重心稳定，以防在过程中被吹飞。"
+          },
+          {
+            "section": [
+              "描述",
+              "现象与实体"
+            ],
+            "text": "层级内存在着一些全身由海水构成的动物，如海豚、海星、螃蟹甚至是巨鲸等从海面跃出，搁浅在石砖路上或仅仅是浮在海面上。它们呈现着与海水一致的浅蓝色半透明态，可被碰触。但若试图捧起它们，掬起的将只是一捧海水。同时与之发生的一切交互行为无法得到任何的回应。"
+          },
+          {
+            "section": [
+              "描述",
+              "现象与实体"
+            ],
+            "text": "通过流浪者们的信息记录，当巨鲸浮上水面，发出鸣唱，一般预示着暴雨将要来到。其他动物的行为暂未得出可归纳概括的规律。"
+          },
+          {
+            "section": [
+              "基地、前哨和社区"
+            ],
+            "text": "该层级为单人层级，一次仅可切入一位流浪者，因此无法建立基地、前哨和社区。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "入口"
+            ],
+            "text": "若在海哭的声音中听到巨鲸鸣唱的声音，且身边的海水开始向天上倒飞而去，流浪者将在瞬目后来到Level C-868。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "入口"
+            ],
+            "text": "在拥有大面积水体的层级掬起一捧水，洒到任意一条石质的路面上均有较小的概率来到Level C-868。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "走至石砖路的尽头，被海浪吞没，会回到切入前的层级。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "等待暴雨停歇，看到阳光的再度出现，流浪者有概率在刺目阳光的闪烁中来到粉色的湖。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "在海面上长久地漂浮，有极小的概率突然感受到未知来源的外力将身体压入水中，这时流浪者将来到倒像。"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "作者：wikiwob"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "写这么大一串就是为了写个龙吸水，属于是为醋包饺子了（）"
+          },
+          {
+            "section": [
+              "入口和出口",
+              "出口"
+            ],
+            "text": "« Level C-867 | Level C-868 | Level C-869 »"
+          }
+        ],
+        "chars": 1352,
+        "truncated": false,
+        "links": [
+          {
+            "text": "海哭的声音",
+            "url": "https://brcn.backroomswiki.cn/level-c-33"
+          },
+          {
+            "text": "粉色的湖",
+            "url": "https://brcn.backroomswiki.cn/level-c-685"
+          },
+          {
+            "text": "倒像",
+            "url": "https://brcn.backroomswiki.cn/inverted-image"
+          },
+          {
+            "text": "",
+            "url": "http://www.wikidot.com/user:info/wikiwob"
+          },
+          {
+            "text": "wikiwob",
+            "url": "http://www.wikidot.com/user:info/wikiwob"
+          },
+          {
+            "text": "Level C-867",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-867"
+          },
+          {
+            "text": "Level C-869",
+            "url": "https://backrooms-wiki-cn.wikidot.com/level-c-869"
+          }
+        ],
+        "images": [
+          {
+            "url": "http://backroomssandboxcn.wikidot.com/local--files/wikiwob-page6-xingyuanye/sea-5495381_1280.jpg",
+            "caption": "一位流浪者拍摄的天气晴好时的海面。"
+          }
+        ],
+        "license": "‡ 授权 / 引用 ‡ 隐藏授权 / 引用 请按如下方式引用此页： “Level C-868 - “海上漫步””，作者 wikiwob，来自后室中文维基。原文链接：https://brcn.backroomswiki.cn/level-c-868。遵循 CC BY-SA 3.0 协议。 图片链接：https://pixabay.com/zh/photos/sea-ocean-blue-waters-seascape-5495381/ 作者：andrasziffer 图片名称：海、海洋、蓝色的水域。 更多授权相关信息，请查阅授权指导。",
+        "transport": {
+          "canonicalUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+          "fetchedUrl": "https://brcn.backroomswiki.cn/level-c-868",
+          "via": "cn-readonly-proxy",
+          "fetchedAt": "2026-09-14T06:51:52.658Z",
+          "elapsedMs": 1972,
+          "title": "Level C-868 - “海上漫步”"
+        }
+      },
+      "sources": {
+        "primary": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+        "supplementary": []
+      },
+      "gallery": [],
+      "visualPrompt": "vast liminal water chamber, reflective surface, eerie documentary photography",
+      "openingActions": [
+        "比较海面波纹与风向",
+        "沿岛屿边缘确认地形",
+        "观察天空与云层的颜色变化",
+        "观察水面反光与波纹"
+      ],
+      "hazards": [],
+      "entities": [],
+      "finds": [],
+      "groups": [],
+      "sourceContract": {
+        "version": "2026-10-13.source.v17-physical-occurrence-evidence",
+        "corpusHash": "d4ec378391b83b3995392a4233c2c496c936852d",
+        "entities": [],
+        "portableItems": [],
+        "hazards": [],
+        "organizations": [],
+        "operableObjects": [
+          "海面",
+          "岛屿",
+          "天空",
+          "水面"
+        ],
+        "visualCues": [
+          "海面",
+          "岛屿",
+          "天空",
+          "水面"
+        ],
+        "spatialAnchors": [
+          "海面",
+          "岛屿",
+          "天空",
+          "水面"
+        ],
+        "pathObjects": [],
+        "openingActions": [
+          "比较海面波纹与风向",
+          "沿岛屿边缘确认地形",
+          "观察天空与云层的颜色变化",
+          "观察水面反光与波纹"
+        ],
+        "evidence": [
+          {
+            "kind": "operableObject",
+            "canonical": "海面",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+            "excerpt": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。",
+            "charStart": 18,
+            "charEnd": 83,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "岛屿",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+            "excerpt": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。",
+            "charStart": 18,
+            "charEnd": 83,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "天空",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+            "excerpt": "此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。",
+            "charStart": 523,
+            "charEnd": 622,
+            "polarity": "positive"
+          },
+          {
+            "kind": "operableObject",
+            "canonical": "水面",
+            "aliases": [],
+            "source": "wiki",
+            "sourceRef": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+            "excerpt": "通过流浪者们的信息记录，当巨鲸浮上水面，发出鸣唱，一般预示着暴雨将要来到。",
+            "charStart": 945,
+            "charEnd": 982,
+            "polarity": "positive"
+          }
+        ]
+      },
+      "semanticContract": {
+        "version": "2026-07-27.contract.v3",
+        "domain": "water",
+        "domainLabel": "水域未知",
+        "confidence": 80,
+        "evidence": [
+          "visual:water:22"
+        ],
+        "anchorLines": [
+          "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+          "当行走至石砖路的尽头，脚下无法触及任何实质砖块时，海水将掀起巨浪，将流浪者吞没。",
+          "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。流浪者切入该层级时通常会发现自身站立于海面中央的砖石路的起始处，也有少数流浪者汇报他们来到此层级时漂浮在海面上……",
+          "部分流浪者表示，在暴雨来临时，有时能看到龙吸水现象。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。同时，在流浪者所处位置周围半径约10米的海水将从海面自行升起，凝结、聚集成大颗的水珠，或悬浮在流浪者周围，或径直向天空飞去。若此时暴雨已开始倾泄而下……"
+        ],
+        "domainRequiredCues": [],
+        "mustIncludeCues": [
+          "海面",
+          "岛屿",
+          "天空",
+          "水面"
+        ],
+        "forbiddenCues": [
+          "中庭",
+          "店铺",
+          "柜台",
+          "收银台",
+          "扶梯"
+        ],
+        "imageKeywords": [
+          "海面",
+          "岛屿",
+          "天空",
+          "水面",
+          "water"
+        ],
+        "preferredActions": [
+          "比较海面波纹与风向",
+          "沿岛屿边缘确认地形",
+          "观察天空与云层的颜色变化"
+        ],
+        "survivalDifficulty": "Class 1"
+      },
+      "levelIntro": [
+        "这里是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。",
+        "主要材质包括砖石。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+        "但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。同时与之发生的一切交互行为无法得到任何的回应。"
+      ],
+      "levelIntroVersion": "facts-v12-source-knowledge-separated",
+      "playability": {
+        "playable": true,
+        "category": "safe-haven",
+        "reason": "安全层级，适合休息和探索",
+        "checks": {
+          "isTimeAnomalous": false,
+          "isObservationLimited": false,
+          "isPureNarrative": false,
+          "isInstantDeath": false,
+          "hasActionSpace": true
+        },
+        "source": "auto"
+      },
+      "sceneScope": null,
+      "survivalDifficultyEvidence": {
+        "value": "Class 1",
+        "label": "1",
+        "numericClass": "1",
+        "text": "等级等級 1",
+        "evidence": "等级等級 1",
+        "role": "source-knowledge-not-current",
+        "sourceRef": {
+          "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+          "entryIndex": 1,
+          "section": [],
+          "widgetEntryIndex": 0,
+          "widgetText": "生存难度：生存難度："
+        }
+      },
+      "levelIntroSections": [
+        {
+          "id": "space",
+          "label": "空间概貌",
+          "items": [
+            {
+              "text": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。",
+              "context": "",
+              "evidence": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。流浪者切入该层级时通常会发现自身站立于海面中央的砖石路的起始处，也有少数流浪者汇报他们来到此层级时漂浮在海面上，并且距离中心的石砖路并不遥远。有如此经历的流浪者均称任何动作都无法使自身下沉，该因素也导致对海面以下的探索几乎无法完成。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 6,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ],
+          "emptyReason": "本次来源归档未整理出可核验的独立说明；不能据此推断安全、危险或不存在。"
+        },
+        {
+          "id": "sensory",
+          "label": "环境与感官",
+          "items": [
+            {
+              "text": "在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。",
+              "context": "",
+              "evidence": "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            },
+            {
+              "text": "然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+              "context": "",
+              "evidence": "进入Level C-868时，海上的气候通常是晴朗的。但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。在天气向恶劣改变时，即便雨水尚未降下，水体也将开始产生剧烈震荡，掀起巨浪拍打到石砖路上。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 8,
+                "section": [
+                  "描述"
+                ]
+              }
+            }
+          ],
+          "emptyReason": "本次来源归档未整理出可核验的独立说明；不能据此推断安全、危险或不存在。"
+        },
+        {
+          "id": "anomaly",
+          "label": "规则与特性",
+          "items": [],
+          "emptyReason": "本次来源归档未整理出可核验的独立说明；不能据此推断安全、危险或不存在。"
+        },
+        {
+          "id": "risk",
+          "label": "风险与生存",
+          "items": [
+            {
+              "text": "层级内存在着一些全身由海水构成的动物，如海豚、海星、螃蟹甚至是巨鲸等从海面跃出，搁浅在石砖路上或仅仅是浮在海面上。它们呈现着与海水一致的浅蓝色半透明态，可被碰触。但若试图捧起它们，掬起的将只是一捧海水。同时与之发生的一切交互行为无法得到任何的回应。",
+              "context": "现象与实体",
+              "evidence": "层级内存在着一些全身由海水构成的动物，如海豚、海星、螃蟹甚至是巨鲸等从海面跃出，搁浅在石砖路上或仅仅是浮在海面上。它们呈现着与海水一致的浅蓝色半透明态，可被碰触。但若试图捧起它们，掬起的将只是一捧海水。同时与之发生的一切交互行为无法得到任何的回应。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 12,
+                "section": [
+                  "描述",
+                  "现象与实体"
+                ]
+              }
+            },
+            {
+              "text": "部分流浪者表示，在暴雨来临时，有时能看到龙吸水现象。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。同时，在流浪者所处位置周围半径约10米的海水将从海面自行升起，凝结、聚集成大颗的水珠，或悬浮在流浪者周围，或径直向天空飞去。若此时暴雨已开始倾泄而下，则可观察到小范围的雨水下落、海水冲天交错发生的景观。",
+              "context": "现象与实体",
+              "evidence": "部分流浪者表示，在暴雨来临时，有时能看到龙吸水现象。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。同时，在流浪者所处位置周围半径约10米的海水将从海面自行升起，凝结、聚集成大颗的水珠，或悬浮在流浪者周围，或径直向天空飞去。若此时暴雨已开始倾泄而下，则可观察到小范围的雨水下落、海水冲天交错发生的景观。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 10,
+                "section": [
+                  "描述",
+                  "现象与实体"
+                ]
+              }
+            },
+            {
+              "text": "目前汇报的龙吸水现象均与流浪者所处位置相距极远，但龙吸水现象可能同时发生在多处海面，同时可能伴随暴雷、闪电的出现，且此时海风也较为剧烈，还请流浪者稳定身躯，保持重心稳定，以防在过程中被吹飞。",
+              "context": "现象与实体",
+              "evidence": "目前汇报的龙吸水现象均与流浪者所处位置相距极远，但龙吸水现象可能同时发生在多处海面，同时可能伴随暴雷、闪电的出现，且此时海风也较为剧烈，还请流浪者稳定身躯，保持重心稳定，以防在过程中被吹飞。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 11,
+                "section": [
+                  "描述",
+                  "现象与实体"
+                ]
+              }
+            },
+            {
+              "text": "通过流浪者们的信息记录，当巨鲸浮上水面，发出鸣唱，一般预示着暴雨将要来到。其他动物的行为暂未得出可归纳概括的规律。",
+              "context": "现象与实体",
+              "evidence": "通过流浪者们的信息记录，当巨鲸浮上水面，发出鸣唱，一般预示着暴雨将要来到。其他动物的行为暂未得出可归纳概括的规律。",
+              "sourceRef": {
+                "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+                "entryIndex": 13,
+                "section": [
+                  "描述",
+                  "现象与实体"
+                ]
+              }
+            }
+          ],
+          "emptyReason": "本次来源归档未整理出可核验的独立说明；不能据此推断安全、危险或不存在。"
+        }
+      ],
+      "levelIntroStatus": "compiled",
+      "levelIntroDocuments": [],
+      "levelIntroContractVersion": 19,
+      "levelIntroStats": {
+        "candidateItems": 7,
+        "selectedItems": 7,
+        "selectedChars": 750
+      },
+      "levelIntroSource": {
+        "url": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+        "label": "中文后室 Wikidot",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "821dfb2f23104e010706cf1ce927dfa71705798bbb1c7b9a9b6ab8b70cdca55c",
+        "partial": false,
+        "region": ""
+      }
+    },
+    "currentScene": {
+      "textContractVersion": 53,
+      "actionText": "观察刚刚切入后的周围环境",
+      "generationOperationId": "observation-material-illustrated-v53-20261111",
+      "imageGenerationOperationId": "observation-material-illustrated-v53-20261111",
+      "sceneTitle": "海上漫步",
+      "levelIntro": [
+        "这里是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。此时，天空中的乌云将抱团聚集成数组纯黑的云团，撕裂天幕的一角露出灿烂的天光，同时刮起龙卷风，从云团之下将海水吸起，盘旋成一个漏斗状的云体，上接积雨云，下连海面，形似龙状，将大股海水裹挟着带上天空去。",
+        "主要材质包括砖石。然而令人诧异的是，行走在石砖路上的流浪者均表示，他们能感受到海水接触到皮肤时的触感和温度，但流浪者的皮肤和衣着无法被打湿。",
+        "但海上气候变化莫测，有时会在豪无征兆的情况下下起暴雨。同时与之发生的一切交互行为无法得到任何的回应。"
+      ],
+      "levelIntroVersion": 19,
+      "narrative": "我睁开眼时，视野像被人猛地塞进了一片宽广得过分的蓝，胸口的不适感还没褪尽，我缓了好一会儿，才敢把目光投向四周。我正站在一条窄窄的砖石路上，脚底下的石块堆砌得整整齐齐，棱角分明，路很窄，左右两侧再往外，就是一望无边的大海。目光沿着海平面往远处望，看不到任何陆地的影子，连一处礁石的影子都寻不见，只剩下漫无边际的浅蓝，看得人心里发空。\n\n切进来之前，现实里我还坐在写字楼二十四层的工位上，电脑屏幕亮得刺眼，表格里的数字密密麻麻，旁边是喝了一半的冰美式，外卖软件里的午餐券还静静躺在消息栏，我还在纠结下午要改的方案。下一秒世界就彻底换了模样，想起自己刚才还在为考勤和报表烦心，再看看眼前望不到头的海，心里既有着脱离繁杂工作的庆幸，又忍不住生出几分无所适从的茫然。\n\n我站在原地没挪动，耳畔除了海浪拍打砖石路的声响，还隐约听见了水流的特殊响动。循着声音抬头，就看见海面上有东西跃了出来，先是几抹浅蓝色半透明的影子。仔细看才发现是海豚，通体和海水同色，身体半透明，跃出海面时带起的水花也泛着浅蓝。跟着又有几颗半透明的海星慢悠悠地浮在海面上，不远处，一只同样浅蓝半透明的螃蟹慢悠悠爬过，甲壳泛着和海水一样的清透色泽。庞大的巨鲸也缓缓浮出水面，庞大的身躯浮在海面上，周身的海水质感和整片大海毫无差别。\n\n那些由海水构成的生灵，不管是跃上砖石路的，还是浮在海面上的，全都是和海水一致的浅蓝色半透明状态。阳光落在它们身上，会透出细碎的光影，我盯着一只搁浅在石砖路上的小海星，它身上的浅蓝随着海浪轻轻晃。远处海面上的巨鲸缓缓沉入水中，只剩下海面上漾开的巨大波纹，船桨似的尾鳍扫开一道长长的水痕，在望不到边际的蓝里慢慢消散。那道水痕擦着石砖路的边缘而过，打湿了最边缘的一块方石。",
+      "situation": "我睁开眼时，视野像被人猛地塞进了一片宽广得过分的蓝，胸口的不适感还没褪尽，我缓了好一会儿，才敢把目光投向四周。我正站在一条窄窄的砖石路上，脚底下的石块堆砌得整整齐齐，棱角分明，路很窄，左右两侧再往外，就是一望无边的大海。目光沿着海平面往远处望，看不到任何陆地的影子，连一处礁石的影子都寻不见，只剩下漫无边际的浅蓝，看得人心里发空。",
+      "statusText": "观察刚刚切入后的周围环境：已看清刚刚切入后的周围环境当前显露的样貌",
+      "primaryAnomaly": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。",
+      "secondaryAnomaly": "",
+      "temporaryAnchor": "海面",
+      "changed": [
+        "已看清刚刚切入后的周围环境当前显露的样貌",
+        "切入刚刚结束"
+      ],
+      "evidenceLoop": {
+        "fact": "已看清刚刚切入后的周围环境当前显露的样貌",
+        "sensation": "刚刚切入后的周围环境给出的可验证反馈",
+        "inference": "本回合没有新增未解问题",
+        "actionSpace": "寻找海面周围明确存在的出口或资源；从原地观察整片场景与水面的空间关系；取出手电筒，留在原地"
+      },
+      "entityBehavior": {},
+      "stateDelta": {
+        "risk": "按本回合结算更新",
+        "clues": "获得一条可利用事实"
+      },
+      "imagePromptText": "",
+      "imagePrompts": [
+        "Backrooms Level C-868 海上漫步. Scene token 1ttkeg0-a. Wide establishing frame after action \"观察刚刚切入后的周围环境\". Only depict these source-backed visible objects: 海面, 岛屿, 天空, 水面, 黑墨色海水, 岛屿陆地, 乌云天幕. Keep the verified anchor \"海面\".",
+        "Backrooms Level C-868. Scene token 1ttkeg0-b. Medium view of the same verified scene after the resolved action. Only depict these source-backed visible objects: 海面, 岛屿, 天空, 水面, 黑墨色海水, 岛屿陆地, 乌云天幕. Do not invent evidence of progression.",
+        "Backrooms Level C-868. Scene token 1ttkeg0-c. Alternate route perspective matching the narrative. Only depict these source-backed visible objects: 海面, 岛屿, 天空, 水面, 黑墨色海水, 岛屿陆地, 乌云天幕. No unsourced clue, threat, footprint, marker, damage, or moved object."
+      ],
+      "sceneImages": [],
+      "suggestedActions": [
+        "寻找海面周围明确存在的出口或资源",
+        "从原地观察整片场景与水面的空间关系",
+        "取出手电筒，留在原地"
+      ],
+      "effects": {
+        "hp": 0,
+        "sanity": 0,
+        "energy": 0,
+        "hydration": 0
+      },
+      "feedbackSummary": "已看清刚刚切入后的周围环境当前显露的样貌；切入刚刚结束",
+      "providedSourceMaterial": {
+        "version": 1,
+        "levelSlug": "level-c-868",
+        "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+        "sourceVersion": "lore-v3-complete-dom-archive",
+        "factDigests": [
+          "940d9c3916d8f6a2",
+          "6cdb9ebf0bc3e253",
+          "4fb2042aab977ddf",
+          "7c7623464e18160f",
+          "8f1f32c1d78d4f23",
+          "12e3925cf8b68060",
+          "0f354bca6a9d5dbb",
+          "2dd2634c4a9bf99b"
+        ],
+        "focuses": [
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          },
+          {
+            "role": "environment",
+            "scope": "|",
+            "dimensions": []
+          }
+        ]
+      },
+      "sourceMaterialHistory": [
+        {
+          "version": 1,
+          "levelSlug": "level-c-868",
+          "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+          "sourceVersion": "lore-v3-complete-dom-archive",
+          "factDigests": [
+            "940d9c3916d8f6a2",
+            "6cdb9ebf0bc3e253",
+            "4fb2042aab977ddf",
+            "7c7623464e18160f",
+            "8f1f32c1d78d4f23",
+            "12e3925cf8b68060",
+            "0f354bca6a9d5dbb",
+            "2dd2634c4a9bf99b"
+          ]
+        }
+      ],
+      "characterMemoryProposal": {
+        "version": 1,
+        "base": [],
+        "additions": [
+          {
+            "id": "M1",
+            "text": "现实里我还坐在写字楼二十四层的工位上，电脑屏幕亮得刺眼，表格里的数字密密麻麻，旁边是喝了一半的冰美式，外卖软件里的午餐券还静静躺在消息栏，我还在纠结下午要改的方案。下一秒世界就彻底换了模样，想起自己刚才还在为考勤和报表烦心，",
+            "start": 173,
+            "end": 285
+          }
+        ]
+      },
+      "sourceScope": {
+        "version": 1,
+        "levelSlug": "level-c-868",
+        "sourceUrl": "https://backrooms-wiki-cn.wikidot.com/level-c-868",
+        "archiveVersion": "lore-v3-complete-dom-archive",
+        "archiveHash": "821dfb2f23104e010706cf1ce927dfa71705798bbb1c7b9a9b6ab8b70cdca55c",
+        "region": "",
+        "location": "海面",
+        "selectionReason": "session-choice",
+        "sourceRefs": [
+          {
+            "entryIndex": 6,
+            "text": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。海洋中央的砖石路堆砌整齐，但随着流浪者走出足够远的距离后，砖石之间的连接结构逐渐消弭，路面将离散、破碎，多处不完整的碎砖块漂浮在海面上，直至最后无处可落脚。流浪者切入该层级时通常会发现自身站立于海面中央的砖石路的起始处，也有少数流浪者汇报他们来到此层级时漂浮在海面上，并且距离中心的石砖路并不遥远。有如此经历的流浪者均称任何动作都无法使自身下沉，该因素也导致对海面以下的探索几乎无法完成。"
+          }
+        ]
+      },
+      "unresolvedHook": "",
+      "inventoryChanges": [],
+      "discoveries": {
+        "entities": [],
+        "organizations": [],
+        "items": []
+      },
+      "danger": "medium",
+      "death": false,
+      "deathReason": "",
+      "recommendTransition": false,
+      "transitionHint": "",
+      "timeAdvanceMinutes": 0,
+      "impressionQuote": "那道水痕擦着石砖路的边缘而过，打湿了最边缘的一块方石",
+      "entityStatus": {
+        "entity": "",
+        "mode": "none",
+        "modeLabel": "无已确认实体活动",
+        "threat": 0,
+        "distance": "none",
+        "event": "",
+        "cue": ""
+      },
+      "actionFeedback": {
+        "summary": "已看清刚刚切入后的周围环境当前显露的样貌；切入刚刚结束",
+        "noise": {
+          "label": "噪声",
+          "value": 0,
+          "state": "可控",
+          "detail": "保留进入时的已有声音暴露，不结算新行动。"
+        },
+        "exposure": {
+          "label": "暴露",
+          "value": 0,
+          "state": "中等",
+          "detail": "当前没有实体活动证据；此值只记录环境可见性。"
+        },
+        "gain": {
+          "label": "收效",
+          "value": 58,
+          "state": "有限",
+          "detail": "本轮只取得有限的现场信息。"
+        },
+        "time": {
+          "label": "时间",
+          "value": 0,
+          "state": "尚未行动",
+          "detail": "尚未结算探索行动。"
+        }
+      },
+      "narrativeState": {
+        "mode": "rule-driven-v3",
+        "styleLabel": "偏移探索",
+        "focus": "水面",
+        "lastOutcome": "参照增强，窗口缩短",
+        "tension": 58,
+        "clueDensity": 62,
+        "riskPreference": 50,
+        "momentum": 64,
+        "seed": "789a6223-04ed-46d1-ad4c-5a9661c3053a|level-c-868|0|0|83140390|c4a83db3-fa79-4437-ba78-86d8cca96650|ns"
+      },
+      "visualContinuity": {
+        "anchor": "海面",
+        "position": "海面",
+        "lastAction": "观察刚刚切入后的周围环境",
+        "mainEvent": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。",
+        "camera": "eye-level",
+        "lightSource": "ambient practical lights",
+        "orientation": "keep previous retreat line"
+      },
+      "difficultyCurve": {
+        "stage": "medium",
+        "stageLabel": "污染层",
+        "deathRisk": 24
+      },
+      "textQuality": {
+        "score": 87,
+        "passed": true,
+        "validatorVersion": "scene-source-actor-scope-v50-observation-material",
+        "errors": [],
+        "warnings": [
+          "narrative_below_target",
+          "single_negative_reaction",
+          "insufficient_paragraphs",
+          "opening_report_hook",
+          "opening_length"
+        ],
+        "sourceReview": {
+          "version": "source-action-state-sentence-review-v17-explicit-live-memory",
+          "completed": true,
+          "status": "completed",
+          "narrativeSha256": "7214e7efb9bdcd17ded24afe83bf92a7567bc51b2ee57a942daaa62f04bd6c80",
+          "sourceSha256": "7b79ea103e48fe54f78e330d1dd8fa18130f6d50a766df3b52396cce20dee737",
+          "sourceCoverage": {
+            "mode": "all-source-units",
+            "rawSourceUnits": 15,
+            "submittedSourceUnits": 15,
+            "fullSourceInPrompt": true,
+            "unboundWritingFacts": []
+          },
+          "reviewCalls": 1,
+          "repairCalls": 1,
+          "progressReviewCalls": 0,
+          "sourceReviewCalls": 1,
+          "progressReviewCompleted": true,
+          "progressPostRepairStatus": "final_full_text_review_completed",
+          "literaryAcceptance": false,
+          "factualProof": false
+        }
+      },
+      "gameMeters": {
+        "noiseLevel": 0,
+        "exposure": 0,
+        "entityAwareness": 0,
+        "consecutiveQuiet": 0,
+        "consecutiveExposed": 0,
+        "unresolvedHooks": []
+      },
+      "turnEvents": []
+    },
+    "turnCount": 0,
+    "levelTurn": 0,
+    "elapsedMinutes": 0,
+    "transitionWindow": {
+      "soft": 4,
+      "hard": 7
+    },
+    "visitedLevels": [
+      {
+        "slug": "level-c-868",
+        "title": "Level C-868 - “海上漫步”",
+        "visits": 1
+      }
+    ],
+    "discovered": {
+      "entities": [],
+      "organizations": [],
+      "items": []
+    },
+    "narrativeState": {
+      "mode": "rule-driven-v3",
+      "styleLabel": "偏移探索",
+      "focus": "水面",
+      "lastOutcome": "参照增强，窗口缩短",
+      "tension": 58,
+      "clueDensity": 62,
+      "riskPreference": 50,
+      "momentum": 64,
+      "seed": "789a6223-04ed-46d1-ad4c-5a9661c3053a|level-c-868|0|0|83140390|c4a83db3-fa79-4437-ba78-86d8cca96650|ns"
+    },
+    "visualContinuity": {
+      "anchor": "海面",
+      "position": "海面",
+      "lastAction": "观察刚刚切入后的周围环境",
+      "mainEvent": "Level C-868是一片面积巨大的广阔海洋，切入端存在着一条窄窄的砖石路，在这之外便是一望无边的大海，难以寻觅其他陆地的踪影。",
+      "camera": "eye-level",
+      "lightSource": "ambient practical lights",
+      "orientation": "keep previous retreat line"
+    },
+    "difficultyCurve": {
+      "stage": "medium",
+      "stageLabel": "污染层",
+      "deathRisk": 24
+    },
+    "entityDirector": {
+      "entity": "",
+      "mode": "none",
+      "modeLabel": "无已确认实体活动",
+      "threat": 0,
+      "distance": "none",
+      "event": "",
+      "cue": ""
+    },
+    "levelObjectives": [],
+    "history": [],
+    "logs": [],
+    "gameMeters": {
+      "noiseLevel": 0,
+      "exposure": 0,
+      "entityAwareness": 0,
+      "consecutiveQuiet": 0,
+      "consecutiveExposed": 0,
+      "unresolvedHooks": []
+    },
+    "turnEvents": []
+  },
+  "textSha256": "7214e7efb9bdcd17ded24afe83bf92a7567bc51b2ee57a942daaa62f04bd6c80",
+  "budget": {
+    "used": {
+      "textCalls": 3,
+      "textHttp": 3,
+      "imageHttp": 0,
+      "visionHttp": 0
+    },
+    "limits": {
+      "textCalls": 4,
+      "textHttp": 6,
+      "imageHttp": 12,
+      "visionHttp": 4,
+      "textMs": 270000,
+      "totalMs": 420000
+    },
+    "profile": "legacy-v1",
+    "requests": [],
+    "elapsedMs": 55086
+  }
+}

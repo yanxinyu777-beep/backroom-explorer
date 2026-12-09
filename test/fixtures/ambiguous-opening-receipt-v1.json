@@ -1,0 +1,26 @@
+{
+  "scope": "fixed-original-pixels-and-retained-model-location-claim-not-approval",
+  "assetHash": "5ae30aa06b14ab391cb83e68829bc0d32aa8e25098a17030a316e33b28ee7ca5",
+  "originalImageId": "d5ff2b11f8309ee2f205823a1ce4b7d450f6b32a",
+  "originalJobId": "3d987ed278ea14b2d7c6545616fe5b79a6bd9d28ba6a2de5f0e3a162060121b8",
+  "originalReceiptRef": ".cache/pixel-observations-v1/b4666221f376157d7e51102e9a13e0380ccc6b5785bb6ab982a57a409bb028cb.json",
+  "retainedObservation": {
+    "version": "single-original-openings-v1",
+    "assetHash": "5ae30aa06b14ab391cb83e68829bc0d32aa8e25098a17030a316e33b28ee7ca5",
+    "model": "glm-4.1v-thinking-flash",
+    "windows": ["后墙"],
+    "mirrors": [],
+    "uncertain": false,
+    "observed": "窗户或窗帘位于后墙",
+    "issues": [],
+    "grantsQualityApproval": false
+  },
+  "independentInspection": {
+    "inspector": "image-evidence-repair-agent-original-pixel-inspection",
+    "observed": "后墙有一块强亮矩形区域及边界，区域内仍可见砖格；仅凭这张原图不能可靠区分窗户、镜子和亮墙或光源区域。未作物件存在或不存在的批准。",
+    "uncertain": true
+  },
+  "imageUnmodified": true,
+  "expectedState": "pending-presence-review",
+  "grantsQualityApproval": false
+}
